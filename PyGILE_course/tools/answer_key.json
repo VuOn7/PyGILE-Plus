@@ -191,6 +191,14 @@
 }
 }
 },
+"01e3b534": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "352",
+"required": [],
+"vars": {}
+},
 "021abfde": {
 "image": false,
 "label": "Q2",
@@ -244,32 +252,6 @@
 5
 ],
 "sum": 1680.0,
-"type": "ndarray"
-}
-}
-},
-"02a33cbe": {
-"image": false,
-"label": "Q3",
-"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
-"output": "tensor([  5.4243,   2.2757,   1.9321,  -4.7072,  -7.4490, -14.6133]) tensor([  5.4243,   2.2757,   1.9321,  -4.7072,  -7.4490, -14.6133])",
-"required": [],
-"vars": {
-"c": {
-"dtype": "i",
-"nan": 0,
-"shape": [],
-"sum": 312.0,
-"type": "ndarray"
-},
-"one": {
-"type": "Tensor"
-},
-"r": {
-"dtype": "i",
-"nan": 0,
-"shape": [],
-"sum": 863.0,
 "type": "ndarray"
 }
 }
@@ -558,14 +540,6 @@
 "type": "ndarray"
 }
 }
-},
-"03e41f0a": {
-"image": false,
-"label": "Q3",
-"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
-"output": "706067\n282.4",
-"required": [],
-"vars": {}
 },
 "0454e349": {
 "image": false,
@@ -865,11 +839,19 @@
 }
 }
 },
-"06ad9ef5": {
+"066739b3": {
 "image": false,
 "label": "Q1",
-"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
-"output": "np.int64(753)",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "tensor(27991)",
+"required": [],
+"vars": {}
+},
+"069e6950": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "down1 1312\ndown2 3488\nbottom 13888\nup2 2064\ndec2 6944\nup1 520\ndec1 1744\nout 54",
 "required": [],
 "vars": {}
 },
@@ -904,14 +886,6 @@
 "type": "ndarray"
 }
 }
-},
-"06e777f3": {
-"image": false,
-"label": "Q1",
-"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
-"output": "11",
-"required": [],
-"vars": {}
 },
 "071de33c": {
 "image": false,
@@ -964,14 +938,6 @@
 "type": "Point"
 }
 }
-},
-"077e3235": {
-"image": false,
-"label": "Q1",
-"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
-"output": "['weights', 'width', 'mean', 'std', 'bands', 'codes', 'note']",
-"required": [],
-"vars": {}
 },
 "07a799a0": {
 "image": false,
@@ -1242,14 +1208,6 @@
 }
 }
 },
-"0958e791": {
-"image": false,
-"label": "Q1",
-"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
-"output": "810",
-"required": [],
-"vars": {}
-},
 "0967ae91": {
 "image": false,
 "label": "Q3",
@@ -1355,6 +1313,26 @@
 "output": "8.828353870600402",
 "required": [],
 "vars": {}
+},
+"0a0f359f": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "",
+"required": [],
+"vars": {
+"axes": {
+"dtype": "O",
+"shape": [
+2,
+8
+],
+"type": "ndarray"
+},
+"fig": {
+"type": "Figure"
+}
+}
 },
 "0a635717": {
 "image": false,
@@ -1758,6 +1736,24 @@
 "required": [],
 "vars": {}
 },
+"0ea463fb": {
+"image": false,
+"label": "Precision and recall on the test blocks",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "single cells\n  precision [0.98 0.39 0.38 0.22 0.35 0.37]\n  recall    [0.75 0.67 0.65 0.81 0.38 0.73]\nCNN\n  precision [0.97 0.5  0.37 0.18 0.27 0.29]\n  recall    [0.82 0.62 0.62 0.82 0.32 0.84]",
+"required": [],
+"vars": {
+"predicted": {
+"dtype": "i",
+"nan": 0,
+"shape": [
+101748
+],
+"sum": 67905.0,
+"type": "ndarray"
+}
+}
+},
 "0ea4ed8d": {
 "image": false,
 "label": "Q1",
@@ -2060,18 +2056,6 @@
 }
 }
 },
-"131fb747": {
-"image": false,
-"label": "Q2",
-"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
-"output": "(1, 1, 1006, 702)",
-"required": [],
-"vars": {
-"mean_5": {
-"type": "Tensor"
-}
-}
-},
 "1340f866": {
 "image": false,
 "label": "Q1",
@@ -2080,13 +2064,148 @@
 "required": [],
 "vars": {}
 },
-"1343ea49": {
+"136b4aca": {
 "image": false,
-"label": "Q1",
-"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
-"output": "train    53\nval      18\ntest     17\nName: count, dtype: int64",
+"label": "Save the chosen U-Net",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "e4_unet.pt 126 KB | identical: True",
 "required": [],
-"vars": {}
+"vars": {
+"again_map": {
+"dtype": "i",
+"nan": 0,
+"shape": [
+1006,
+702
+],
+"sum": 290619.0,
+"type": "ndarray"
+},
+"saved": {
+"items": {
+"bands": {
+"items": [
+"B02",
+"B03",
+"B04",
+"B05",
+"B06",
+"B07",
+"B08",
+"B8A",
+"B11",
+"B12"
+],
+"type": "list"
+},
+"codes": {
+"items": [
+10,
+30,
+40,
+50,
+60,
+80
+],
+"type": "list"
+},
+"mean": {
+"type": "Tensor"
+},
+"std": {
+"type": "Tensor"
+},
+"weights": {
+"items": {
+"bottom.0.bias": {
+"type": "Tensor"
+},
+"bottom.0.weight": {
+"type": "Tensor"
+},
+"bottom.2.bias": {
+"type": "Tensor"
+},
+"bottom.2.weight": {
+"type": "Tensor"
+},
+"dec1.0.bias": {
+"type": "Tensor"
+},
+"dec1.0.weight": {
+"type": "Tensor"
+},
+"dec1.2.bias": {
+"type": "Tensor"
+},
+"dec1.2.weight": {
+"type": "Tensor"
+},
+"dec2.0.bias": {
+"type": "Tensor"
+},
+"dec2.0.weight": {
+"type": "Tensor"
+},
+"dec2.2.bias": {
+"type": "Tensor"
+},
+"dec2.2.weight": {
+"type": "Tensor"
+},
+"down1.0.bias": {
+"type": "Tensor"
+},
+"down1.0.weight": {
+"type": "Tensor"
+},
+"down1.2.bias": {
+"type": "Tensor"
+},
+"down1.2.weight": {
+"type": "Tensor"
+},
+"down2.0.bias": {
+"type": "Tensor"
+},
+"down2.0.weight": {
+"type": "Tensor"
+},
+"down2.2.bias": {
+"type": "Tensor"
+},
+"down2.2.weight": {
+"type": "Tensor"
+},
+"out.bias": {
+"type": "Tensor"
+},
+"out.weight": {
+"type": "Tensor"
+},
+"up1.bias": {
+"type": "Tensor"
+},
+"up1.weight": {
+"type": "Tensor"
+},
+"up2.bias": {
+"type": "Tensor"
+},
+"up2.weight": {
+"type": "Tensor"
+}
+},
+"type": "dict"
+},
+"width": 8
+},
+"type": "dict"
+},
+"unet_file": {
+"type": "PosixPath"
+}
+}
 },
 "136caf9c": {
 "image": false,
@@ -2237,14 +2356,6 @@
 "required": [],
 "vars": {}
 },
-"1465c393": {
-"image": false,
-"label": "Q1",
-"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
-"output": "np.float32(0.7907124)",
-"required": [],
-"vars": {}
-},
 "1465d418": {
 "image": false,
 "label": "Q2",
@@ -2268,14 +2379,6 @@
 "type": "list"
 }
 }
-},
-"14f09a23": {
-"image": false,
-"label": "Q2",
-"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
-"output": "1094",
-"required": [],
-"vars": {}
 },
 "15d418e9": {
 "image": false,
@@ -2386,6 +2489,28 @@
 }
 }
 },
+"17604dce": {
+"image": false,
+"label": "What the first layer learned",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "",
+"required": [],
+"vars": {
+"axes": {
+"dtype": "O",
+"shape": [
+4
+],
+"type": "ndarray"
+},
+"features": {
+"type": "Tensor"
+},
+"fig": {
+"type": "Figure"
+}
+}
+},
 "177e2331": {
 "image": false,
 "label": "Q2",
@@ -2414,6 +2539,14 @@
 "label": "Q2",
 "lesson": "A_Python/A09_Pandas_tables.ipynb",
 "output": "id        date       district province      lat      lon  fatalities  \\\n163  9500  2016-09-11         Rasuwa  Bagmati  28.2568  85.3679           0   \n164  9526  2016-10-01  Sindhupalchok  Bagmati  27.7759  85.8701           3   \n165  9521  2016-10-03          Gulmi  Lumbini  28.0461  83.2627           0   \n\n       size          trigger  \n163  medium          unknown  \n164  medium  continuous_rain  \n165  medium         downpour  \nid              int64\ndate           object\ndistrict       object\nprovince       object\nlat           float64\nlon           float64\nfatalities      int64\nsize           object\ntrigger        object\ndtype: object",
+"required": [],
+"vars": {}
+},
+"18a1d778": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "np.float64(0.732)",
 "required": [],
 "vars": {}
 },
@@ -2524,6 +2657,59 @@
 "required": [],
 "vars": {}
 },
+"1a9200bc": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "3937 1618",
+"required": [],
+"vars": {}
+},
+"1aad39eb": {
+"image": false,
+"label": "Where in the valley?",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "north: 1.41 km² | south: 1.49 km²",
+"required": [],
+"vars": {
+"ax": {
+"type": "Axes"
+},
+"fig": {
+"type": "Figure"
+},
+"half": 503,
+"north": {
+"dtype": "b",
+"nan": 0,
+"shape": [
+503,
+702
+],
+"sum": 3535.0,
+"type": "ndarray"
+},
+"south": {
+"dtype": "b",
+"nan": 0,
+"shape": [
+503,
+702
+],
+"sum": 3721.0,
+"type": "ndarray"
+},
+"south_extent": {
+"items": [
+350.26,
+364.3,
+3075.8,
+3085.86
+],
+"type": "list"
+}
+}
+},
 "1acd32d5": {
 "image": false,
 "label": "Q1",
@@ -2592,6 +2778,26 @@
 "output": "3002.7",
 "required": [],
 "vars": {}
+},
+"1b3288e1": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "WorldCover: 319\nnetwork: 0",
+"required": [],
+"vars": {
+"t": {
+"dtype": "i",
+"nan": 0,
+"shape": [
+140,
+32,
+32
+],
+"sum": 45467.0,
+"type": "ndarray"
+}
+}
 },
 "1b40da01": {
 "image": false,
@@ -2672,6 +2878,14 @@
 "required": [],
 "vars": {}
 },
+"1c479e37": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "900890",
+"required": [],
+"vars": {}
+},
 "1c589d66": {
 "image": false,
 "label": "Review 2 · How far is each leg of the trek?",
@@ -2722,33 +2936,6 @@
 }
 }
 },
-"1c8a60da": {
-"image": false,
-"label": "Q3",
-"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
-"output": "0.828 0.219",
-"required": [],
-"vars": {
-"both_same": {
-"dtype": "b",
-"nan": 0,
-"shape": [
-1800
-],
-"sum": 1491.0,
-"type": "ndarray"
-},
-"forest_pred": {
-"dtype": "i",
-"nan": 0,
-"shape": [
-1800
-],
-"sum": 4396.0,
-"type": "ndarray"
-}
-}
-},
 "1ccc2575": {
 "image": false,
 "label": "Q3",
@@ -2790,6 +2977,14 @@
 "type": "GeoDataFrame"
 }
 }
+},
+"1d99b0a0": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "0 Conv2d(10, 16, kernel_size=(3, 3), stride=(1, 1)) 1456\n2 Conv2d(16, 32, kernel_size=(3, 3), stride=(1, 1)) 4640\n4 Conv2d(32, 32, kernel_size=(3, 3), stride=(1, 1)) 9248\n6 Conv2d(32, 6, kernel_size=(3, 3), stride=(1, 1)) 1734",
+"required": [],
+"vars": {}
 },
 "1df406cb": {
 "free": true,
@@ -2861,14 +3056,6 @@
 "base_camp_m": 5364,
 "lukla_m": 2860
 }
-},
-"1ed38705": {
-"image": false,
-"label": "Q3",
-"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
-"output": "[0.95 0.65 0.42 0.39 0.38 0.26]\n[0.92 0.58 0.6  0.34 0.8  0.04]",
-"required": [],
-"vars": {}
 },
 "1ef808c9": {
 "image": false,
@@ -3026,6 +3213,14 @@
 "gradient_percent": 16.0
 }
 },
+"1ff84bbe": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "array([0.8 , 0.69, 0.68, 0.79, 0.38, 0.79])",
+"required": [],
+"vars": {}
+},
 "200cf9c9": {
 "image": false,
 "label": "Q3",
@@ -3093,6 +3288,21 @@
 }
 }
 },
+"20f905ae": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "0.683 0.686",
+"required": [],
+"vars": {
+"best_epoch": {
+"len": 4,
+"name": "37",
+"sum": 40.179,
+"type": "Series"
+}
+}
+},
 "211617d7": {
 "image": false,
 "label": "Q2",
@@ -3143,6 +3353,14 @@
 "label": "Q1",
 "lesson": "A_Python/A12_Scripts_modules_and_good_habits.ipynb",
 "output": "Help on method_descriptor:\n\nstartswith(...) unbound builtins.str method\n    S.startswith(prefix[, start[, end]]) -> bool\n    \n    Return True if S starts with the specified prefix, False otherwise.\n    With optional start, test S beginning at that position.\n    With optional end, stop comparing S at that position.\n    prefix can also be a tuple of strings to try.",
+"required": [],
+"vars": {}
+},
+"2222f7b5": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "np.int64(753)",
 "required": [],
 "vars": {}
 },
@@ -3268,39 +3486,6 @@
 "output": "3888.0",
 "required": [],
 "vars": {}
-},
-"234dcfec": {
-"image": false,
-"label": "A map from the saved model",
-"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
-"output": "network  WorldCover\ntree cover       0.652       0.781\ngrassland        0.220       0.152\ncropland         0.067       0.040\nbuilt-up         0.029       0.008\nbare / sparse    0.020       0.017\nwater            0.013       0.003",
-"required": [],
-"vars": {
-"X_all": {
-"type": "Tensor"
-},
-"predicted": {
-"dtype": "i",
-"nan": 0,
-"shape": [
-706067
-],
-"sum": 412365.0,
-"type": "ndarray"
-},
-"shares": {
-"columns": [
-"network",
-"WorldCover"
-],
-"shape": [
-6,
-2
-],
-"sum": 2.0,
-"type": "DataFrame"
-}
-}
 },
 "23595b28": {
 "image": false,
@@ -3438,24 +3623,6 @@
 }
 }
 },
-"24c3258c": {
-"image": false,
-"label": "Q2",
-"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
-"output": "np.float64(0.911)",
-"required": [],
-"vars": {
-"same": {
-"dtype": "b",
-"nan": 0,
-"shape": [
-700067
-],
-"sum": 637679.0,
-"type": "ndarray"
-}
-}
-},
 "24c4dc08": {
 "image": false,
 "label": "Q1",
@@ -3463,29 +3630,6 @@
 "output": "int16",
 "required": [],
 "vars": {}
-},
-"24d0b9b9": {
-"image": false,
-"label": "Q3",
-"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
-"output": "",
-"required": [],
-"vars": {
-"history_big_full": {
-"columns": [
-"epoch",
-"train_loss",
-"val_loss",
-"val_acc"
-],
-"shape": [
-100,
-4
-],
-"sum": 5267.181,
-"type": "DataFrame"
-}
-}
 },
 "24e018be": {
 "image": false,
@@ -3528,11 +3672,11 @@
 }
 }
 },
-"25b27643": {
+"25c1ba97": {
 "image": false,
 "label": "Q2",
-"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
-"output": "0.6416666507720947",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "1.63\n5.88",
 "required": [],
 "vars": {}
 },
@@ -3619,14 +3763,6 @@
 }
 }
 },
-"26ca0b96": {
-"image": false,
-"label": "Q1",
-"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
-"output": "[0.74046889 0.13696125 0.07423883 0.00782589 0.03964017 0.00086497]\n[0.76002537 0.15509259 0.05176618 0.0088968  0.01883155 0.0053875 ]",
-"required": [],
-"vars": {}
-},
 "27081ade": {
 "image": true,
 "label": "Q2",
@@ -3659,37 +3795,6 @@
 },
 "fig": {
 "type": "Figure"
-}
-}
-},
-"27a3e0d1": {
-"image": false,
-"label": "Q2",
-"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
-"output": "0.9036103055520531",
-"required": [],
-"vars": {
-"keep": {
-"dtype": "b",
-"nan": 0,
-"shape": [
-140,
-32,
-32
-],
-"sum": 143353.0,
-"type": "ndarray"
-},
-"t": {
-"dtype": "i",
-"nan": 0,
-"shape": [
-140,
-32,
-32
-],
-"sum": 45467.0,
-"type": "ndarray"
 }
 }
 },
@@ -3855,14 +3960,6 @@
 "type": "DataArray"
 }
 }
-},
-"2a83cf69": {
-"image": false,
-"label": "IoU against scikit-learn",
-"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
-"output": "[0.8751 0.4398 0.3248 0.2244 0.3492 0.0369]\n[0.8751 0.4398 0.3248 0.2244 0.3492 0.0369]",
-"required": [],
-"vars": {}
 },
 "2ac41368": {
 "image": false,
@@ -4054,6 +4151,68 @@
 }
 }
 },
+"2c875604": {
+"image": false,
+"label": "Where did the water go?",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "bare / sparse    602\nwater             27\nbuilt-up          24\ncropland           1\nName: count, dtype: int64",
+"required": [],
+"vars": {
+"axes": {
+"dtype": "O",
+"shape": [
+3
+],
+"type": "ndarray"
+},
+"c": {
+"dtype": "i",
+"nan": 0,
+"shape": [],
+"sum": 665.0,
+"type": "ndarray"
+},
+"fig": {
+"type": "Figure"
+},
+"r": {
+"dtype": "i",
+"nan": 0,
+"shape": [],
+"sum": 430.0,
+"type": "ndarray"
+},
+"rgb": {
+"dtype": "f",
+"nan": 0,
+"shape": [
+60,
+37,
+3
+],
+"sum": 1736.425,
+"type": "ndarray"
+},
+"water_cols": {
+"dtype": "i",
+"nan": 0,
+"shape": [
+654
+],
+"sum": 314373.0,
+"type": "ndarray"
+},
+"water_rows": {
+"dtype": "i",
+"nan": 0,
+"shape": [
+654
+],
+"sum": 582482.0,
+"type": "ndarray"
+}
+}
+},
 "2c8a92d8": {
 "image": false,
 "label": "Q3",
@@ -4101,25 +4260,29 @@
 "name": "everest"
 }
 },
-"2d32aa31": {
+"2d790032": {
 "image": false,
-"label": "What the first layer learned",
+"label": "Q3",
 "lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
-"output": "",
+"output": "tensor([  5.4243,   2.2757,   1.9321,  -4.7072,  -7.4490, -14.6133]) tensor([  5.4243,   2.2757,   1.9321,  -4.7072,  -7.4490, -14.6133])",
 "required": [],
 "vars": {
-"axes": {
-"dtype": "O",
-"shape": [
-4
-],
+"c": {
+"dtype": "i",
+"nan": 0,
+"shape": [],
+"sum": 312.0,
 "type": "ndarray"
 },
-"features": {
+"one": {
 "type": "Tensor"
 },
-"fig": {
-"type": "Figure"
+"r": {
+"dtype": "i",
+"nan": 0,
+"shape": [],
+"sum": 863.0,
+"type": "ndarray"
 }
 }
 },
@@ -4208,19 +4371,19 @@
 "low_m": 927.2058
 }
 },
-"2f62e790": {
-"image": false,
-"label": "Q3",
-"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
-"output": "down1 1312\ndown2 3488\nbottom 13888\nup2 2064\ndec2 6944\nup1 520\ndec1 1744\nout 54",
-"required": [],
-"vars": {}
-},
 "2f9416a0": {
 "image": false,
 "label": "Q2",
 "lesson": "B_Vector/B05_Selecting_by_attribute.ipynb",
 "output": "NP0327\nNP0445",
+"required": [],
+"vars": {}
+},
+"2fb73f39": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "tensor([[2.7500, 1.7500],\n        [2.2500, 3.7500]])",
 "required": [],
 "vars": {}
 },
@@ -4240,29 +4403,6 @@
 "output": "",
 "required": [],
 "vars": {}
-},
-"2fe35234": {
-"image": false,
-"label": "Q2",
-"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
-"output": "True",
-"required": [],
-"vars": {
-"c": {
-"dtype": "i",
-"nan": 0,
-"shape": [],
-"sum": 312.0,
-"type": "ndarray"
-},
-"r": {
-"dtype": "i",
-"nan": 0,
-"shape": [],
-"sum": 863.0,
-"type": "ndarray"
-}
-}
 },
 "2fe6748b": {
 "image": false,
@@ -4305,37 +4445,11 @@
 }
 }
 },
-"3044ee24": {
-"image": false,
-"label": "Q3",
-"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
-"output": "tensor([1.0000, 1.0000, 1.0000])\n['grassland', 'grassland', 'grassland']",
-"required": [],
-"vars": {
-"chosen": {
-"dtype": "i",
-"nan": 0,
-"shape": [
-3
-],
-"sum": 3.0,
-"type": "ndarray"
-}
-}
-},
 "3071d924": {
 "image": false,
 "label": "Q1",
 "lesson": "A_Python/A12_Scripts_modules_and_good_habits.ipynb",
 "output": "4.3",
-"required": [],
-"vars": {}
-},
-"309a1261": {
-"image": false,
-"label": "Q1",
-"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
-"output": "np.float64(0.1700348550491667)",
 "required": [],
 "vars": {}
 },
@@ -4369,6 +4483,33 @@
 "type": "list"
 },
 "tallest_m": 8849
+}
+},
+"30c25d49": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "70150",
+"required": [],
+"vars": {}
+},
+"30c68212": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "-0.2 0.33\n-0.4 0.62",
+"required": [],
+"vars": {
+"other": {
+"dtype": "b",
+"nan": 0,
+"shape": [
+1006,
+702
+],
+"sum": 5899.0,
+"type": "ndarray"
+}
 }
 },
 "30da84c9": {
@@ -4431,14 +4572,6 @@
 },
 "std_m": 523.6028
 }
-},
-"3137f157": {
-"image": false,
-"label": "Q1",
-"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
-"output": "354.65618896484375 18.832317352294922",
-"required": [],
-"vars": {}
 },
 "31718e51": {
 "image": false,
@@ -4574,6 +4707,21 @@
 "required": [],
 "vars": {}
 },
+"347b4235": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "5",
+"required": [],
+"vars": {
+"empty_cells": {
+"type": "Tensor"
+},
+"touches": {
+"type": "Tensor"
+}
+}
+},
 "348b749c": {
 "image": false,
 "label": "Q1",
@@ -4610,76 +4758,6 @@
 "population": 29164578
 }
 },
-"358922a6": {
-"image": false,
-"label": "Where did the water go?",
-"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
-"output": "bare / sparse    602\nwater             27\nbuilt-up          24\ncropland           1\nName: count, dtype: int64",
-"required": [],
-"vars": {
-"axes": {
-"dtype": "O",
-"shape": [
-3
-],
-"type": "ndarray"
-},
-"c": {
-"dtype": "i",
-"nan": 0,
-"shape": [],
-"sum": 665.0,
-"type": "ndarray"
-},
-"fig": {
-"type": "Figure"
-},
-"r": {
-"dtype": "i",
-"nan": 0,
-"shape": [],
-"sum": 430.0,
-"type": "ndarray"
-},
-"rgb": {
-"dtype": "f",
-"nan": 0,
-"shape": [
-60,
-37,
-3
-],
-"sum": 1736.425,
-"type": "ndarray"
-},
-"water_cols": {
-"dtype": "i",
-"nan": 0,
-"shape": [
-654
-],
-"sum": 314373.0,
-"type": "ndarray"
-},
-"water_rows": {
-"dtype": "i",
-"nan": 0,
-"shape": [
-654
-],
-"sum": 582482.0,
-"type": "ndarray"
-}
-}
-},
-"35bfacb0": {
-"image": false,
-"label": "Q2",
-"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
-"output": "",
-"required": [],
-"vars": {}
-},
 "3674c066": {
 "image": false,
 "label": "Q1",
@@ -4693,26 +4771,6 @@
 "label": "Q2",
 "lesson": "A_Python/A05_Functions.ipynb",
 "output": "Everest: 8,849 m (29,032 ft)\nKanchenjunga: 8,586 m (28,169 ft)\nLhotse: 8,516 m (27,940 ft)",
-"required": [],
-"vars": {}
-},
-"36a7bbf5": {
-"image": false,
-"label": "Q2",
-"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
-"output": "[0.7889 0.1501 0.0308 0.0098 0.0181 0.0022]",
-"required": [],
-"vars": {
-"counts": {
-"type": "Tensor"
-}
-}
-},
-"36bedb26": {
-"image": false,
-"label": "Q1",
-"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
-"output": "106",
 "required": [],
 "vars": {}
 },
@@ -4795,6 +4853,37 @@
 }
 }
 },
+"37651495": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "0.9036103055520531",
+"required": [],
+"vars": {
+"keep": {
+"dtype": "b",
+"nan": 0,
+"shape": [
+140,
+32,
+32
+],
+"sum": 143353.0,
+"type": "ndarray"
+},
+"t": {
+"dtype": "i",
+"nan": 0,
+"shape": [
+140,
+32,
+32
+],
+"sum": 45467.0,
+"type": "ndarray"
+}
+}
+},
 "379f34dd": {
 "image": false,
 "label": "Q3",
@@ -4806,6 +4895,21 @@
 "len": 1,
 "name": "None",
 "type": "GeoSeries"
+}
+}
+},
+"38080a8a": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "1e-05 1.682 0.218\n0.003 0.778 0.686\n0.5 1.357 0.343",
+"required": [],
+"vars": {
+"last": {
+"len": 4,
+"name": "19",
+"sum": 23.014,
+"type": "Series"
 }
 }
 },
@@ -4865,14 +4969,6 @@
 "type": "GeoDataFrame"
 }
 }
-},
-"38627c89": {
-"image": false,
-"label": "Q1",
-"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
-"output": "75",
-"required": [],
-"vars": {}
 },
 "38e495ad": {
 "image": false,
@@ -4972,6 +5068,14 @@
 "type": "ndarray"
 }
 }
+},
+"3925e636": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "810",
+"required": [],
+"vars": {}
 },
 "395c2d62": {
 "image": false,
@@ -5260,6 +5364,14 @@
 "required": [],
 "vars": {}
 },
+"3c6219d3": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "(2, 10, 4, 4)",
+"required": [],
+"vars": {}
+},
 "3c831f50": {
 "image": false,
 "label": "Q2",
@@ -5269,6 +5381,24 @@
 "vars": {
 "gandaki": {
 "type": "Polygon"
+}
+}
+},
+"3ca53400": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "tree cover 0.82\ngrassland 0.69\ncropland 0.73\nbuilt-up 0.79\nbare / sparse 0.39\nwater 0.85",
+"required": [],
+"vars": {
+"in_class": {
+"dtype": "b",
+"nan": 0,
+"shape": [
+706212
+],
+"sum": 862.0,
+"type": "ndarray"
 }
 }
 },
@@ -5313,26 +5443,6 @@
 }
 }
 },
-"3ed30797": {
-"image": false,
-"label": "Q3",
-"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
-"output": "",
-"required": [],
-"vars": {
-"axes": {
-"dtype": "O",
-"shape": [
-2,
-8
-],
-"type": "ndarray"
-},
-"fig": {
-"type": "Figure"
-}
-}
-},
 "3ed4ad5a": {
 "image": false,
 "label": "Q3",
@@ -5350,6 +5460,14 @@
 "type": "dict"
 }
 }
+},
+"3eed77fa": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "706067\n282.4",
+"required": [],
+"vars": {}
 },
 "3f6c8871": {
 "image": false,
@@ -5450,29 +5568,6 @@
 }
 }
 },
-"4050286a": {
-"image": false,
-"label": "Choose the size with the validation set",
-"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
-"output": "8 neurons: lowest val loss 0.792, best val acc 0.681\n  32 neurons: lowest val loss 0.758, best val acc 0.694\n 128 neurons: lowest val loss 0.734, best val acc 0.707",
-"required": [],
-"vars": {
-"hist": {
-"columns": [
-"epoch",
-"train_loss",
-"val_loss",
-"val_acc"
-],
-"shape": [
-40,
-4
-],
-"sum": 908.689,
-"type": "DataFrame"
-}
-}
-},
 "407946b9": {
 "image": false,
 "label": "Review 2 · Named roads in the change area",
@@ -5507,6 +5602,42 @@
 4
 ],
 "type": "GeoDataFrame"
+}
+}
+},
+"40b38f7f": {
+"image": false,
+"label": "Where is the network unsure?",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "cells with top probability below 0.5: 0.071",
+"required": [],
+"vars": {
+"ax": {
+"type": "Axes"
+},
+"fig": {
+"type": "Figure"
+},
+"im": {
+"type": "AxesImage"
+},
+"sure_map": {
+"dtype": "f",
+"nan": 145,
+"shape": [
+706212
+],
+"sum": 588967.738,
+"type": "ndarray"
+},
+"top_probability": {
+"dtype": "f",
+"nan": 0,
+"shape": [
+706067
+],
+"sum": 588967.738,
+"type": "ndarray"
 }
 }
 },
@@ -5586,6 +5717,21 @@
 "required": [],
 "vars": {}
 },
+"4305bd46": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "epoch         16.000\ntrain_loss     0.624\nval_loss       1.102\nName: 15, dtype: float64",
+"required": [],
+"vars": {
+"best_row": {
+"len": 4,
+"name": "15",
+"sum": 18.341,
+"type": "Series"
+}
+}
+},
 "430a865d": {
 "image": false,
 "label": "Review 3 · Save the zone grid as a GeoTIFF",
@@ -5644,31 +5790,6 @@
 "type": "Figure"
 },
 "mean_m": 1553.4028
-}
-},
-"4340993b": {
-"image": false,
-"label": "Small and large mini-batches",
-"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
-"output": "batch  16: 5.6 s, val acc 0.703\nbatch 512: 1.1 s, val acc 0.668",
-"required": [],
-"unstable": true,
-"vars": {
-"hist": {
-"columns": [
-"epoch",
-"train_loss",
-"val_loss",
-"val_acc"
-],
-"shape": [
-40,
-4
-],
-"sum": 922.045,
-"type": "DataFrame"
-},
-"start": 1797391654.4339
 }
 },
 "4346c00f": {
@@ -5931,14 +6052,6 @@
 }
 }
 },
-"46971112": {
-"image": false,
-"label": "Q1",
-"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
-"output": "tensor(27991)",
-"required": [],
-"vars": {}
-},
 "46999cc4": {
 "image": false,
 "label": "Review 1 · Years to half, as a tested function",
@@ -6044,15 +6157,13 @@
 "required": [],
 "vars": {}
 },
-"48d6d292": {
+"48fbd06d": {
 "image": false,
-"label": "Q2",
-"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
-"output": "np.float64(0.841)",
+"label": "Q1",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "torch.int64",
 "required": [],
-"vars": {
-"kept": 0.8408
-}
+"vars": {}
 },
 "4966b1e4": {
 "image": false,
@@ -6148,6 +6259,29 @@
 "shape": [],
 "sum": 9.0,
 "type": "ndarray"
+}
+}
+},
+"4b8fe671": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "val_loss    0.787\nval_acc     0.688\nName: 19, dtype: float64",
+"required": [],
+"vars": {
+"hist_003": {
+"columns": [
+"epoch",
+"train_loss",
+"val_loss",
+"val_acc"
+],
+"shape": [
+20,
+4
+],
+"sum": 255.46,
+"type": "DataFrame"
 }
 }
 },
@@ -6290,6 +6424,14 @@
 "type": "Figure"
 }
 }
+},
+"4d18caed": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "0.weight (32, 10)\n0.bias (32,)\n2.weight (6, 32)\n2.bias (6,)",
+"required": [],
+"vars": {}
 },
 "4d91e447": {
 "image": false,
@@ -6508,6 +6650,31 @@
 "required": [],
 "vars": {}
 },
+"4f5d35fa": {
+"image": false,
+"label": "Small and large mini-batches",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "batch  16: 6.0 s, val acc 0.703\nbatch 512: 1.2 s, val acc 0.668",
+"required": [],
+"unstable": true,
+"vars": {
+"hist": {
+"columns": [
+"epoch",
+"train_loss",
+"val_loss",
+"val_acc"
+],
+"shape": [
+40,
+4
+],
+"sum": 922.045,
+"type": "DataFrame"
+},
+"start": 1797395886.2444
+}
+},
 "4f667603": {
 "image": false,
 "label": "Q2",
@@ -6538,40 +6705,6 @@
 "sum": 362833536.008,
 "type": "GeoDataFrame"
 }
-}
-},
-"4f80cbe6": {
-"image": false,
-"label": "Q1",
-"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
-"output": "70150",
-"required": [],
-"vars": {}
-},
-"4f9ac4b4": {
-"image": false,
-"label": "Q2",
-"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
-"output": "0.683 0.686",
-"required": [],
-"vars": {
-"best_epoch": {
-"len": 4,
-"name": "37",
-"sum": 40.179,
-"type": "Series"
-}
-}
-},
-"4faf1e04": {
-"image": false,
-"label": "Smaller and bigger networks",
-"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
-"output": "epoch   1  loss 1.936\nepoch  50  loss 1.301\nepoch 100  loss 1.118\nepoch 200  loss 1.015\nepoch 300  loss 0.877\n4 neurons: 74 parameters, 0.660 of training cells right\nepoch   1  loss 1.763\nepoch  50  loss 0.781\nepoch 100  loss 0.701\nepoch 200  loss 0.661\nepoch 300  loss 0.641\n128 neurons: 2182 parameters, 0.744 of training cells right",
-"required": [],
-"vars": {
-"n_params": 2182,
-"right": 0.7442
 }
 },
 "4fb8e525": {
@@ -6788,6 +6921,74 @@
 "required": [],
 "vars": {}
 },
+"512a7c35": {
+"image": false,
+"label": "A map from the saved model",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "network  WorldCover\ntree cover       0.652       0.781\ngrassland        0.220       0.152\ncropland         0.067       0.040\nbuilt-up         0.029       0.008\nbare / sparse    0.020       0.017\nwater            0.013       0.003",
+"required": [],
+"vars": {
+"X_all": {
+"type": "Tensor"
+},
+"predicted": {
+"dtype": "i",
+"nan": 0,
+"shape": [
+706067
+],
+"sum": 412365.0,
+"type": "ndarray"
+},
+"shares": {
+"columns": [
+"network",
+"WorldCover"
+],
+"shape": [
+6,
+2
+],
+"sum": 2.0,
+"type": "DataFrame"
+}
+}
+},
+"514bdc21": {
+"image": false,
+"label": "Where do the maps disagree?",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "disagreement in tree cover: 0.136",
+"required": [],
+"vars": {
+"ax": {
+"type": "Axes"
+},
+"differ": {
+"dtype": "f",
+"nan": 145,
+"shape": [
+1006,
+702
+],
+"sum": 120056.0,
+"type": "ndarray"
+},
+"fig": {
+"type": "Figure"
+},
+"in_forest": {
+"dtype": "b",
+"nan": 0,
+"shape": [
+1006,
+702
+],
+"sum": 551110.0,
+"type": "ndarray"
+}
+}
+},
 "51b96a0e": {
 "image": false,
 "label": "Q3",
@@ -6943,14 +7144,6 @@
 }
 }
 },
-"5311f30b": {
-"image": false,
-"label": "Q3",
-"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
-"output": "epoch   1  loss 1.795\nepoch  50  loss 1.216\nepoch 100  loss 1.044\nepoch 200  loss 0.922\nepoch 300  loss 0.847\n0.672",
-"required": [],
-"vars": {}
-},
 "534030e9": {
 "image": false,
 "label": "Seeds and the classes on the other date",
@@ -6995,6 +7188,52 @@
 "vars": {
 "apr_mean_mm": 58.3333,
 "jul_mean_mm": 327.3333
+}
+},
+"53fa8911": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "np.float64(0.1700348550491667)",
+"required": [],
+"vars": {}
+},
+"540eac10": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "torch.Size([3, 4])\ntensor([12, 15, 18, 21])",
+"required": [],
+"vars": {
+"numbers": {
+"type": "Tensor"
+}
+}
+},
+"541a4ea9": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "EPSG:32645 2.9",
+"required": [],
+"vars": {
+"back": {
+"columns": [
+"area_km2",
+"confidence",
+"before",
+"after",
+"method",
+"note",
+"geometry"
+],
+"shape": [
+245,
+7
+],
+"sum": 151.469,
+"type": "GeoDataFrame"
+}
 }
 },
 "5423dc36": {
@@ -7049,14 +7288,6 @@
 "type": "DataArray"
 }
 }
-},
-"54f28557": {
-"image": false,
-"label": "Q1",
-"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
-"output": "352",
-"required": [],
-"vars": {}
 },
 "56b3aea2": {
 "image": false,
@@ -7161,38 +7392,11 @@
 }
 }
 },
-"57e9232b": {
-"image": false,
-"label": "Q3",
-"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
-"output": "['tree cover', 'tree cover', 'grassland', 'tree cover', 'tree cover'] ['tree cover', 'tree cover', 'tree cover', 'tree cover', 'tree cover']",
-"required": [],
-"vars": {
-"first5": {
-"items": [
-0,
-0,
-1,
-0,
-0
-],
-"type": "list"
-}
-}
-},
 "58336660": {
 "image": false,
 "label": "Q1",
 "lesson": "B_Vector/B04_Coordinate_reference_systems.ipynb",
 "output": "<Geographic 2D CRS: EPSG:4326>\nName: WGS 84\nAxis Info [ellipsoidal]:\n- Lat[north]: Geodetic latitude (degree)\n- Lon[east]: Geodetic longitude (degree)\nArea of Use:\n- name: World.\n- bounds: (-180.0, -90.0, 180.0, 90.0)\nDatum: World Geodetic System 1984 ensemble\n- Ellipsoid: WGS 84\n- Prime Meridian: Greenwich",
-"required": [],
-"vars": {}
-},
-"58346002": {
-"image": false,
-"label": "Q2",
-"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
-"output": "1.63\n5.88",
 "required": [],
 "vars": {}
 },
@@ -7871,18 +8075,6 @@
 }
 }
 },
-"59e5e191": {
-"image": false,
-"label": "Area by confidence class",
-"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
-"output": "low       0.43\nmedium    1.09\nhigh      1.38\nName: count, dtype: float64",
-"required": [],
-"vars": {
-"levels": {
-"type": "Categorical"
-}
-}
-},
 "5a192009": {
 "image": false,
 "label": "Q1",
@@ -7983,6 +8175,14 @@
 "label": "Q1",
 "lesson": "C_Raster/C01_What_a_raster_is.ipynb",
 "output": "439",
+"required": [],
+"vars": {}
+},
+"5c514ec9": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "11",
 "required": [],
 "vars": {}
 },
@@ -8164,37 +8364,6 @@
 60
 ],
 "type": "DataArray"
-}
-}
-},
-"5e7ce110": {
-"image": false,
-"label": "How sure is the U-Net?",
-"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
-"output": "cells with top probability below 0.5: 0.069",
-"required": [],
-"vars": {
-"ax": {
-"type": "Axes"
-},
-"fig": {
-"type": "Figure"
-},
-"im": {
-"type": "AxesImage"
-},
-"probabilities": {
-"type": "Tensor"
-},
-"top": {
-"dtype": "f",
-"nan": 0,
-"shape": [
-1006,
-702
-],
-"sum": 615649.615,
-"type": "ndarray"
 }
 }
 },
@@ -8490,6 +8659,14 @@
 "required": [],
 "vars": {}
 },
+"603b8840": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "",
+"required": [],
+"vars": {}
+},
 "608797c8": {
 "image": false,
 "label": "Q1",
@@ -8545,14 +8722,6 @@
 "width_km": 58.9266
 }
 },
-"612ec420": {
-"image": false,
-"label": "Q1",
-"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
-"output": "['weights', 'mean', 'std', 'hidden', 'bands', 'codes']",
-"required": [],
-"vars": {}
-},
 "616665a7": {
 "image": false,
 "label": "Q2",
@@ -8568,21 +8737,6 @@
 ],
 "sum": 30.0,
 "type": "ndarray"
-}
-}
-},
-"618cacf8": {
-"image": false,
-"label": "Q2",
-"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
-"output": "epoch         16.000\ntrain_loss     0.624\nval_loss       1.102\nName: 15, dtype: float64",
-"required": [],
-"vars": {
-"best_row": {
-"len": 4,
-"name": "15",
-"sum": 18.341,
-"type": "Series"
 }
 }
 },
@@ -8666,32 +8820,6 @@
 "required": [],
 "vars": {}
 },
-"635cec2f": {
-"image": false,
-"label": "Q2",
-"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
-"output": "EPSG:32645 2.9",
-"required": [],
-"vars": {
-"back": {
-"columns": [
-"area_km2",
-"confidence",
-"before",
-"after",
-"method",
-"note",
-"geometry"
-],
-"shape": [
-245,
-7
-],
-"sum": 151.469,
-"type": "GeoDataFrame"
-}
-}
-},
 "63cd33a6": {
 "image": false,
 "label": "Review 1 · A band table for both dates",
@@ -8720,6 +8848,14 @@
 "label": "Q1",
 "lesson": "C_Raster/C07_Vector_and_raster_together.ipynb",
 "output": "37.5",
+"required": [],
+"vars": {}
+},
+"64189f6e": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "0.99 0.47",
 "required": [],
 "vars": {}
 },
@@ -8761,2009 +8897,7 @@
 "required": [],
 "vars": {}
 },
-"65d2e038": {
-"image": false,
-"label": "Q1",
-"lesson": "C_Raster/C09_Spatial_autocorrelation.ipynb",
-"output": "array([ 81,  82,  99, 101, 117, 118])",
-"required": [],
-"vars": {}
-},
-"66245a30": {
-"image": false,
-"label": "Review 4 · Save MNDWI with rioxarray",
-"lesson": "D_Imagery/D02_Spectral_indices.ipynb",
-"output": "('float32',) nan EPSG:32645\ncells above 0: 1425",
-"required": [],
-"vars": {
-"mndwi_path": {
-"type": "PosixPath"
-},
-"saved": {
-"dtype": "f",
-"nan": 25,
-"shape": [
-1006,
-702
-],
-"sum": -407915.668,
-"type": "ndarray"
-},
-"src": {
-"type": "DatasetReader"
-}
-}
-},
-"664f1d03": {
-"image": false,
-"label": "Q3",
-"lesson": "D_Imagery/D01_Satellite_images_and_spectral_bands.ipynb",
-"output": "0 0\n1 0\n2 0\n3 0\n4 0\n5 0\n6 0\n7 0\n8 0\n9 0",
-"required": [],
-"vars": {}
-},
-"66cb8758": {
-"image": false,
-"label": "Q1",
-"lesson": "B_Vector/B03_GeoDataFrames_and_file_formats.ipynb",
-"output": "Index(['district', 'district_code', 'province_code', 'geometry'], dtype='object')",
-"required": [],
-"vars": {}
-},
-"66e047a7": {
-"image": false,
-"label": "Review 4 · Will the map label fit?",
-"lesson": "A_Python/A02_Numbers_and_text.ipynb",
-"output": "NAMCHE BAZAAR (3,440 m)\nCharacters: 23\nFits in 15 characters: False",
-"required": [],
-"vars": {
-"elevation_m": 3440,
-"label": "NAMCHE BAZAAR (3,440 m)",
-"town": "namche bazaar"
-}
-},
-"66e34f74": {
-"image": false,
-"label": "Q2",
-"lesson": "B_Vector/B11_Making_a_beautiful_map.ipynb",
-"output": "",
-"required": [],
-"vars": {
-"ax": {
-"type": "Axes"
-},
-"fig": {
-"type": "Figure"
-},
-"spot": {
-"type": "Point"
-}
-}
-},
-"66e51aeb": {
-"image": false,
-"label": "Q1",
-"lesson": "A_Python/A04_Dictionaries_and_decisions.ipynb",
-"output": "Gandaki",
-"required": [],
-"vars": {}
-},
-"675ae83a": {
-"image": false,
-"label": "Q3",
-"lesson": "C_Raster/C03_Clip_mask_and_subset.ipynb",
-"output": "122.2\n122.6",
-"required": [],
-"vars": {
-"n_bkt": 145368
-}
-},
-"67af7171": {
-"image": false,
-"label": "Review 3 · Where is the ground above 2,500 m?",
-"lesson": "C_Raster/C02_Plotting_rasters.ipynb",
-"output": "",
-"required": [],
-"vars": {
-"ax": {
-"type": "Axes"
-},
-"fig": {
-"type": "Figure"
-},
-"high_ground": {
-"dtype": "f",
-"nan": 3313288,
-"shape": [
-1620,
-2160
-],
-"sum": 185912.0,
-"type": "ndarray"
-},
-"share_pct": 5.313
-}
-},
-"67cec248": {
-"image": false,
-"label": "Q3",
-"lesson": "D_Imagery/D06_Image_time_series_and_data_cubes.ipynb",
-"output": "B04 0.056\nB08 0.276\nB11 0.203",
-"required": [],
-"vars": {
-"median_refl": 0.2029
-}
-},
-"67dd5836": {
-"image": false,
-"label": "Q1",
-"lesson": "C_Raster/C09_Spatial_autocorrelation.ipynb",
-"output": "1.0",
-"required": [],
-"vars": {}
-},
-"67e8d651": {
-"image": false,
-"label": "Q3",
-"lesson": "D_Imagery/D04_Land_cover_classification.ipynb",
-"output": "B02      0.116\nB04      0.127\nMNDWI    0.132\ndtype: float64",
-"required": [],
-"vars": {
-"forest_no_ndvi": {
-"type": "RandomForestClassifier"
-},
-"no_ndvi": {
-"items": [
-"B02",
-"B03",
-"B04",
-"B05",
-"B06",
-"B07",
-"B08",
-"B8A",
-"B11",
-"B12",
-"MNDWI"
-],
-"type": "list"
-}
-}
-},
-"682bd558": {
-"image": false,
-"label": "Review 4 · Landslides near a headquarters, by spatial join",
-"lesson": "B_Vector/B09_Spatial_joins_and_overlays.ipynb",
-"output": "69 pairs\n59 unique landslides\nname\nKusma           9\nBaglung         7\nTamghas         6\nBeni            5\nManma           4\nBhojpur         3\nTaplejung       3\nBhaktapur       3\nDamauli         2\nGorkha          2\nTansen          2\nKathmandu       2\nIlam            2\nPhidim          1\nSyangja         1\nMangalsen       1\nRamechhap       1\nJajarkot        1\nSalyan          1\nOkhaldhunga     1\nLalitpur        1\nBidur           1\nPokhara         1\nLibang          1\nDhulikhel       1\nDailekh         1\nBharatpur       1\nChautara        1\nDadeldhura      1\nPyuthan         1\nSindhulimadi    1\nDhadingbesi     1\nName: count, dtype: int64",
-"required": [],
-"vars": {
-"landslides_utm": {
-"columns": [
-"id",
-"date",
-"district",
-"province",
-"lat",
-"lon",
-"fatalities",
-"size",
-"trigger",
-"geometry"
-],
-"shape": [
-166,
-10
-],
-"sum": 1001885.206,
-"type": "GeoDataFrame"
-},
-"near_hq": {
-"columns": [
-"id",
-"date",
-"district",
-"province",
-"lat",
-"lon",
-"fatalities",
-"size",
-"trigger",
-"geometry",
-"index_right",
-"name",
-"hq_district"
-],
-"shape": [
-69,
-13
-],
-"sum": 412296.687,
-"type": "GeoDataFrame"
-}
-}
-},
-"68330fb5": {
-"image": false,
-"label": "Review 3 · How much of each Bagmati district is near its hea",
-"lesson": "B_Vector/B09_Spatial_joins_and_overlays.ipynb",
-"output": "district  pct_near\n0         Bhaktapur     100.0\n9         Kathmandu      54.5\n2           Nuwakot      25.6\n7            Rasuwa      20.9\n6   Kabhrepalanchok      20.8\n10         Lalitpur      20.3\n11        Ramechhap      16.4\n5           Dhading      16.4\n3           Dolakha      14.2\n4     Sindhupalchok      12.6\n8        Makawanpur      12.5\n12         Sindhuli      12.5\n1          Chitawan      11.2",
-"required": [],
-"vars": {
-"bagmati_own": {
-"columns": [
-"district",
-"area_km2"
-],
-"shape": [
-13,
-2
-],
-"sum": 3391.15,
-"type": "DataFrame"
-},
-"full": {
-"columns": [
-"district",
-"district_km2"
-],
-"shape": [
-77,
-2
-],
-"sum": 148016.856,
-"type": "DataFrame"
-},
-"share": {
-"columns": [
-"district",
-"area_km2",
-"district_km2",
-"pct_near"
-],
-"shape": [
-13,
-4
-],
-"sum": 24020.967,
-"type": "DataFrame"
-}
-}
-},
-"684df252": {
-"image": false,
-"label": "Q2",
-"lesson": "C_Raster/C06_Terrain_analysis.ipynb",
-"output": "26.6",
-"required": [],
-"vars": {
-"south": {
-"dtype": "b",
-"nan": 0,
-"shape": [
-1687,
-1991
-],
-"sum": 855840.0,
-"type": "ndarray"
-}
-}
-},
-"68d7c709": {
-"image": false,
-"label": "Q2",
-"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
-"output": "",
-"required": [],
-"vars": {}
-},
-"692ca08a": {
-"image": false,
-"label": "Q2",
-"lesson": "B_Vector/B06_Joins_and_dissolve.ipynb",
-"output": "Gandaki",
-"required": [],
-"vars": {
-"mustang": {
-"columns": [
-"district",
-"district_code",
-"province_code",
-"geometry",
-"province_number",
-"province"
-],
-"shape": [
-1,
-6
-],
-"sum": 4.0,
-"type": "GeoDataFrame"
-}
-}
-},
-"696f217f": {
-"image": false,
-"label": "Q3",
-"lesson": "C_Raster/C06_Terrain_analysis.ipynb",
-"output": "34.7 84.9",
-"required": [],
-"vars": {
-"dz_c30": {
-"dtype": "f",
-"nan": 0,
-"shape": [
-5,
-6
-],
-"sum": 15.5,
-"type": "ndarray"
-},
-"dz_r30": {
-"dtype": "f",
-"nan": 0,
-"shape": [
-5,
-6
-],
-"sum": 38.833,
-"type": "ndarray"
-},
-"slope_30_deg": {
-"dtype": "f",
-"nan": 0,
-"shape": [
-5,
-6
-],
-"sum": 2546.285,
-"type": "ndarray"
-}
-}
-},
-"697267ab": {
-"image": false,
-"label": "Q2",
-"lesson": "B_Vector/B03_GeoDataFrames_and_file_formats.ipynb",
-"output": "0    86.7299\n1    86.7139\n2    86.8528\ndtype: float64\n0    27.6866\n1    27.8047\n2    28.0029\ndtype: float64",
-"required": [],
-"vars": {}
-},
-"69e8738c": {
-"image": false,
-"label": "Q3",
-"lesson": "B_Vector/B01_Maps_and_coordinates.ipynb",
-"output": "(3, 4) 3200",
-"required": [],
-"vars": {
-"elev_m": {
-"dtype": "i",
-"nan": 0,
-"shape": [
-3,
-4
-],
-"sum": 37750.0,
-"type": "ndarray"
-}
-}
-},
-"6a32b6f3": {
-"image": false,
-"label": "Q3",
-"lesson": "C_Raster/C08_Interpolation.ipynb",
-"output": "",
-"required": [
-"ax"
-],
-"vars": {
-"ax": {
-"type": "Axes"
-},
-"fig": {
-"type": "Figure"
-}
-}
-},
-"6aaa19d4": {
-"image": false,
-"label": "Review 2 · Which way do the steep slopes face?",
-"lesson": "C_Raster/C06_Terrain_analysis.ipynb",
-"output": "N     12.0\nNE    11.2\nE     12.2\nSE    12.6\nS     15.5\nSW    14.0\nW     12.0\nNW    10.5\nName: count, dtype: float64",
-"required": [],
-"vars": {
-"counts": {
-"len": 8,
-"name": "count",
-"sum": 981453.0,
-"type": "Series"
-},
-"names": {
-"items": [
-"N",
-"NE",
-"E",
-"SE",
-"S",
-"SW",
-"W",
-"NW"
-],
-"type": "list"
-},
-"percent": {
-"len": 8,
-"name": "count",
-"sum": 100.0,
-"type": "Series"
-},
-"sector": {
-"dtype": "f",
-"nan": 0,
-"shape": [
-981453
-],
-"sum": 3441028.0,
-"type": "ndarray"
-},
-"steep": {
-"dtype": "b",
-"nan": 0,
-"shape": [
-1687,
-1991
-],
-"sum": 981453.0,
-"type": "ndarray"
-}
-}
-},
-"6ac56274": {
-"image": false,
-"label": "Q1",
-"lesson": "C_Raster/C09_Spatial_autocorrelation.ipynb",
-"output": "np.float64(0.9241831821580251)",
-"required": [],
-"vars": {}
-},
-"6b08e362": {
-"image": false,
-"label": "Q3",
-"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
-"output": "0.18572247 0.18572252988815308",
-"required": [],
-"vars": {
-"by_hand": {
-"dtype": "f",
-"nan": 0,
-"shape": [],
-"sum": 0.186,
-"type": "ndarray"
-},
-"by_torch": 0.1857
-}
-},
-"6b53c75b": {
-"image": false,
-"label": "Q1",
-"lesson": "A_Python/A10_Plotting_with_Matplotlib.ipynb",
-"output": "station  elevation_m  annual_mm\n0     Pokhara Airport          827       2672\n1   Kathmandu Airport         1337       1638\n2              Jomsom         2741        375\n3  Biratnagar Airport           72       1869\n4               Jumla         2363        856\n5            Chautara         1552       2607",
-"required": [],
-"vars": {}
-},
-"6bb31cb2": {
-"image": false,
-"label": "Q1",
-"lesson": "A_Python/A03_Lists_and_loops.ipynb",
-"output": "",
-"required": [
-"town_elevations_m"
-],
-"vars": {
-"town_elevations_m": {
-"items": [
-1400,
-822,
-2860,
-2720
-],
-"type": "list"
-}
-}
-},
-"6bb6e08b": {
-"image": false,
-"label": "Q2",
-"lesson": "C_Raster/C02_Plotting_rasters.ipynb",
-"output": "",
-"required": [],
-"vars": {
-"ax": {
-"type": "Axes"
-},
-"fig": {
-"type": "Figure"
-},
-"hs_se": {
-"dtype": "f",
-"nan": 0,
-"shape": [
-1620,
-2160
-],
-"sum": 2567678.764,
-"type": "ndarray"
-}
-}
-},
-"6bf692d6": {
-"image": false,
-"label": "Q3",
-"lesson": "A_Python/A07_Files_folders_and_paths.ipynb",
-"output": "Everest Koshi\nKanchenjunga Koshi\nLhotse Koshi\nMakalu Koshi\nCho Oyu Koshi\nDhaulagiri I Gandaki\nManaslu Gandaki\nAnnapurna I Gandaki",
-"required": [
-"peaks"
-],
-"vars": {
-"f": {
-"type": "TextIOWrapper"
-},
-"peaks": {
-"items": [
-{
-"items": {
-"first_ascent": "1953",
-"height_m": "8849",
-"lat": "27.9881",
-"lon": "86.9250",
-"name": "Everest",
-"province": "Koshi"
-},
-"type": "dict"
-},
-{
-"items": {
-"first_ascent": "1955",
-"height_m": "8586",
-"lat": "27.7025",
-"lon": "88.1475",
-"name": "Kanchenjunga",
-"province": "Koshi"
-},
-"type": "dict"
-},
-{
-"items": {
-"first_ascent": "1956",
-"height_m": "8516",
-"lat": "27.9617",
-"lon": "86.9333",
-"name": "Lhotse",
-"province": "Koshi"
-},
-"type": "dict"
-},
-{
-"items": {
-"first_ascent": "1955",
-"height_m": "8485",
-"lat": "27.8897",
-"lon": "87.0889",
-"name": "Makalu",
-"province": "Koshi"
-},
-"type": "dict"
-},
-{
-"items": {
-"first_ascent": "1954",
-"height_m": "8188",
-"lat": "28.0942",
-"lon": "86.6608",
-"name": "Cho Oyu",
-"province": "Koshi"
-},
-"type": "dict"
-},
-{
-"items": {
-"first_ascent": "1960",
-"height_m": "8167",
-"lat": "28.6967",
-"lon": "83.4875",
-"name": "Dhaulagiri I",
-"province": "Gandaki"
-},
-"type": "dict"
-},
-{
-"items": {
-"first_ascent": "1956",
-"height_m": "8163",
-"lat": "28.5497",
-"lon": "84.5597",
-"name": "Manaslu",
-"province": "Gandaki"
-},
-"type": "dict"
-},
-{
-"items": {
-"first_ascent": "1950",
-"height_m": "8091",
-"lat": "28.5961",
-"lon": "83.8203",
-"name": "Annapurna I",
-"province": "Gandaki"
-},
-"type": "dict"
-}
-],
-"type": "list"
-}
-}
-},
-"6c5c5268": {
-"image": false,
-"label": "Q3",
-"lesson": "A_Python/A09_Pandas_tables.ipynb",
-"output": "province\nBagmati    2122.5\nGandaki    1523.5\nKarnali     856.0\nKoshi      1869.0\nName: annual_mm, dtype: float64\nprovince\nBagmati    2\nGandaki    2\nKarnali    1\nKoshi      1\nName: annual_mm, dtype: int64",
-"required": [],
-"vars": {
-"by_province": {
-"type": "SeriesGroupBy"
-}
-}
-},
-"6c8ae071": {
-"image": false,
-"label": "Review 2 · Landslides per district, after the fix",
-"lesson": "B_Vector/B06_Joins_and_dissolve.ipynb",
-"output": "district  count\n67  Sindhupalchok   17.0\n34          Kaski   10.0\n52         Parbat   10.0\n73         Tanahu    9.0\n22         Gorkha    8.0\n23          Gulmi    6.0\n31        Kalikot    6.0\n72        Syangja    6.0",
-"required": [],
-"vars": {
-"ax": {
-"type": "Axes"
-},
-"counts_fixed": {
-"columns": [
-"district",
-"count"
-],
-"shape": [
-48,
-2
-],
-"sum": 166.0,
-"type": "DataFrame"
-},
-"fig": {
-"type": "Figure"
-},
-"per_district": {
-"columns": [
-"district",
-"district_code",
-"province_code",
-"geometry",
-"count"
-],
-"shape": [
-77,
-5
-],
-"sum": 166.0,
-"type": "GeoDataFrame"
-}
-}
-},
-"6cf3869d": {
-"image": false,
-"label": "Q2",
-"lesson": "D_Imagery/D06_Image_time_series_and_data_cubes.ipynb",
-"output": "4 0.797",
-"required": [],
-"vars": {
-"forest_monthly": {
-"dims": [
-"time"
-],
-"shape": [
-60
-],
-"type": "DataArray"
-}
-}
-},
-"6d85bbe0": {
-"image": false,
-"label": "Q3",
-"lesson": "A_Python/A12_Scripts_modules_and_good_habits.ipynb",
-"output": "2504 5.0",
-"required": [],
-"vars": {
-"climb_m": 2504,
-"days": 5.008
-}
-},
-"6d9e0748": {
-"image": false,
-"label": "Q1",
-"lesson": "B_Vector/B07_Clip_and_select_by_location.ipynb",
-"output": "7",
-"required": [],
-"vars": {}
-},
-"6daa09d5": {
-"image": false,
-"label": "Review 2 · Is the north higher?",
-"lesson": "C_Raster/C05_Raster_algebra_and_reclassification.ipynb",
-"output": "north: 154.7 km² | south: 1.8 km²",
-"required": [],
-"vars": {
-"above_2500": {
-"dims": [
-"y",
-"x"
-],
-"shape": [
-1687,
-1991
-],
-"type": "DataArray"
-},
-"middle_y": 3073218.4935,
-"north_half": {
-"dims": [
-"y"
-],
-"shape": [
-1687
-],
-"type": "DataArray"
-},
-"north_km2": 154.7406,
-"south_km2": 1.7586
-}
-},
-"6dc3acb5": {
-"image": false,
-"label": "Q2",
-"lesson": "D_Imagery/D04_Land_cover_classification.ipynb",
-"output": "grassland        1.03\ncropland         0.95\ntree cover       0.46\nbuilt-up         0.37\nbare / sparse    0.24\nwater            0.03\nName: count, dtype: float64",
-"required": [],
-"vars": {
-"in_strip_2020": {
-"len": 6,
-"name": "count",
-"sum": 7727.0,
-"type": "Series"
-}
-}
-},
-"6e2bc39e": {
-"image": false,
-"label": "Q1",
-"lesson": "C_Raster/C08_Interpolation.ipynb",
-"output": "np.float64(1537.976754903574)",
-"required": [],
-"vars": {}
-},
-"6e587a75": {
-"image": false,
-"label": "Review 2 · Line plus interpolated residuals",
-"lesson": "C_Raster/C08_Interpolation.ipynb",
-"output": "450.4",
-"required": [],
-"vars": {
-"a": -0.218,
-"b": 1843.3188,
-"combo_errors_mm": {
-"items": [
-391.7317,
--411.4509,
-167.78,
--682.8895,
--338.2947,
--61.3519,
-302.6522,
-454.4515,
--318.9423,
-363.1274,
-243.0893,
-190.7938,
--208.7973,
--115.4942,
--894.0423,
--312.8598,
-49.0702,
--575.6623,
--160.8973,
-16.03,
--340.868,
--351.6198,
-296.0296,
--1204.8627,
--193.7949,
-582.7229,
--345.3236,
-181.7139,
--0.8241,
-559.9562,
--103.2797,
-364.7214,
-35.3891,
-893.6063,
--158.4114,
-619.844,
--284.932,
--188.0126,
-125.6137,
-433.8604,
--209.7824,
-1069.753,
-681.1953,
-479.9325,
-244.1462,
--426.1913,
-263.0305,
-43.6868,
--33.5698,
--1027.102,
--1167.5217,
-61.035,
--82.6495,
-6.0069,
--179.3311,
-197.586,
-112.8134,
-297.732,
--859.4652,
--86.0684,
--201.9907,
-525.8431,
-54.3786,
-138.0624,
-465.592,
--1863.8441,
--236.6538,
--223.5319,
--97.5849,
-997.575,
-305.5471,
--603.699,
--601.6576,
-662.3183,
-31.7203,
--121.7083,
-35.5038,
--351.5962,
-236.845,
--189.6127,
-403.0452,
-240.5319,
--118.6166,
-303.7256,
-239.5577,
-493.6688,
--712.7579,
--48.1174,
--122.9347,
-280.5827,
-128.0224,
--359.4758,
-484.5887,
-99.9342,
-85.9047,
-230.9841,
--514.4401,
-396.8579,
--24.4426,
--311.2199,
--143.6935,
-37.9846,
--361.1908,
-252.0702,
--177.1731,
-442.3333,
-297.5863,
-127.2115,
--126.7686
-],
-"type": "list"
-},
-"keep": {
-"dtype": "b",
-"nan": 0,
-"shape": [
-109
-],
-"sum": 108.0,
-"type": "ndarray"
-},
-"residual_here": -152.6529,
-"residuals": {
-"dtype": "f",
-"nan": 0,
-"shape": [
-108
-],
-"sum": 0.0,
-"type": "ndarray"
-}
-}
-},
-"6e5d42f1": {
-"image": false,
-"label": "Q1",
-"lesson": "B_Vector/B01_Maps_and_coordinates.ipynb",
-"output": "name      lat      lon\n0       Everest  27.9881  86.9250\n1  Kanchenjunga  27.7025  88.1475\n2        Lhotse  27.9617  86.9333\n3        Makalu  27.8897  87.0889\n4       Cho Oyu  28.0942  86.6608\n5  Dhaulagiri I  28.6967  83.4875\n6       Manaslu  28.5497  84.5597\n7   Annapurna I  28.5961  83.8203",
-"required": [],
-"vars": {}
-},
-"6e645417": {
-"image": false,
-"label": "Q1",
-"lesson": "C_Raster/C03_Clip_mask_and_subset.ipynb",
-"output": "681279",
-"required": [],
-"vars": {}
-},
-"6e75976e": {
-"image": false,
-"label": "Q3",
-"lesson": "A_Python/A02_Numbers_and_text.ipynb",
-"output": "True",
-"required": [],
-"vars": {
-"dhaulagiri_m": 8167,
-"manaslu_m": 8163
-}
-},
-"6e80cb18": {
-"image": false,
-"label": "Q3",
-"lesson": "A_Python/A03_Lists_and_loops.ipynb",
-"output": "The lists have 4 names and 4 elevations.",
-"required": [
-"towns",
-"town_elevations_m"
-],
-"vars": {
-"town_elevations_m": {
-"items": [
-1400,
-822,
-2860,
-2720
-],
-"type": "list"
-},
-"towns": {
-"items": [
-"Kathmandu",
-"Pokhara",
-"Lukla",
-"Jomsom"
-],
-"type": "list"
-}
-}
-},
-"6e9cfc02": {
-"image": false,
-"label": "Q3",
-"lesson": "C_Raster/C03_Clip_mask_and_subset.ipynb",
-"output": "(100, 100) 1272 1325 1298.0",
-"required": [],
-"vars": {
-"durbar_m": {
-"dtype": "i",
-"nan": 0,
-"shape": [
-100,
-100
-],
-"sum": 12979649.0,
-"type": "ndarray"
-},
-"src": {
-"type": "DatasetReader"
-}
-}
-},
-"6ea91d01": {
-"image": false,
-"label": "Q1",
-"lesson": "C_Raster/C01_What_a_raster_is.ipynb",
-"output": "np.float64(1435.0)",
-"required": [],
-"vars": {}
-},
-"6ec7e1fc": {
-"image": false,
-"label": "Q2",
-"lesson": "C_Raster/C03_Clip_mask_and_subset.ipynb",
-"output": "85.19986111111112 27.820138888888888\n85.19986111111112 28.000138888888888",
-"required": [],
-"vars": {}
-},
-"6f55b44f": {
-"image": false,
-"label": "Q3",
-"lesson": "D_Imagery/D02_Spectral_indices.ipynb",
-"output": "702989\n99.5",
-"required": [],
-"vars": {
-"big": {
-"dtype": "i",
-"nan": 0,
-"shape": [],
-"sum": 702989.0,
-"type": "ndarray"
-}
-}
-},
-"6f775f47": {
-"image": false,
-"label": "Q1",
-"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
-"output": "epoch       19.000000\nval_miou     0.370954\nName: 18, dtype: float64",
-"required": [],
-"vars": {}
-},
-"6fe875ae": {
-"image": false,
-"label": "Q1",
-"lesson": "B_Vector/B07_Clip_and_select_by_location.ipynb",
-"output": "district district_code province_code  \\\n74  Taplejung        NP0101          NP01   \n\n                                             geometry  \n74  MULTIPOLYGON (((88.06798 27.43835, 88.05006 27...",
-"required": [],
-"vars": {}
-},
-"6ff22fac": {
-"image": false,
-"label": "Q3",
-"lesson": "B_Vector/B09_Spatial_joins_and_overlays.ipynb",
-"output": "province_code\nNP04    53\nNP03    47\nNP05    23\nNP01    17\nNP06    16\nNP07    10\nName: count, dtype: int64\n166",
-"required": [],
-"vars": {
-"per_province": {
-"len": 6,
-"name": "count",
-"sum": 166.0,
-"type": "Series"
-}
-}
-},
-"70037ac9": {
-"image": false,
-"label": "Review 3 · Four tiles into one",
-"lesson": "C_Raster/C04_Reproject_resample_and_mosaic.ipynb",
-"output": "[(810, 1080), (810, 1080), (810, 1080), (810, 1080)]\n(1620, 2160) True",
-"required": [],
-"vars": {
-"mosaic_4": {
-"dims": [
-"y",
-"x"
-],
-"shape": [
-1620,
-2160
-],
-"type": "DataArray"
-},
-"quadrants": {
-"items": [
-{
-"dims": [
-"y",
-"x"
-],
-"shape": [
-810,
-1080
-],
-"type": "DataArray"
-},
-{
-"dims": [
-"y",
-"x"
-],
-"shape": [
-810,
-1080
-],
-"type": "DataArray"
-},
-{
-"dims": [
-"y",
-"x"
-],
-"shape": [
-810,
-1080
-],
-"type": "DataArray"
-},
-{
-"dims": [
-"y",
-"x"
-],
-"shape": [
-810,
-1080
-],
-"type": "DataArray"
-}
-],
-"type": "list"
-}
-}
-},
-"7021f49e": {
-"image": false,
-"label": "Q1",
-"lesson": "D_Imagery/D05_Roads_and_networks.ipynb",
-"output": "3",
-"required": [],
-"vars": {}
-},
-"702ff12c": {
-"image": false,
-"label": "Q3",
-"lesson": "A_Python/A04_Dictionaries_and_decisions.ipynb",
-"output": "Cho Oyu 8188\nDhaulagiri I 8167\nManaslu 8163",
-"required": [],
-"vars": {}
-},
-"70ddd9db": {
-"image": false,
-"label": "Review 1 · Save a window with rasterio",
-"lesson": "C_Raster/C03_Clip_mask_and_subset.ipynb",
-"output": "True\nBoundingBox(left=85.19986111111112, bottom=27.55013888888889, right=85.54986111111111, top=27.820138888888888)\n(85.19986111111112, 27.55013888888889, 85.54986111111111, 27.820138888888888)",
-"required": [
-"profile"
-],
-"vars": {
-"dst": {
-"type": "DatasetWriter"
-},
-"profile": {
-"type": "Profile"
-},
-"src": {
-"type": "DatasetReader"
-},
-"win_bounds": {
-"items": [
-85.1999,
-27.5501,
-85.5499,
-27.8201
-],
-"type": "tuple"
-},
-"window_path": {
-"type": "PosixPath"
-}
-}
-},
-"70eec4ca": {
-"image": false,
-"label": "Q3",
-"lesson": "A_Python/A11_Dates_and_time_series.ipynb",
-"output": "2009-07-01 place\nKathmandu    24.9\nMelamchi     91.9\nName: 2009-07-01 00:00:00, dtype: float64",
-"required": [
-"diff_mm"
-],
-"vars": {
-"biggest_day": {
-"type": "Timestamp"
-},
-"diff_mm": {
-"len": 8766,
-"name": "None",
-"sum": -5307.2,
-"type": "Series"
-}
-}
-},
-"7112d24e": {
-"image": true,
-"label": "Q2",
-"lesson": "B_Vector/B12_Interactive_web_maps.ipynb",
-"output": "",
-"required": [],
-"vars": {
-"m2": {
-"type": "Map"
-}
-}
-},
-"719aa0cd": {
-"image": false,
-"label": "Review 4 · One map with every shape",
-"lesson": "B_Vector/B02_Points_lines_and_polygons.ipynb",
-"output": "",
-"required": [],
-"vars": {
-"ax": {
-"type": "Axes"
-},
-"fig": {
-"type": "Figure"
-},
-"points": {
-"items": [
-{
-"type": "Point"
-},
-{
-"type": "Point"
-},
-{
-"type": "Point"
-},
-{
-"type": "Point"
-},
-{
-"type": "Point"
-},
-{
-"type": "Point"
-},
-{
-"type": "Point"
-},
-{
-"type": "Point"
-}
-],
-"type": "list"
-}
-}
-},
-"71bea409": {
-"image": false,
-"label": "Q1",
-"lesson": "C_Raster/C06_Terrain_analysis.ipynb",
-"output": "99.4",
-"required": [],
-"vars": {}
-},
-"71d0a5e1": {
-"image": false,
-"label": "Q2",
-"lesson": "A_Python/A02_Numbers_and_text.ipynb",
-"output": "27.99",
-"required": [],
-"vars": {
-"latitude": 27.9881
-}
-},
-"7212d377": {
-"image": false,
-"label": "Q3",
-"lesson": "A_Python/A11_Dates_and_time_series.ipynb",
-"output": "['02/07/2021', '15/06/2021', '28/05/2021']\nDatetimeIndex(['2021-05-28', '2021-06-15', '2021-07-02'], dtype='datetime64[ns]', freq=None)",
-"required": [],
-"vars": {
-"visits": {
-"items": [
-"02/07/2021",
-"15/06/2021",
-"28/05/2021"
-],
-"type": "list"
-}
-}
-},
-"7240e77e": {
-"image": false,
-"label": "Q2",
-"lesson": "A_Python/A10_Plotting_with_Matplotlib.ipynb",
-"output": "",
-"required": [],
-"vars": {
-"ax": {
-"type": "Axes"
-},
-"fig": {
-"type": "Figure"
-},
-"trek_alt_ft": {
-"items": [
-9383.2024,
-11286.0896,
-17598.4258
-],
-"type": "list"
-}
-}
-},
-"724d9cc6": {
-"image": false,
-"label": "Q3",
-"lesson": "A_Python/A03_Lists_and_loops.ipynb",
-"output": "[8849, 8586, 8516, 8485]",
-"required": [],
-"vars": {
-"top_heights_m": {
-"items": [
-8849,
-8586,
-8516,
-8485
-],
-"type": "list"
-}
-}
-},
-"726e4784": {
-"image": false,
-"label": "Q3",
-"lesson": "C_Raster/C03_Clip_mask_and_subset.ipynb",
-"output": "district  inside_pct       note\n0        Bhaktapur        99.7      whole\n1          Dhading         1.4  part only\n2  Kabhrepalanchok        42.4  part only\n3        Kathmandu        99.1      whole\n4         Lalitpur        40.7  part only\n5       Makawanpur         1.9  part only\n6          Nuwakot        46.9  part only\n7           Rasuwa         2.2  part only\n8    Sindhupalchok        39.8  part only",
-"required": [
-"coverage"
-],
-"vars": {
-"coverage": {
-"columns": [
-"district",
-"inside_km2",
-"district_km2",
-"mean_m",
-"max_m",
-"inside_pct",
-"note"
-],
-"shape": [
-9,
-7
-],
-"sum": 54123.8,
-"type": "DataFrame"
-}
-}
-},
-"730aff3d": {
-"image": false,
-"label": "Q2",
-"lesson": "B_Vector/B05_Selecting_by_attribute.ipynb",
-"output": "2              Baglung\n22              Gorkha\n34               Kaski\n38             Lamjung\n41              Manang\n44             Mustang\n45              Myagdi\n46    Nawalparasi East\n52              Parbat\n72             Syangja\n73              Tanahu\nName: district, dtype: object",
-"required": [
-"gandaki"
-],
-"vars": {
-"gandaki": {
-"columns": [
-"district",
-"district_code",
-"province_code",
-"geometry"
-],
-"shape": [
-11,
-4
-],
-"type": "GeoDataFrame"
-}
-}
-},
-"7336013c": {
-"image": false,
-"label": "Q3",
-"lesson": "A_Python/A07_Files_folders_and_paths.ipynb",
-"output": "16",
-"required": [],
-"vars": {
-"count_deadly": 16
-}
-},
-"734e0825": {
-"image": false,
-"label": "Q3",
-"lesson": "C_Raster/C06_Terrain_analysis.ipynb",
-"output": "20.0 30.0",
-"required": [],
-"vars": {
-"c90": {
-"dtype": "f",
-"nan": 9617,
-"shape": [
-563,
-664
-],
-"sum": 1792.468,
-"type": "ndarray"
-},
-"dem_90": {
-"dtype": "f",
-"nan": 8637,
-"shape": [
-563,
-664
-],
-"sum": 559383947.213,
-"type": "ndarray"
-},
-"r90": {
-"dtype": "f",
-"nan": 9895,
-"shape": [
-563,
-664
-],
-"sum": -5609.094,
-"type": "ndarray"
-},
-"slope_90": {
-"dtype": "f",
-"nan": 10849,
-"shape": [
-563,
-664
-],
-"sum": 7542461.167,
-"type": "ndarray"
-}
-}
-},
-"7353c838": {
-"image": false,
-"label": "Q1",
-"lesson": "C_Raster/C05_Raster_algebra_and_reclassification.ipynb",
-"output": "525.3",
-"required": [],
-"vars": {}
-},
-"73774b10": {
-"image": false,
-"label": "Q2",
-"lesson": "D_Imagery/D03_Change_detection_Melamchi_flood.ipynb",
-"output": "1.88 0.19",
-"required": [],
-"vars": {
-"valid": {
-"dtype": "i",
-"nan": 0,
-"shape": [],
-"sum": 706084.0,
-"type": "ndarray"
-}
-}
-},
-"737818fa": {
-"image": false,
-"label": "Q3",
-"lesson": "B_Vector/B03_GeoDataFrames_and_file_formats.ipynb",
-"output": "75 Point    75\nName: count, dtype: int64\n\n      name                   geometry\n0  Baglung   POINT (83.58971 28.2731)\n1  Baitadi  POINT (80.42525 29.55731)\n2     Beni  POINT (83.55886 28.35001)",
-"required": [
-"hq"
-],
-"vars": {
-"hq": {
-"columns": [
-"name",
-"geometry"
-],
-"shape": [
-75,
-2
-],
-"type": "GeoDataFrame"
-}
-}
-},
-"739007b9": {
-"image": false,
-"label": "Q2",
-"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
-"output": "[0.029 0.046 0.039 0.081 0.193 0.229 0.245 0.253 0.159 0.089]",
-"required": [],
-"vars": {
-"means": {
-"dtype": "f",
-"nan": 0,
-"shape": [
-10
-],
-"sum": 1.362,
-"type": "ndarray"
-}
-}
-},
-"73917df9": {
-"image": false,
-"label": "Q1",
-"lesson": "B_Vector/B04_Coordinate_reference_systems.ipynb",
-"output": "np.float64(78.4)",
-"required": [],
-"vars": {}
-},
-"73f1e381": {
-"image": false,
-"label": "Review 4 · A reproducible practice table",
-"lesson": "A_Python/A12_Scripts_modules_and_good_habits.ipynb",
-"output": "3445 mm in total (made-up data)",
-"required": [],
-"vars": {
-"check": {
-"columns": [
-"month",
-"rain_mm"
-],
-"shape": [
-12,
-2
-],
-"sum": 3445.0,
-"type": "DataFrame"
-},
-"made_up": {
-"columns": [
-"month",
-"rain_mm"
-],
-"shape": [
-12,
-2
-],
-"sum": 3445.0,
-"type": "DataFrame"
-},
-"rng": {
-"type": "Generator"
-}
-}
-},
-"7407bc3b": {
-"image": false,
-"label": "Q1",
-"lesson": "C_Raster/C07_Vector_and_raster_together.ipynb",
-"output": "[{'mean': 1445.6201074668938},\n {'mean': 1392.522539098436},\n {'mean': 1325.6840392014826},\n {'mean': 1553.2969228347008},\n {'mean': 1535.5110253859025},\n {'mean': 1801.594626235486},\n {'mean': 1467.8832795161106},\n {'mean': 1427.5677878606748},\n {'mean': 1684.4754594767303}]",
-"required": [],
-"vars": {}
-},
-"74508ca6": {
-"image": false,
-"label": "Q3",
-"lesson": "A_Python/A07_Files_folders_and_paths.ipynb",
-"output": "nepal_peaks.csv True\nrainfall_monthly_2025.csv True\nlandslides_nepal.csv True\ndistricts.csv False",
-"required": [],
-"vars": {
-"path": {
-"type": "PosixPath"
-}
-}
-},
-"7518239d": {
-"image": false,
-"label": "Q1",
-"lesson": "B_Vector/B04_Coordinate_reference_systems.ipynb",
-"output": "11    2240.518054\ndtype: float64",
-"required": [],
-"vars": {}
-},
-"751f0f47": {
-"image": false,
-"label": "Q1",
-"lesson": "A_Python/A05_Functions.ipynb",
-"output": "Kanchenjunga: 8,586 m (28,169 ft)",
-"required": [],
-"vars": {}
-},
-"753e7d3a": {
-"image": false,
-"label": "Q1",
-"lesson": "C_Raster/C04_Reproject_resample_and_mosaic.ipynb",
-"output": "8.98",
-"required": [],
-"vars": {}
-},
-"755d8a51": {
-"image": false,
-"label": "Review 3 · Peaks in feet, saved to a file",
-"lesson": "A_Python/A07_Files_folders_and_paths.ipynb",
-"output": "name,height_m,height_ft\nEverest,8849,29032\nKanchenjunga,8586,28169\nLhotse,8516,27940\nMakalu,8485,27838\nCho Oyu,8188,26864\nDhaulagiri I,8167,26795\nManaslu,8163,26781\nAnnapurna I,8091,26545",
-"required": [
-"height_m"
-],
-"vars": {
-"f": {
-"type": "TextIOWrapper"
-},
-"feet_file": {
-"type": "PosixPath"
-},
-"height_m": 8091,
-"peaks": {
-"items": [
-{
-"items": {
-"first_ascent": "1953",
-"height_m": "8849",
-"lat": "27.9881",
-"lon": "86.9250",
-"name": "Everest",
-"province": "Koshi"
-},
-"type": "dict"
-},
-{
-"items": {
-"first_ascent": "1955",
-"height_m": "8586",
-"lat": "27.7025",
-"lon": "88.1475",
-"name": "Kanchenjunga",
-"province": "Koshi"
-},
-"type": "dict"
-},
-{
-"items": {
-"first_ascent": "1956",
-"height_m": "8516",
-"lat": "27.9617",
-"lon": "86.9333",
-"name": "Lhotse",
-"province": "Koshi"
-},
-"type": "dict"
-},
-{
-"items": {
-"first_ascent": "1955",
-"height_m": "8485",
-"lat": "27.8897",
-"lon": "87.0889",
-"name": "Makalu",
-"province": "Koshi"
-},
-"type": "dict"
-},
-{
-"items": {
-"first_ascent": "1954",
-"height_m": "8188",
-"lat": "28.0942",
-"lon": "86.6608",
-"name": "Cho Oyu",
-"province": "Koshi"
-},
-"type": "dict"
-},
-{
-"items": {
-"first_ascent": "1960",
-"height_m": "8167",
-"lat": "28.6967",
-"lon": "83.4875",
-"name": "Dhaulagiri I",
-"province": "Gandaki"
-},
-"type": "dict"
-},
-{
-"items": {
-"first_ascent": "1956",
-"height_m": "8163",
-"lat": "28.5497",
-"lon": "84.5597",
-"name": "Manaslu",
-"province": "Gandaki"
-},
-"type": "dict"
-},
-{
-"items": {
-"first_ascent": "1950",
-"height_m": "8091",
-"lat": "28.5961",
-"lon": "83.8203",
-"name": "Annapurna I",
-"province": "Gandaki"
-},
-"type": "dict"
-}
-],
-"type": "list"
-},
-"writer": {
-"type": "writer"
-}
-}
-},
-"759822d3": {
-"image": false,
-"label": "Q3",
-"lesson": "A_Python/A08_NumPy_arrays.ipynb",
-"output": "[[0 0 0 1 0 0]\n [0 1 1 1 1 0]\n [1 1 0 0 0 1]\n [0 1 0 0 1 1]\n [0 1 1 1 1 0]]\n15",
-"required": [],
-"vars": {
-"middle": {
-"dtype": "b",
-"nan": 0,
-"shape": [
-5,
-6
-],
-"sum": 15.0,
-"type": "ndarray"
-}
-}
-},
-"759a7686": {
-"image": false,
-"label": "Q3",
-"lesson": "B_Vector/B09_Spatial_joins_and_overlays.ipynb",
-"output": "166",
-"required": [],
-"vars": {
-"checked": {
-"columns": [
-"id",
-"date",
-"district_left",
-"province_x",
-"lat",
-"lon",
-"fatalities",
-"size",
-"trigger",
-"geometry",
-"index_right",
-"district_right",
-"district_code",
-"province_code",
-"province_number",
-"province_y"
-],
-"shape": [
-166,
-16
-],
-"sum": 1009662.206,
-"type": "GeoDataFrame"
-},
-"names": {
-"columns": [
-"province_code",
-"province_number",
-"province"
-],
-"shape": [
-7,
-3
-],
-"sum": 28.0,
-"type": "DataFrame"
-}
-}
-},
-"75a62dae": {
-"image": false,
-"label": "Q1",
-"lesson": "D_Imagery/D04_Land_cover_classification.ipynb",
-"output": "B02       12\nB03       25\nB04      125\nB05        0\nB06        0\nB07        0\nB08        3\nB8A        0\nB11        0\nB12        0\nNDVI     128\nMNDWI     25\ndtype: int64",
-"required": [],
-"vars": {}
-},
-"75c1576a": {
-"image": false,
-"label": "Q3",
-"lesson": "A_Python/A01_Python_as_your_calculator.ipynb",
-"output": "9600\n0.96\n400",
-"required": [],
-"vars": {}
-},
-"75dd23f0": {
-"image": false,
-"label": "Q3",
-"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
-"output": "-0.2 0.33\n-0.4 0.62",
-"required": [],
-"vars": {
-"other": {
-"dtype": "b",
-"nan": 0,
-"shape": [
-1006,
-702
-],
-"sum": 5899.0,
-"type": "ndarray"
-}
-}
-},
-"7693b68e": {
-"image": false,
-"label": "Q1",
-"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
-"output": "np.int64(49)",
-"required": [],
-"vars": {}
-},
-"76f9831b": {
-"image": false,
-"label": "Q3",
-"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
-"output": "",
-"required": [],
-"vars": {}
-},
-"76fac742": {
-"image": false,
-"label": "Q3",
-"lesson": "D_Imagery/D04_Land_cover_classification.ipynb",
-"output": "",
-"required": [],
-"vars": {
-"axes": {
-"dtype": "O",
-"shape": [
-2
-],
-"type": "ndarray"
-},
-"fig": {
-"type": "Figure"
-}
-}
-},
-"774d77a4": {
-"image": false,
-"label": "Review 2 · Landslide counts with a name check",
-"lesson": "A_Python/A12_Scripts_modules_and_good_habits.ipynb",
-"output": "missing from map: {'Tehrathum', 'Tanahun', 'Makwanpur', 'Kavrepalanchok', 'Chitwan'}\n{'Achham': 2, 'Baglung': 5, 'Baitadi': 2, 'Bajhang': 1, 'Bhaktapur': 2, 'Bhojpur': 4, 'Chitawan': 2, 'Dadeldhura': 1, 'Dailekh': 1, 'Darchula': 1, 'Dhading': 3, 'Dolakha': 5, 'Doti': 3, 'Gorkha': 8, 'Gulmi': 6, 'Ilam': 2, 'Jajarkot': 2, 'Kalikot': 6, 'Kaski': 10, 'Kathmandu': 2, 'Kabhrepalanchok': 3, 'Khotang': 1, 'Lalitpur': 1, 'Lamjung': 2, 'Makawanpur': 1, 'Mugu': 3, 'Myagdi': 3, 'Nuwakot': 3, 'Okhaldhunga': 1, 'Palpa': 5, 'Panchthar': 1, 'Parbat': 10, 'Pyuthan': 4, 'Ramechhap': 1, 'Rasuwa': 5, 'Rolpa': 4, 'Rukum East': 1, 'Rukum West': 3, 'Rupandehi': 3, 'Salyan': 1, 'Sindhuli': 2, 'Sindhupalchok': 17, 'Solukhumbu': 2, 'Syangja': 6, 'Tanahu': 9, 'Taplejung': 3, 'Terhathum': 1, 'Udayapur': 2}",
-"required": [],
-"vars": {
-"counts": {
-"items": {
-"Achham": 2,
-"Baglung": 5,
-"Baitadi": 2,
-"Bajhang": 1,
-"Bhaktapur": 2,
-"Bhojpur": 4,
-"Chitawan": 2,
-"Dadeldhura": 1,
-"Dailekh": 1,
-"Darchula": 1,
-"Dhading": 3,
-"Dolakha": 5,
-"Doti": 3,
-"Gorkha": 8,
-"Gulmi": 6,
-"Ilam": 2,
-"Jajarkot": 2,
-"Kabhrepalanchok": 3,
-"Kalikot": 6,
-"Kaski": 10,
-"Kathmandu": 2,
-"Khotang": 1,
-"Lalitpur": 1,
-"Lamjung": 2,
-"Makawanpur": 1,
-"Mugu": 3,
-"Myagdi": 3,
-"Nuwakot": 3,
-"Okhaldhunga": 1,
-"Palpa": 5,
-"Panchthar": 1,
-"Parbat": 10,
-"Pyuthan": 4,
-"Ramechhap": 1,
-"Rasuwa": 5,
-"Rolpa": 4,
-"Rukum East": 1,
-"Rukum West": 3,
-"Rupandehi": 3,
-"Salyan": 1,
-"Sindhuli": 2,
-"Sindhupalchok": 17,
-"Solukhumbu": 2,
-"Syangja": 6,
-"Tanahu": 9,
-"Taplejung": 3,
-"Terhathum": 1,
-"Udayapur": 2
-},
-"type": "dict"
-},
-"names": {
-"items": [
-"'Achham'",
-"'Baglung'",
-"'Baitadi'",
-"'Bajhang'",
-"'Bhaktapur'",
-"'Bhojpur'",
-"'Chitwan'",
-"'Dadeldhura'",
-"'Dailekh'",
-"'Darchula'",
-"'Dhading'",
-"'Dolakha'",
-"'Doti'",
-"'Gorkha'",
-"'Gulmi'",
-"'Ilam'",
-"'Jajarkot'",
-"'Kalikot'",
-"'Kaski'",
-"'Kathmandu'",
-"'Kavrepalanchok'",
-"'Khotang'",
-"'Lalitpur'",
-"'Lamjung'",
-"'Makwanpur'",
-"'Mugu'",
-"'Myagdi'",
-"'Nuwakot'",
-"'Okhaldhunga'",
-"'Palpa'",
-"'Panchthar'",
-"'Parbat'",
-"'Pyuthan'",
-"'Ramechhap'",
-"'Rasuwa'",
-"'Rolpa'",
-"'Rukum East'",
-"'Rukum West'",
-"'Rupandehi'",
-"'Salyan'",
-"'Sindhuli'",
-"'Sindhupalchok'",
-"'Solukhumbu'",
-"'Syangja'",
-"'Tanahun'",
-"'Taplejung'",
-"'Tehrathum'",
-"'Udayapur'"
-],
-"len": 48,
-"type": "set"
-},
-"slides": {
-"columns": [
-"id",
-"date",
-"district",
-"province",
-"lat",
-"lon",
-"fatalities",
-"size",
-"trigger"
-],
-"shape": [
-166,
-9
-],
-"sum": 1001885.206,
-"type": "DataFrame"
-}
-}
-},
-"776b12a9": {
-"image": false,
-"label": "Q3",
-"lesson": "A_Python/A11_Dates_and_time_series.ipynb",
-"output": "2095.9 3697.1",
-"required": [],
-"vars": {
-"total_2015_mm": 2095.9,
-"total_2021_mm": 3697.1
-}
-},
-"777afed9": {
+"65987f34": {
 "image": false,
 "label": "The other model",
 "lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
@@ -11150,6 +9284,2074 @@
 }
 }
 },
+"65d2e038": {
+"image": false,
+"label": "Q1",
+"lesson": "C_Raster/C09_Spatial_autocorrelation.ipynb",
+"output": "array([ 81,  82,  99, 101, 117, 118])",
+"required": [],
+"vars": {}
+},
+"6615bdc2": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "",
+"required": [],
+"vars": {}
+},
+"66245a30": {
+"image": false,
+"label": "Review 4 · Save MNDWI with rioxarray",
+"lesson": "D_Imagery/D02_Spectral_indices.ipynb",
+"output": "('float32',) nan EPSG:32645\ncells above 0: 1425",
+"required": [],
+"vars": {
+"mndwi_path": {
+"type": "PosixPath"
+},
+"saved": {
+"dtype": "f",
+"nan": 25,
+"shape": [
+1006,
+702
+],
+"sum": -407915.668,
+"type": "ndarray"
+},
+"src": {
+"type": "DatasetReader"
+}
+}
+},
+"664f1d03": {
+"image": false,
+"label": "Q3",
+"lesson": "D_Imagery/D01_Satellite_images_and_spectral_bands.ipynb",
+"output": "0 0\n1 0\n2 0\n3 0\n4 0\n5 0\n6 0\n7 0\n8 0\n9 0",
+"required": [],
+"vars": {}
+},
+"66cb8758": {
+"image": false,
+"label": "Q1",
+"lesson": "B_Vector/B03_GeoDataFrames_and_file_formats.ipynb",
+"output": "Index(['district', 'district_code', 'province_code', 'geometry'], dtype='object')",
+"required": [],
+"vars": {}
+},
+"66e047a7": {
+"image": false,
+"label": "Review 4 · Will the map label fit?",
+"lesson": "A_Python/A02_Numbers_and_text.ipynb",
+"output": "NAMCHE BAZAAR (3,440 m)\nCharacters: 23\nFits in 15 characters: False",
+"required": [],
+"vars": {
+"elevation_m": 3440,
+"label": "NAMCHE BAZAAR (3,440 m)",
+"town": "namche bazaar"
+}
+},
+"66e34f74": {
+"image": false,
+"label": "Q2",
+"lesson": "B_Vector/B11_Making_a_beautiful_map.ipynb",
+"output": "",
+"required": [],
+"vars": {
+"ax": {
+"type": "Axes"
+},
+"fig": {
+"type": "Figure"
+},
+"spot": {
+"type": "Point"
+}
+}
+},
+"66e51aeb": {
+"image": false,
+"label": "Q1",
+"lesson": "A_Python/A04_Dictionaries_and_decisions.ipynb",
+"output": "Gandaki",
+"required": [],
+"vars": {}
+},
+"675ae83a": {
+"image": false,
+"label": "Q3",
+"lesson": "C_Raster/C03_Clip_mask_and_subset.ipynb",
+"output": "122.2\n122.6",
+"required": [],
+"vars": {
+"n_bkt": 145368
+}
+},
+"67af7171": {
+"image": false,
+"label": "Review 3 · Where is the ground above 2,500 m?",
+"lesson": "C_Raster/C02_Plotting_rasters.ipynb",
+"output": "",
+"required": [],
+"vars": {
+"ax": {
+"type": "Axes"
+},
+"fig": {
+"type": "Figure"
+},
+"high_ground": {
+"dtype": "f",
+"nan": 3313288,
+"shape": [
+1620,
+2160
+],
+"sum": 185912.0,
+"type": "ndarray"
+},
+"share_pct": 5.313
+}
+},
+"67cec248": {
+"image": false,
+"label": "Q3",
+"lesson": "D_Imagery/D06_Image_time_series_and_data_cubes.ipynb",
+"output": "B04 0.056\nB08 0.276\nB11 0.203",
+"required": [],
+"vars": {
+"median_refl": 0.2029
+}
+},
+"67dd5836": {
+"image": false,
+"label": "Q1",
+"lesson": "C_Raster/C09_Spatial_autocorrelation.ipynb",
+"output": "1.0",
+"required": [],
+"vars": {}
+},
+"67e8d651": {
+"image": false,
+"label": "Q3",
+"lesson": "D_Imagery/D04_Land_cover_classification.ipynb",
+"output": "B02      0.116\nB04      0.127\nMNDWI    0.132\ndtype: float64",
+"required": [],
+"vars": {
+"forest_no_ndvi": {
+"type": "RandomForestClassifier"
+},
+"no_ndvi": {
+"items": [
+"B02",
+"B03",
+"B04",
+"B05",
+"B06",
+"B07",
+"B08",
+"B8A",
+"B11",
+"B12",
+"MNDWI"
+],
+"type": "list"
+}
+}
+},
+"682bd558": {
+"image": false,
+"label": "Review 4 · Landslides near a headquarters, by spatial join",
+"lesson": "B_Vector/B09_Spatial_joins_and_overlays.ipynb",
+"output": "69 pairs\n59 unique landslides\nname\nKusma           9\nBaglung         7\nTamghas         6\nBeni            5\nManma           4\nBhojpur         3\nTaplejung       3\nBhaktapur       3\nDamauli         2\nGorkha          2\nTansen          2\nKathmandu       2\nIlam            2\nPhidim          1\nSyangja         1\nMangalsen       1\nRamechhap       1\nJajarkot        1\nSalyan          1\nOkhaldhunga     1\nLalitpur        1\nBidur           1\nPokhara         1\nLibang          1\nDhulikhel       1\nDailekh         1\nBharatpur       1\nChautara        1\nDadeldhura      1\nPyuthan         1\nSindhulimadi    1\nDhadingbesi     1\nName: count, dtype: int64",
+"required": [],
+"vars": {
+"landslides_utm": {
+"columns": [
+"id",
+"date",
+"district",
+"province",
+"lat",
+"lon",
+"fatalities",
+"size",
+"trigger",
+"geometry"
+],
+"shape": [
+166,
+10
+],
+"sum": 1001885.206,
+"type": "GeoDataFrame"
+},
+"near_hq": {
+"columns": [
+"id",
+"date",
+"district",
+"province",
+"lat",
+"lon",
+"fatalities",
+"size",
+"trigger",
+"geometry",
+"index_right",
+"name",
+"hq_district"
+],
+"shape": [
+69,
+13
+],
+"sum": 412296.687,
+"type": "GeoDataFrame"
+}
+}
+},
+"68330fb5": {
+"image": false,
+"label": "Review 3 · How much of each Bagmati district is near its hea",
+"lesson": "B_Vector/B09_Spatial_joins_and_overlays.ipynb",
+"output": "district  pct_near\n0         Bhaktapur     100.0\n9         Kathmandu      54.5\n2           Nuwakot      25.6\n7            Rasuwa      20.9\n6   Kabhrepalanchok      20.8\n10         Lalitpur      20.3\n11        Ramechhap      16.4\n5           Dhading      16.4\n3           Dolakha      14.2\n4     Sindhupalchok      12.6\n8        Makawanpur      12.5\n12         Sindhuli      12.5\n1          Chitawan      11.2",
+"required": [],
+"vars": {
+"bagmati_own": {
+"columns": [
+"district",
+"area_km2"
+],
+"shape": [
+13,
+2
+],
+"sum": 3391.15,
+"type": "DataFrame"
+},
+"full": {
+"columns": [
+"district",
+"district_km2"
+],
+"shape": [
+77,
+2
+],
+"sum": 148016.856,
+"type": "DataFrame"
+},
+"share": {
+"columns": [
+"district",
+"area_km2",
+"district_km2",
+"pct_near"
+],
+"shape": [
+13,
+4
+],
+"sum": 24020.967,
+"type": "DataFrame"
+}
+}
+},
+"684df252": {
+"image": false,
+"label": "Q2",
+"lesson": "C_Raster/C06_Terrain_analysis.ipynb",
+"output": "26.6",
+"required": [],
+"vars": {
+"south": {
+"dtype": "b",
+"nan": 0,
+"shape": [
+1687,
+1991
+],
+"sum": 855840.0,
+"type": "ndarray"
+}
+}
+},
+"692ca08a": {
+"image": false,
+"label": "Q2",
+"lesson": "B_Vector/B06_Joins_and_dissolve.ipynb",
+"output": "Gandaki",
+"required": [],
+"vars": {
+"mustang": {
+"columns": [
+"district",
+"district_code",
+"province_code",
+"geometry",
+"province_number",
+"province"
+],
+"shape": [
+1,
+6
+],
+"sum": 4.0,
+"type": "GeoDataFrame"
+}
+}
+},
+"696f217f": {
+"image": false,
+"label": "Q3",
+"lesson": "C_Raster/C06_Terrain_analysis.ipynb",
+"output": "34.7 84.9",
+"required": [],
+"vars": {
+"dz_c30": {
+"dtype": "f",
+"nan": 0,
+"shape": [
+5,
+6
+],
+"sum": 15.5,
+"type": "ndarray"
+},
+"dz_r30": {
+"dtype": "f",
+"nan": 0,
+"shape": [
+5,
+6
+],
+"sum": 38.833,
+"type": "ndarray"
+},
+"slope_30_deg": {
+"dtype": "f",
+"nan": 0,
+"shape": [
+5,
+6
+],
+"sum": 2546.285,
+"type": "ndarray"
+}
+}
+},
+"697267ab": {
+"image": false,
+"label": "Q2",
+"lesson": "B_Vector/B03_GeoDataFrames_and_file_formats.ipynb",
+"output": "0    86.7299\n1    86.7139\n2    86.8528\ndtype: float64\n0    27.6866\n1    27.8047\n2    28.0029\ndtype: float64",
+"required": [],
+"vars": {}
+},
+"69e8738c": {
+"image": false,
+"label": "Q3",
+"lesson": "B_Vector/B01_Maps_and_coordinates.ipynb",
+"output": "(3, 4) 3200",
+"required": [],
+"vars": {
+"elev_m": {
+"dtype": "i",
+"nan": 0,
+"shape": [
+3,
+4
+],
+"sum": 37750.0,
+"type": "ndarray"
+}
+}
+},
+"6a32b6f3": {
+"image": false,
+"label": "Q3",
+"lesson": "C_Raster/C08_Interpolation.ipynb",
+"output": "",
+"required": [
+"ax"
+],
+"vars": {
+"ax": {
+"type": "Axes"
+},
+"fig": {
+"type": "Figure"
+}
+}
+},
+"6aaa19d4": {
+"image": false,
+"label": "Review 2 · Which way do the steep slopes face?",
+"lesson": "C_Raster/C06_Terrain_analysis.ipynb",
+"output": "N     12.0\nNE    11.2\nE     12.2\nSE    12.6\nS     15.5\nSW    14.0\nW     12.0\nNW    10.5\nName: count, dtype: float64",
+"required": [],
+"vars": {
+"counts": {
+"len": 8,
+"name": "count",
+"sum": 981453.0,
+"type": "Series"
+},
+"names": {
+"items": [
+"N",
+"NE",
+"E",
+"SE",
+"S",
+"SW",
+"W",
+"NW"
+],
+"type": "list"
+},
+"percent": {
+"len": 8,
+"name": "count",
+"sum": 100.0,
+"type": "Series"
+},
+"sector": {
+"dtype": "f",
+"nan": 0,
+"shape": [
+981453
+],
+"sum": 3441028.0,
+"type": "ndarray"
+},
+"steep": {
+"dtype": "b",
+"nan": 0,
+"shape": [
+1687,
+1991
+],
+"sum": 981453.0,
+"type": "ndarray"
+}
+}
+},
+"6ac56274": {
+"image": false,
+"label": "Q1",
+"lesson": "C_Raster/C09_Spatial_autocorrelation.ipynb",
+"output": "np.float64(0.9241831821580251)",
+"required": [],
+"vars": {}
+},
+"6b09deff": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "0.7591521681824173 0.365033848142069",
+"required": [],
+"vars": {
+"other_map": {
+"dtype": "i",
+"nan": 0,
+"shape": [
+1006,
+702
+],
+"sum": 413310.0,
+"type": "ndarray"
+}
+}
+},
+"6b5258a4": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "np.int64(8)",
+"required": [],
+"vars": {}
+},
+"6b53c75b": {
+"image": false,
+"label": "Q1",
+"lesson": "A_Python/A10_Plotting_with_Matplotlib.ipynb",
+"output": "station  elevation_m  annual_mm\n0     Pokhara Airport          827       2672\n1   Kathmandu Airport         1337       1638\n2              Jomsom         2741        375\n3  Biratnagar Airport           72       1869\n4               Jumla         2363        856\n5            Chautara         1552       2607",
+"required": [],
+"vars": {}
+},
+"6bb31cb2": {
+"image": false,
+"label": "Q1",
+"lesson": "A_Python/A03_Lists_and_loops.ipynb",
+"output": "",
+"required": [
+"town_elevations_m"
+],
+"vars": {
+"town_elevations_m": {
+"items": [
+1400,
+822,
+2860,
+2720
+],
+"type": "list"
+}
+}
+},
+"6bb6e08b": {
+"image": false,
+"label": "Q2",
+"lesson": "C_Raster/C02_Plotting_rasters.ipynb",
+"output": "",
+"required": [],
+"vars": {
+"ax": {
+"type": "Axes"
+},
+"fig": {
+"type": "Figure"
+},
+"hs_se": {
+"dtype": "f",
+"nan": 0,
+"shape": [
+1620,
+2160
+],
+"sum": 2567678.764,
+"type": "ndarray"
+}
+}
+},
+"6bd7fa13": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "(8, 16, 9, 9)",
+"required": [
+"conv_same"
+],
+"vars": {}
+},
+"6bf692d6": {
+"image": false,
+"label": "Q3",
+"lesson": "A_Python/A07_Files_folders_and_paths.ipynb",
+"output": "Everest Koshi\nKanchenjunga Koshi\nLhotse Koshi\nMakalu Koshi\nCho Oyu Koshi\nDhaulagiri I Gandaki\nManaslu Gandaki\nAnnapurna I Gandaki",
+"required": [
+"peaks"
+],
+"vars": {
+"f": {
+"type": "TextIOWrapper"
+},
+"peaks": {
+"items": [
+{
+"items": {
+"first_ascent": "1953",
+"height_m": "8849",
+"lat": "27.9881",
+"lon": "86.9250",
+"name": "Everest",
+"province": "Koshi"
+},
+"type": "dict"
+},
+{
+"items": {
+"first_ascent": "1955",
+"height_m": "8586",
+"lat": "27.7025",
+"lon": "88.1475",
+"name": "Kanchenjunga",
+"province": "Koshi"
+},
+"type": "dict"
+},
+{
+"items": {
+"first_ascent": "1956",
+"height_m": "8516",
+"lat": "27.9617",
+"lon": "86.9333",
+"name": "Lhotse",
+"province": "Koshi"
+},
+"type": "dict"
+},
+{
+"items": {
+"first_ascent": "1955",
+"height_m": "8485",
+"lat": "27.8897",
+"lon": "87.0889",
+"name": "Makalu",
+"province": "Koshi"
+},
+"type": "dict"
+},
+{
+"items": {
+"first_ascent": "1954",
+"height_m": "8188",
+"lat": "28.0942",
+"lon": "86.6608",
+"name": "Cho Oyu",
+"province": "Koshi"
+},
+"type": "dict"
+},
+{
+"items": {
+"first_ascent": "1960",
+"height_m": "8167",
+"lat": "28.6967",
+"lon": "83.4875",
+"name": "Dhaulagiri I",
+"province": "Gandaki"
+},
+"type": "dict"
+},
+{
+"items": {
+"first_ascent": "1956",
+"height_m": "8163",
+"lat": "28.5497",
+"lon": "84.5597",
+"name": "Manaslu",
+"province": "Gandaki"
+},
+"type": "dict"
+},
+{
+"items": {
+"first_ascent": "1950",
+"height_m": "8091",
+"lat": "28.5961",
+"lon": "83.8203",
+"name": "Annapurna I",
+"province": "Gandaki"
+},
+"type": "dict"
+}
+],
+"type": "list"
+}
+}
+},
+"6c5c5268": {
+"image": false,
+"label": "Q3",
+"lesson": "A_Python/A09_Pandas_tables.ipynb",
+"output": "province\nBagmati    2122.5\nGandaki    1523.5\nKarnali     856.0\nKoshi      1869.0\nName: annual_mm, dtype: float64\nprovince\nBagmati    2\nGandaki    2\nKarnali    1\nKoshi      1\nName: annual_mm, dtype: int64",
+"required": [],
+"vars": {
+"by_province": {
+"type": "SeriesGroupBy"
+}
+}
+},
+"6c8ae071": {
+"image": false,
+"label": "Review 2 · Landslides per district, after the fix",
+"lesson": "B_Vector/B06_Joins_and_dissolve.ipynb",
+"output": "district  count\n67  Sindhupalchok   17.0\n34          Kaski   10.0\n52         Parbat   10.0\n73         Tanahu    9.0\n22         Gorkha    8.0\n23          Gulmi    6.0\n31        Kalikot    6.0\n72        Syangja    6.0",
+"required": [],
+"vars": {
+"ax": {
+"type": "Axes"
+},
+"counts_fixed": {
+"columns": [
+"district",
+"count"
+],
+"shape": [
+48,
+2
+],
+"sum": 166.0,
+"type": "DataFrame"
+},
+"fig": {
+"type": "Figure"
+},
+"per_district": {
+"columns": [
+"district",
+"district_code",
+"province_code",
+"geometry",
+"count"
+],
+"shape": [
+77,
+5
+],
+"sum": 166.0,
+"type": "GeoDataFrame"
+}
+}
+},
+"6cf3869d": {
+"image": false,
+"label": "Q2",
+"lesson": "D_Imagery/D06_Image_time_series_and_data_cubes.ipynb",
+"output": "4 0.797",
+"required": [],
+"vars": {
+"forest_monthly": {
+"dims": [
+"time"
+],
+"shape": [
+60
+],
+"type": "DataArray"
+}
+}
+},
+"6d85bbe0": {
+"image": false,
+"label": "Q3",
+"lesson": "A_Python/A12_Scripts_modules_and_good_habits.ipynb",
+"output": "2504 5.0",
+"required": [],
+"vars": {
+"climb_m": 2504,
+"days": 5.008
+}
+},
+"6d9e0748": {
+"image": false,
+"label": "Q1",
+"lesson": "B_Vector/B07_Clip_and_select_by_location.ipynb",
+"output": "7",
+"required": [],
+"vars": {}
+},
+"6daa09d5": {
+"image": false,
+"label": "Review 2 · Is the north higher?",
+"lesson": "C_Raster/C05_Raster_algebra_and_reclassification.ipynb",
+"output": "north: 154.7 km² | south: 1.8 km²",
+"required": [],
+"vars": {
+"above_2500": {
+"dims": [
+"y",
+"x"
+],
+"shape": [
+1687,
+1991
+],
+"type": "DataArray"
+},
+"middle_y": 3073218.4935,
+"north_half": {
+"dims": [
+"y"
+],
+"shape": [
+1687
+],
+"type": "DataArray"
+},
+"north_km2": 154.7406,
+"south_km2": 1.7586
+}
+},
+"6dc3acb5": {
+"image": false,
+"label": "Q2",
+"lesson": "D_Imagery/D04_Land_cover_classification.ipynb",
+"output": "grassland        1.03\ncropland         0.95\ntree cover       0.46\nbuilt-up         0.37\nbare / sparse    0.24\nwater            0.03\nName: count, dtype: float64",
+"required": [],
+"vars": {
+"in_strip_2020": {
+"len": 6,
+"name": "count",
+"sum": 7727.0,
+"type": "Series"
+}
+}
+},
+"6de2363a": {
+"image": false,
+"label": "How sure is the U-Net?",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "cells with top probability below 0.5: 0.069",
+"required": [],
+"vars": {
+"ax": {
+"type": "Axes"
+},
+"fig": {
+"type": "Figure"
+},
+"im": {
+"type": "AxesImage"
+},
+"probabilities": {
+"type": "Tensor"
+},
+"top": {
+"dtype": "f",
+"nan": 0,
+"shape": [
+1006,
+702
+],
+"sum": 615649.615,
+"type": "ndarray"
+}
+}
+},
+"6e2bc39e": {
+"image": false,
+"label": "Q1",
+"lesson": "C_Raster/C08_Interpolation.ipynb",
+"output": "np.float64(1537.976754903574)",
+"required": [],
+"vars": {}
+},
+"6e587a75": {
+"image": false,
+"label": "Review 2 · Line plus interpolated residuals",
+"lesson": "C_Raster/C08_Interpolation.ipynb",
+"output": "450.4",
+"required": [],
+"vars": {
+"a": -0.218,
+"b": 1843.3188,
+"combo_errors_mm": {
+"items": [
+391.7317,
+-411.4509,
+167.78,
+-682.8895,
+-338.2947,
+-61.3519,
+302.6522,
+454.4515,
+-318.9423,
+363.1274,
+243.0893,
+190.7938,
+-208.7973,
+-115.4942,
+-894.0423,
+-312.8598,
+49.0702,
+-575.6623,
+-160.8973,
+16.03,
+-340.868,
+-351.6198,
+296.0296,
+-1204.8627,
+-193.7949,
+582.7229,
+-345.3236,
+181.7139,
+-0.8241,
+559.9562,
+-103.2797,
+364.7214,
+35.3891,
+893.6063,
+-158.4114,
+619.844,
+-284.932,
+-188.0126,
+125.6137,
+433.8604,
+-209.7824,
+1069.753,
+681.1953,
+479.9325,
+244.1462,
+-426.1913,
+263.0305,
+43.6868,
+-33.5698,
+-1027.102,
+-1167.5217,
+61.035,
+-82.6495,
+6.0069,
+-179.3311,
+197.586,
+112.8134,
+297.732,
+-859.4652,
+-86.0684,
+-201.9907,
+525.8431,
+54.3786,
+138.0624,
+465.592,
+-1863.8441,
+-236.6538,
+-223.5319,
+-97.5849,
+997.575,
+305.5471,
+-603.699,
+-601.6576,
+662.3183,
+31.7203,
+-121.7083,
+35.5038,
+-351.5962,
+236.845,
+-189.6127,
+403.0452,
+240.5319,
+-118.6166,
+303.7256,
+239.5577,
+493.6688,
+-712.7579,
+-48.1174,
+-122.9347,
+280.5827,
+128.0224,
+-359.4758,
+484.5887,
+99.9342,
+85.9047,
+230.9841,
+-514.4401,
+396.8579,
+-24.4426,
+-311.2199,
+-143.6935,
+37.9846,
+-361.1908,
+252.0702,
+-177.1731,
+442.3333,
+297.5863,
+127.2115,
+-126.7686
+],
+"type": "list"
+},
+"keep": {
+"dtype": "b",
+"nan": 0,
+"shape": [
+109
+],
+"sum": 108.0,
+"type": "ndarray"
+},
+"residual_here": -152.6529,
+"residuals": {
+"dtype": "f",
+"nan": 0,
+"shape": [
+108
+],
+"sum": 0.0,
+"type": "ndarray"
+}
+}
+},
+"6e5d42f1": {
+"image": false,
+"label": "Q1",
+"lesson": "B_Vector/B01_Maps_and_coordinates.ipynb",
+"output": "name      lat      lon\n0       Everest  27.9881  86.9250\n1  Kanchenjunga  27.7025  88.1475\n2        Lhotse  27.9617  86.9333\n3        Makalu  27.8897  87.0889\n4       Cho Oyu  28.0942  86.6608\n5  Dhaulagiri I  28.6967  83.4875\n6       Manaslu  28.5497  84.5597\n7   Annapurna I  28.5961  83.8203",
+"required": [],
+"vars": {}
+},
+"6e645417": {
+"image": false,
+"label": "Q1",
+"lesson": "C_Raster/C03_Clip_mask_and_subset.ipynb",
+"output": "681279",
+"required": [],
+"vars": {}
+},
+"6e75976e": {
+"image": false,
+"label": "Q3",
+"lesson": "A_Python/A02_Numbers_and_text.ipynb",
+"output": "True",
+"required": [],
+"vars": {
+"dhaulagiri_m": 8167,
+"manaslu_m": 8163
+}
+},
+"6e80cb18": {
+"image": false,
+"label": "Q3",
+"lesson": "A_Python/A03_Lists_and_loops.ipynb",
+"output": "The lists have 4 names and 4 elevations.",
+"required": [
+"towns",
+"town_elevations_m"
+],
+"vars": {
+"town_elevations_m": {
+"items": [
+1400,
+822,
+2860,
+2720
+],
+"type": "list"
+},
+"towns": {
+"items": [
+"Kathmandu",
+"Pokhara",
+"Lukla",
+"Jomsom"
+],
+"type": "list"
+}
+}
+},
+"6e9cfc02": {
+"image": false,
+"label": "Q3",
+"lesson": "C_Raster/C03_Clip_mask_and_subset.ipynb",
+"output": "(100, 100) 1272 1325 1298.0",
+"required": [],
+"vars": {
+"durbar_m": {
+"dtype": "i",
+"nan": 0,
+"shape": [
+100,
+100
+],
+"sum": 12979649.0,
+"type": "ndarray"
+},
+"src": {
+"type": "DatasetReader"
+}
+}
+},
+"6ea91d01": {
+"image": false,
+"label": "Q1",
+"lesson": "C_Raster/C01_What_a_raster_is.ipynb",
+"output": "np.float64(1435.0)",
+"required": [],
+"vars": {}
+},
+"6ec7e1fc": {
+"image": false,
+"label": "Q2",
+"lesson": "C_Raster/C03_Clip_mask_and_subset.ipynb",
+"output": "85.19986111111112 27.820138888888888\n85.19986111111112 28.000138888888888",
+"required": [],
+"vars": {}
+},
+"6f17197a": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "",
+"required": [],
+"vars": {}
+},
+"6f55b44f": {
+"image": false,
+"label": "Q3",
+"lesson": "D_Imagery/D02_Spectral_indices.ipynb",
+"output": "702989\n99.5",
+"required": [],
+"vars": {
+"big": {
+"dtype": "i",
+"nan": 0,
+"shape": [],
+"sum": 702989.0,
+"type": "ndarray"
+}
+}
+},
+"6fe875ae": {
+"image": false,
+"label": "Q1",
+"lesson": "B_Vector/B07_Clip_and_select_by_location.ipynb",
+"output": "district district_code province_code  \\\n74  Taplejung        NP0101          NP01   \n\n                                             geometry  \n74  MULTIPOLYGON (((88.06798 27.43835, 88.05006 27...",
+"required": [],
+"vars": {}
+},
+"6ff22fac": {
+"image": false,
+"label": "Q3",
+"lesson": "B_Vector/B09_Spatial_joins_and_overlays.ipynb",
+"output": "province_code\nNP04    53\nNP03    47\nNP05    23\nNP01    17\nNP06    16\nNP07    10\nName: count, dtype: int64\n166",
+"required": [],
+"vars": {
+"per_province": {
+"len": 6,
+"name": "count",
+"sum": 166.0,
+"type": "Series"
+}
+}
+},
+"70037ac9": {
+"image": false,
+"label": "Review 3 · Four tiles into one",
+"lesson": "C_Raster/C04_Reproject_resample_and_mosaic.ipynb",
+"output": "[(810, 1080), (810, 1080), (810, 1080), (810, 1080)]\n(1620, 2160) True",
+"required": [],
+"vars": {
+"mosaic_4": {
+"dims": [
+"y",
+"x"
+],
+"shape": [
+1620,
+2160
+],
+"type": "DataArray"
+},
+"quadrants": {
+"items": [
+{
+"dims": [
+"y",
+"x"
+],
+"shape": [
+810,
+1080
+],
+"type": "DataArray"
+},
+{
+"dims": [
+"y",
+"x"
+],
+"shape": [
+810,
+1080
+],
+"type": "DataArray"
+},
+{
+"dims": [
+"y",
+"x"
+],
+"shape": [
+810,
+1080
+],
+"type": "DataArray"
+},
+{
+"dims": [
+"y",
+"x"
+],
+"shape": [
+810,
+1080
+],
+"type": "DataArray"
+}
+],
+"type": "list"
+}
+}
+},
+"7021f49e": {
+"image": false,
+"label": "Q1",
+"lesson": "D_Imagery/D05_Roads_and_networks.ipynb",
+"output": "3",
+"required": [],
+"vars": {}
+},
+"702ff12c": {
+"image": false,
+"label": "Q3",
+"lesson": "A_Python/A04_Dictionaries_and_decisions.ipynb",
+"output": "Cho Oyu 8188\nDhaulagiri I 8167\nManaslu 8163",
+"required": [],
+"vars": {}
+},
+"70ddd9db": {
+"image": false,
+"label": "Review 1 · Save a window with rasterio",
+"lesson": "C_Raster/C03_Clip_mask_and_subset.ipynb",
+"output": "True\nBoundingBox(left=85.19986111111112, bottom=27.55013888888889, right=85.54986111111111, top=27.820138888888888)\n(85.19986111111112, 27.55013888888889, 85.54986111111111, 27.820138888888888)",
+"required": [
+"profile"
+],
+"vars": {
+"dst": {
+"type": "DatasetWriter"
+},
+"profile": {
+"type": "Profile"
+},
+"src": {
+"type": "DatasetReader"
+},
+"win_bounds": {
+"items": [
+85.1999,
+27.5501,
+85.5499,
+27.8201
+],
+"type": "tuple"
+},
+"window_path": {
+"type": "PosixPath"
+}
+}
+},
+"70eec4ca": {
+"image": false,
+"label": "Q3",
+"lesson": "A_Python/A11_Dates_and_time_series.ipynb",
+"output": "2009-07-01 place\nKathmandu    24.9\nMelamchi     91.9\nName: 2009-07-01 00:00:00, dtype: float64",
+"required": [
+"diff_mm"
+],
+"vars": {
+"biggest_day": {
+"type": "Timestamp"
+},
+"diff_mm": {
+"len": 8766,
+"name": "None",
+"sum": -5307.2,
+"type": "Series"
+}
+}
+},
+"7112d24e": {
+"image": true,
+"label": "Q2",
+"lesson": "B_Vector/B12_Interactive_web_maps.ipynb",
+"output": "",
+"required": [],
+"vars": {
+"m2": {
+"type": "Map"
+}
+}
+},
+"712d39b4": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "np.int64(49)",
+"required": [],
+"vars": {}
+},
+"719aa0cd": {
+"image": false,
+"label": "Review 4 · One map with every shape",
+"lesson": "B_Vector/B02_Points_lines_and_polygons.ipynb",
+"output": "",
+"required": [],
+"vars": {
+"ax": {
+"type": "Axes"
+},
+"fig": {
+"type": "Figure"
+},
+"points": {
+"items": [
+{
+"type": "Point"
+},
+{
+"type": "Point"
+},
+{
+"type": "Point"
+},
+{
+"type": "Point"
+},
+{
+"type": "Point"
+},
+{
+"type": "Point"
+},
+{
+"type": "Point"
+},
+{
+"type": "Point"
+}
+],
+"type": "list"
+}
+}
+},
+"71bea409": {
+"image": false,
+"label": "Q1",
+"lesson": "C_Raster/C06_Terrain_analysis.ipynb",
+"output": "99.4",
+"required": [],
+"vars": {}
+},
+"71d0a5e1": {
+"image": false,
+"label": "Q2",
+"lesson": "A_Python/A02_Numbers_and_text.ipynb",
+"output": "27.99",
+"required": [],
+"vars": {
+"latitude": 27.9881
+}
+},
+"7212d377": {
+"image": false,
+"label": "Q3",
+"lesson": "A_Python/A11_Dates_and_time_series.ipynb",
+"output": "['02/07/2021', '15/06/2021', '28/05/2021']\nDatetimeIndex(['2021-05-28', '2021-06-15', '2021-07-02'], dtype='datetime64[ns]', freq=None)",
+"required": [],
+"vars": {
+"visits": {
+"items": [
+"02/07/2021",
+"15/06/2021",
+"28/05/2021"
+],
+"type": "list"
+}
+}
+},
+"7240e77e": {
+"image": false,
+"label": "Q2",
+"lesson": "A_Python/A10_Plotting_with_Matplotlib.ipynb",
+"output": "",
+"required": [],
+"vars": {
+"ax": {
+"type": "Axes"
+},
+"fig": {
+"type": "Figure"
+},
+"trek_alt_ft": {
+"items": [
+9383.2024,
+11286.0896,
+17598.4258
+],
+"type": "list"
+}
+}
+},
+"724d9cc6": {
+"image": false,
+"label": "Q3",
+"lesson": "A_Python/A03_Lists_and_loops.ipynb",
+"output": "[8849, 8586, 8516, 8485]",
+"required": [],
+"vars": {
+"top_heights_m": {
+"items": [
+8849,
+8586,
+8516,
+8485
+],
+"type": "list"
+}
+}
+},
+"726e4784": {
+"image": false,
+"label": "Q3",
+"lesson": "C_Raster/C03_Clip_mask_and_subset.ipynb",
+"output": "district  inside_pct       note\n0        Bhaktapur        99.7      whole\n1          Dhading         1.4  part only\n2  Kabhrepalanchok        42.4  part only\n3        Kathmandu        99.1      whole\n4         Lalitpur        40.7  part only\n5       Makawanpur         1.9  part only\n6          Nuwakot        46.9  part only\n7           Rasuwa         2.2  part only\n8    Sindhupalchok        39.8  part only",
+"required": [
+"coverage"
+],
+"vars": {
+"coverage": {
+"columns": [
+"district",
+"inside_km2",
+"district_km2",
+"mean_m",
+"max_m",
+"inside_pct",
+"note"
+],
+"shape": [
+9,
+7
+],
+"sum": 54123.8,
+"type": "DataFrame"
+}
+}
+},
+"730aff3d": {
+"image": false,
+"label": "Q2",
+"lesson": "B_Vector/B05_Selecting_by_attribute.ipynb",
+"output": "2              Baglung\n22              Gorkha\n34               Kaski\n38             Lamjung\n41              Manang\n44             Mustang\n45              Myagdi\n46    Nawalparasi East\n52              Parbat\n72             Syangja\n73              Tanahu\nName: district, dtype: object",
+"required": [
+"gandaki"
+],
+"vars": {
+"gandaki": {
+"columns": [
+"district",
+"district_code",
+"province_code",
+"geometry"
+],
+"shape": [
+11,
+4
+],
+"type": "GeoDataFrame"
+}
+}
+},
+"7336013c": {
+"image": false,
+"label": "Q3",
+"lesson": "A_Python/A07_Files_folders_and_paths.ipynb",
+"output": "16",
+"required": [],
+"vars": {
+"count_deadly": 16
+}
+},
+"734e0825": {
+"image": false,
+"label": "Q3",
+"lesson": "C_Raster/C06_Terrain_analysis.ipynb",
+"output": "20.0 30.0",
+"required": [],
+"vars": {
+"c90": {
+"dtype": "f",
+"nan": 9617,
+"shape": [
+563,
+664
+],
+"sum": 1792.468,
+"type": "ndarray"
+},
+"dem_90": {
+"dtype": "f",
+"nan": 8637,
+"shape": [
+563,
+664
+],
+"sum": 559383947.213,
+"type": "ndarray"
+},
+"r90": {
+"dtype": "f",
+"nan": 9895,
+"shape": [
+563,
+664
+],
+"sum": -5609.094,
+"type": "ndarray"
+},
+"slope_90": {
+"dtype": "f",
+"nan": 10849,
+"shape": [
+563,
+664
+],
+"sum": 7542461.167,
+"type": "ndarray"
+}
+}
+},
+"7353c838": {
+"image": false,
+"label": "Q1",
+"lesson": "C_Raster/C05_Raster_algebra_and_reclassification.ipynb",
+"output": "525.3",
+"required": [],
+"vars": {}
+},
+"73774b10": {
+"image": false,
+"label": "Q2",
+"lesson": "D_Imagery/D03_Change_detection_Melamchi_flood.ipynb",
+"output": "1.88 0.19",
+"required": [],
+"vars": {
+"valid": {
+"dtype": "i",
+"nan": 0,
+"shape": [],
+"sum": 706084.0,
+"type": "ndarray"
+}
+}
+},
+"737818fa": {
+"image": false,
+"label": "Q3",
+"lesson": "B_Vector/B03_GeoDataFrames_and_file_formats.ipynb",
+"output": "75 Point    75\nName: count, dtype: int64\n\n      name                   geometry\n0  Baglung   POINT (83.58971 28.2731)\n1  Baitadi  POINT (80.42525 29.55731)\n2     Beni  POINT (83.55886 28.35001)",
+"required": [
+"hq"
+],
+"vars": {
+"hq": {
+"columns": [
+"name",
+"geometry"
+],
+"shape": [
+75,
+2
+],
+"type": "GeoDataFrame"
+}
+}
+},
+"73917df9": {
+"image": false,
+"label": "Q1",
+"lesson": "B_Vector/B04_Coordinate_reference_systems.ipynb",
+"output": "np.float64(78.4)",
+"required": [],
+"vars": {}
+},
+"73f1e381": {
+"image": false,
+"label": "Review 4 · A reproducible practice table",
+"lesson": "A_Python/A12_Scripts_modules_and_good_habits.ipynb",
+"output": "3445 mm in total (made-up data)",
+"required": [],
+"vars": {
+"check": {
+"columns": [
+"month",
+"rain_mm"
+],
+"shape": [
+12,
+2
+],
+"sum": 3445.0,
+"type": "DataFrame"
+},
+"made_up": {
+"columns": [
+"month",
+"rain_mm"
+],
+"shape": [
+12,
+2
+],
+"sum": 3445.0,
+"type": "DataFrame"
+},
+"rng": {
+"type": "Generator"
+}
+}
+},
+"7407bc3b": {
+"image": false,
+"label": "Q1",
+"lesson": "C_Raster/C07_Vector_and_raster_together.ipynb",
+"output": "[{'mean': 1445.6201074668938},\n {'mean': 1392.522539098436},\n {'mean': 1325.6840392014826},\n {'mean': 1553.2969228347008},\n {'mean': 1535.5110253859025},\n {'mean': 1801.594626235486},\n {'mean': 1467.8832795161106},\n {'mean': 1427.5677878606748},\n {'mean': 1684.4754594767303}]",
+"required": [],
+"vars": {}
+},
+"74508ca6": {
+"image": false,
+"label": "Q3",
+"lesson": "A_Python/A07_Files_folders_and_paths.ipynb",
+"output": "nepal_peaks.csv True\nrainfall_monthly_2025.csv True\nlandslides_nepal.csv True\ndistricts.csv False",
+"required": [],
+"vars": {
+"path": {
+"type": "PosixPath"
+}
+}
+},
+"74a53697": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "",
+"required": [],
+"vars": {
+"ax": {
+"type": "Axes"
+},
+"fig": {
+"type": "Figure"
+}
+}
+},
+"74ad631d": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "epoch       19.000000\nval_miou     0.370954\nName: 18, dtype: float64",
+"required": [],
+"vars": {}
+},
+"7518239d": {
+"image": false,
+"label": "Q1",
+"lesson": "B_Vector/B04_Coordinate_reference_systems.ipynb",
+"output": "11    2240.518054\ndtype: float64",
+"required": [],
+"vars": {}
+},
+"751f0f47": {
+"image": false,
+"label": "Q1",
+"lesson": "A_Python/A05_Functions.ipynb",
+"output": "Kanchenjunga: 8,586 m (28,169 ft)",
+"required": [],
+"vars": {}
+},
+"753e7d3a": {
+"image": false,
+"label": "Q1",
+"lesson": "C_Raster/C04_Reproject_resample_and_mosaic.ipynb",
+"output": "8.98",
+"required": [],
+"vars": {}
+},
+"753f066a": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "np.float64(0.911)",
+"required": [],
+"vars": {
+"same": {
+"dtype": "b",
+"nan": 0,
+"shape": [
+700067
+],
+"sum": 637679.0,
+"type": "ndarray"
+}
+}
+},
+"755d8a51": {
+"image": false,
+"label": "Review 3 · Peaks in feet, saved to a file",
+"lesson": "A_Python/A07_Files_folders_and_paths.ipynb",
+"output": "name,height_m,height_ft\nEverest,8849,29032\nKanchenjunga,8586,28169\nLhotse,8516,27940\nMakalu,8485,27838\nCho Oyu,8188,26864\nDhaulagiri I,8167,26795\nManaslu,8163,26781\nAnnapurna I,8091,26545",
+"required": [
+"height_m"
+],
+"vars": {
+"f": {
+"type": "TextIOWrapper"
+},
+"feet_file": {
+"type": "PosixPath"
+},
+"height_m": 8091,
+"peaks": {
+"items": [
+{
+"items": {
+"first_ascent": "1953",
+"height_m": "8849",
+"lat": "27.9881",
+"lon": "86.9250",
+"name": "Everest",
+"province": "Koshi"
+},
+"type": "dict"
+},
+{
+"items": {
+"first_ascent": "1955",
+"height_m": "8586",
+"lat": "27.7025",
+"lon": "88.1475",
+"name": "Kanchenjunga",
+"province": "Koshi"
+},
+"type": "dict"
+},
+{
+"items": {
+"first_ascent": "1956",
+"height_m": "8516",
+"lat": "27.9617",
+"lon": "86.9333",
+"name": "Lhotse",
+"province": "Koshi"
+},
+"type": "dict"
+},
+{
+"items": {
+"first_ascent": "1955",
+"height_m": "8485",
+"lat": "27.8897",
+"lon": "87.0889",
+"name": "Makalu",
+"province": "Koshi"
+},
+"type": "dict"
+},
+{
+"items": {
+"first_ascent": "1954",
+"height_m": "8188",
+"lat": "28.0942",
+"lon": "86.6608",
+"name": "Cho Oyu",
+"province": "Koshi"
+},
+"type": "dict"
+},
+{
+"items": {
+"first_ascent": "1960",
+"height_m": "8167",
+"lat": "28.6967",
+"lon": "83.4875",
+"name": "Dhaulagiri I",
+"province": "Gandaki"
+},
+"type": "dict"
+},
+{
+"items": {
+"first_ascent": "1956",
+"height_m": "8163",
+"lat": "28.5497",
+"lon": "84.5597",
+"name": "Manaslu",
+"province": "Gandaki"
+},
+"type": "dict"
+},
+{
+"items": {
+"first_ascent": "1950",
+"height_m": "8091",
+"lat": "28.5961",
+"lon": "83.8203",
+"name": "Annapurna I",
+"province": "Gandaki"
+},
+"type": "dict"
+}
+],
+"type": "list"
+},
+"writer": {
+"type": "writer"
+}
+}
+},
+"759822d3": {
+"image": false,
+"label": "Q3",
+"lesson": "A_Python/A08_NumPy_arrays.ipynb",
+"output": "[[0 0 0 1 0 0]\n [0 1 1 1 1 0]\n [1 1 0 0 0 1]\n [0 1 0 0 1 1]\n [0 1 1 1 1 0]]\n15",
+"required": [],
+"vars": {
+"middle": {
+"dtype": "b",
+"nan": 0,
+"shape": [
+5,
+6
+],
+"sum": 15.0,
+"type": "ndarray"
+}
+}
+},
+"759a7686": {
+"image": false,
+"label": "Q3",
+"lesson": "B_Vector/B09_Spatial_joins_and_overlays.ipynb",
+"output": "166",
+"required": [],
+"vars": {
+"checked": {
+"columns": [
+"id",
+"date",
+"district_left",
+"province_x",
+"lat",
+"lon",
+"fatalities",
+"size",
+"trigger",
+"geometry",
+"index_right",
+"district_right",
+"district_code",
+"province_code",
+"province_number",
+"province_y"
+],
+"shape": [
+166,
+16
+],
+"sum": 1009662.206,
+"type": "GeoDataFrame"
+},
+"names": {
+"columns": [
+"province_code",
+"province_number",
+"province"
+],
+"shape": [
+7,
+3
+],
+"sum": 28.0,
+"type": "DataFrame"
+}
+}
+},
+"75a62dae": {
+"image": false,
+"label": "Q1",
+"lesson": "D_Imagery/D04_Land_cover_classification.ipynb",
+"output": "B02       12\nB03       25\nB04      125\nB05        0\nB06        0\nB07        0\nB08        3\nB8A        0\nB11        0\nB12        0\nNDVI     128\nMNDWI     25\ndtype: int64",
+"required": [],
+"vars": {}
+},
+"75c1576a": {
+"image": false,
+"label": "Q3",
+"lesson": "A_Python/A01_Python_as_your_calculator.ipynb",
+"output": "9600\n0.96\n400",
+"required": [],
+"vars": {}
+},
+"76fac742": {
+"image": false,
+"label": "Q3",
+"lesson": "D_Imagery/D04_Land_cover_classification.ipynb",
+"output": "",
+"required": [],
+"vars": {
+"axes": {
+"dtype": "O",
+"shape": [
+2
+],
+"type": "ndarray"
+},
+"fig": {
+"type": "Figure"
+}
+}
+},
+"77306e0b": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "",
+"required": [],
+"vars": {
+"axes": {
+"dtype": "O",
+"shape": [
+2
+],
+"type": "ndarray"
+},
+"fig": {
+"type": "Figure"
+}
+}
+},
+"774d77a4": {
+"image": false,
+"label": "Review 2 · Landslide counts with a name check",
+"lesson": "A_Python/A12_Scripts_modules_and_good_habits.ipynb",
+"output": "missing from map: {'Tehrathum', 'Tanahun', 'Makwanpur', 'Kavrepalanchok', 'Chitwan'}\n{'Achham': 2, 'Baglung': 5, 'Baitadi': 2, 'Bajhang': 1, 'Bhaktapur': 2, 'Bhojpur': 4, 'Chitawan': 2, 'Dadeldhura': 1, 'Dailekh': 1, 'Darchula': 1, 'Dhading': 3, 'Dolakha': 5, 'Doti': 3, 'Gorkha': 8, 'Gulmi': 6, 'Ilam': 2, 'Jajarkot': 2, 'Kalikot': 6, 'Kaski': 10, 'Kathmandu': 2, 'Kabhrepalanchok': 3, 'Khotang': 1, 'Lalitpur': 1, 'Lamjung': 2, 'Makawanpur': 1, 'Mugu': 3, 'Myagdi': 3, 'Nuwakot': 3, 'Okhaldhunga': 1, 'Palpa': 5, 'Panchthar': 1, 'Parbat': 10, 'Pyuthan': 4, 'Ramechhap': 1, 'Rasuwa': 5, 'Rolpa': 4, 'Rukum East': 1, 'Rukum West': 3, 'Rupandehi': 3, 'Salyan': 1, 'Sindhuli': 2, 'Sindhupalchok': 17, 'Solukhumbu': 2, 'Syangja': 6, 'Tanahu': 9, 'Taplejung': 3, 'Terhathum': 1, 'Udayapur': 2}",
+"required": [],
+"vars": {
+"counts": {
+"items": {
+"Achham": 2,
+"Baglung": 5,
+"Baitadi": 2,
+"Bajhang": 1,
+"Bhaktapur": 2,
+"Bhojpur": 4,
+"Chitawan": 2,
+"Dadeldhura": 1,
+"Dailekh": 1,
+"Darchula": 1,
+"Dhading": 3,
+"Dolakha": 5,
+"Doti": 3,
+"Gorkha": 8,
+"Gulmi": 6,
+"Ilam": 2,
+"Jajarkot": 2,
+"Kabhrepalanchok": 3,
+"Kalikot": 6,
+"Kaski": 10,
+"Kathmandu": 2,
+"Khotang": 1,
+"Lalitpur": 1,
+"Lamjung": 2,
+"Makawanpur": 1,
+"Mugu": 3,
+"Myagdi": 3,
+"Nuwakot": 3,
+"Okhaldhunga": 1,
+"Palpa": 5,
+"Panchthar": 1,
+"Parbat": 10,
+"Pyuthan": 4,
+"Ramechhap": 1,
+"Rasuwa": 5,
+"Rolpa": 4,
+"Rukum East": 1,
+"Rukum West": 3,
+"Rupandehi": 3,
+"Salyan": 1,
+"Sindhuli": 2,
+"Sindhupalchok": 17,
+"Solukhumbu": 2,
+"Syangja": 6,
+"Tanahu": 9,
+"Taplejung": 3,
+"Terhathum": 1,
+"Udayapur": 2
+},
+"type": "dict"
+},
+"names": {
+"items": [
+"'Achham'",
+"'Baglung'",
+"'Baitadi'",
+"'Bajhang'",
+"'Bhaktapur'",
+"'Bhojpur'",
+"'Chitwan'",
+"'Dadeldhura'",
+"'Dailekh'",
+"'Darchula'",
+"'Dhading'",
+"'Dolakha'",
+"'Doti'",
+"'Gorkha'",
+"'Gulmi'",
+"'Ilam'",
+"'Jajarkot'",
+"'Kalikot'",
+"'Kaski'",
+"'Kathmandu'",
+"'Kavrepalanchok'",
+"'Khotang'",
+"'Lalitpur'",
+"'Lamjung'",
+"'Makwanpur'",
+"'Mugu'",
+"'Myagdi'",
+"'Nuwakot'",
+"'Okhaldhunga'",
+"'Palpa'",
+"'Panchthar'",
+"'Parbat'",
+"'Pyuthan'",
+"'Ramechhap'",
+"'Rasuwa'",
+"'Rolpa'",
+"'Rukum East'",
+"'Rukum West'",
+"'Rupandehi'",
+"'Salyan'",
+"'Sindhuli'",
+"'Sindhupalchok'",
+"'Solukhumbu'",
+"'Syangja'",
+"'Tanahun'",
+"'Taplejung'",
+"'Tehrathum'",
+"'Udayapur'"
+],
+"len": 48,
+"type": "set"
+},
+"slides": {
+"columns": [
+"id",
+"date",
+"district",
+"province",
+"lat",
+"lon",
+"fatalities",
+"size",
+"trigger"
+],
+"shape": [
+166,
+9
+],
+"sum": 1001885.206,
+"type": "DataFrame"
+}
+}
+},
+"776b12a9": {
+"image": false,
+"label": "Q3",
+"lesson": "A_Python/A11_Dates_and_time_series.ipynb",
+"output": "2095.9 3697.1",
+"required": [],
+"vars": {
+"total_2015_mm": 2095.9,
+"total_2021_mm": 3697.1
+}
+},
 "7797e607": {
 "image": false,
 "label": "Q1",
@@ -11237,14 +11439,6 @@
 "label": "Q1",
 "lesson": "A_Python/A04_Dictionaries_and_decisions.ipynb",
 "output": "8849",
-"required": [],
-"vars": {}
-},
-"78fde7b2": {
-"image": false,
-"label": "Q1",
-"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
-"output": "array([0.8 , 0.69, 0.68, 0.79, 0.38, 0.79])",
 "required": [],
 "vars": {}
 },
@@ -11348,6 +11542,14 @@
 "type": "DataFrame"
 }
 }
+},
+"79100404": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "train    53\nval      18\ntest     17\nName: count, dtype: int64",
+"required": [],
+"vars": {}
 },
 "793675f6": {
 "image": false,
@@ -11476,6 +11678,29 @@
 }
 }
 },
+"7a869cb8": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "True",
+"required": [],
+"vars": {
+"c": {
+"dtype": "i",
+"nan": 0,
+"shape": [],
+"sum": 312.0,
+"type": "ndarray"
+},
+"r": {
+"dtype": "i",
+"nan": 0,
+"shape": [],
+"sum": 863.0,
+"type": "ndarray"
+}
+}
+},
 "7ad0a679": {
 "image": false,
 "label": "Q2",
@@ -11504,6 +11729,29 @@
 5
 ],
 "type": "ndarray"
+}
+}
+},
+"7bbca892": {
+"image": false,
+"label": "A smaller window",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "lowest validation loss  5 x 5: 0.696 | 9 x 9: 0.756",
+"required": [],
+"vars": {
+"history_5": {
+"columns": [
+"epoch",
+"train_loss",
+"val_loss",
+"val_acc"
+],
+"shape": [
+30,
+4
+],
+"sum": 528.606,
+"type": "DataFrame"
 }
 }
 },
@@ -11650,6 +11898,24 @@
 }
 }
 },
+"7e0960bf": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "",
+"required": [],
+"vars": {
+"part_map": {
+"dtype": "f",
+"nan": 145,
+"shape": [
+706212
+],
+"sum": 384573.0,
+"type": "ndarray"
+}
+}
+},
 "7e25bb72": {
 "image": false,
 "label": "Q2",
@@ -11680,6 +11946,18 @@
 "output": "",
 "required": [],
 "vars": {}
+},
+"7edc5bf0": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "built-up 432 of 880\nwater 91 of 880",
+"required": [],
+"vars": {
+"has": {
+"type": "Tensor"
+}
+}
 },
 "7ee2c099": {
 "image": false,
@@ -11801,14 +12079,6 @@
 "label": "Q3",
 "lesson": "A_Python/A05_Functions.ipynb",
 "output": "8849",
-"required": [],
-"vars": {}
-},
-"8148ab46": {
-"image": false,
-"label": "Q3",
-"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
-"output": "tensor([[ 4.1494, -0.0900, -0.0798, -4.6117, -2.8975, -2.9645]])\ntensor([[ 6.9192, -0.3318,  0.9419, -8.1664, -4.7557, -5.1842]])\ntensor([[ 6.9073, -1.1298, -0.1886, -5.9860, -4.7592, -4.5398]])\ntensor([[ 6.9073, -1.1298, -0.1886, -5.9860, -4.7592, -4.5398]])",
 "required": [],
 "vars": {}
 },
@@ -12109,21 +12379,6 @@
 "required": [],
 "vars": {}
 },
-"83d6211b": {
-"image": false,
-"label": "Q2",
-"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
-"output": "part\ntrain    0.63\nval      0.20\ntest     0.17\nName: proportion, dtype: float64",
-"required": [],
-"vars": {
-"shares": {
-"len": 3,
-"name": "proportion",
-"sum": 1.0,
-"type": "Series"
-}
-}
-},
 "83f08c89": {
 "image": false,
 "label": "Q1",
@@ -12191,14 +12446,6 @@
 "type": "DataFrame"
 }
 }
-},
-"84939cf7": {
-"image": false,
-"label": "Q2",
-"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
-"output": "0.weight (32, 10)\n0.bias (32,)\n2.weight (6, 32)\n2.bias (6,)",
-"required": [],
-"vars": {}
 },
 "849ff33e": {
 "image": false,
@@ -12281,6 +12528,14 @@
 "label": "Q1",
 "lesson": "C_Raster/C04_Reproject_resample_and_mosaic.ipynb",
 "output": "(85.19986111111112, 27.550138888888892, 85.49986111111112, 28.000138888888888)",
+"required": [],
+"vars": {}
+},
+"858af580": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "np.float64(1.791759469228055)",
 "required": [],
 "vars": {}
 },
@@ -12382,6 +12637,14 @@
 "total_m": 67045
 }
 },
+"867d431b": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "1094",
+"required": [],
+"vars": {}
+},
 "86a72b65": {
 "image": false,
 "label": "Q2",
@@ -12406,13 +12669,32 @@
 "path_20": null
 }
 },
-"86bd5731": {
+"86b12b8d": {
 "image": false,
-"label": "Q3",
-"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
-"output": "3937 1618",
+"label": "Early stopping with patience",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "training would stop at epoch 26",
 "required": [],
-"vars": {}
+"vars": {
+"best_so_far": {
+"len": 400,
+"name": "val_loss",
+"sum": 442.591,
+"type": "Series"
+},
+"last_improved": {
+"len": 400,
+"name": "epoch",
+"sum": 6271.0,
+"type": "Series"
+},
+"waited": {
+"len": 400,
+"name": "epoch",
+"sum": 73929.0,
+"type": "Series"
+}
+}
 },
 "86dcad1d": {
 "image": false,
@@ -12432,6 +12714,29 @@
 "Pokhara": 822
 },
 "type": "dict"
+}
+}
+},
+"86ea3b3f": {
+"image": false,
+"label": "Choose the size with the validation set",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "8 neurons: lowest val loss 0.792, best val acc 0.681\n  32 neurons: lowest val loss 0.758, best val acc 0.694\n 128 neurons: lowest val loss 0.734, best val acc 0.707",
+"required": [],
+"vars": {
+"hist": {
+"columns": [
+"epoch",
+"train_loss",
+"val_loss",
+"val_acc"
+],
+"shape": [
+40,
+4
+],
+"sum": 908.689,
+"type": "DataFrame"
 }
 }
 },
@@ -12475,26 +12780,17 @@
 }
 }
 },
-"871bf5d4": {
+"8729dfb3": {
 "image": false,
 "label": "Q2",
-"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
-"output": "val_loss    0.787\nval_acc     0.688\nName: 19, dtype: float64",
-"required": [],
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "tensor(8650.3330)",
+"required": [
+"heights_m"
+],
 "vars": {
-"hist_003": {
-"columns": [
-"epoch",
-"train_loss",
-"val_loss",
-"val_acc"
-],
-"shape": [
-20,
-4
-],
-"sum": 255.46,
-"type": "DataFrame"
+"heights_m": {
+"type": "Tensor"
 }
 }
 },
@@ -13061,37 +13357,6 @@
 "required": [],
 "vars": {}
 },
-"8b6bd992": {
-"image": false,
-"label": "A change map as a GeoTIFF",
-"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
-"output": "e6_flood_confidence.tif cells with a value: 7256 | change cells: 7256",
-"required": [],
-"vars": {
-"check": {
-"type": "DatasetReader"
-},
-"conf_file": {
-"type": "PosixPath"
-},
-"conf_profile": {
-"type": "Profile"
-},
-"dst": {
-"type": "DatasetWriter"
-},
-"values": {
-"dtype": "f",
-"nan": 698956,
-"shape": [
-1006,
-702
-],
-"sum": 5538.832,
-"type": "ndarray"
-}
-}
-},
 "8b707098": {
 "image": false,
 "label": "Q2",
@@ -13308,14 +13573,6 @@
 "city": "  Kathmandu "
 }
 },
-"8cde004a": {
-"image": false,
-"label": "Q2",
-"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
-"output": "",
-"required": [],
-"vars": {}
-},
 "8d186e7c": {
 "image": false,
 "label": "Review 1 · How many Pokharas?",
@@ -13389,6 +13646,20 @@
 }
 }
 },
+"8d5a133b": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "[np.int64(863), np.int64(312), np.int64(83)]\n63 12",
+"required": [],
+"vars": {
+"first": {
+"len": 5,
+"name": "605997",
+"type": "Series"
+}
+}
+},
 "8d7dfa09": {
 "image": false,
 "label": "Q2",
@@ -13411,14 +13682,6 @@
 "type": "list"
 }
 }
-},
-"8d98865d": {
-"image": false,
-"label": "Q1",
-"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
-"output": "(4, 16, 16, 16)",
-"required": [],
-"vars": {}
 },
 "8de68a3a": {
 "image": false,
@@ -13446,6 +13709,29 @@
 "output": "Annapurna I,8091,1950,Gandaki,28.5961,83.8203",
 "required": [],
 "vars": {}
+},
+"8e4063d4": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "",
+"required": [],
+"vars": {
+"history_big_full": {
+"columns": [
+"epoch",
+"train_loss",
+"val_loss",
+"val_acc"
+],
+"shape": [
+100,
+4
+],
+"sum": 5267.181,
+"type": "DataFrame"
+}
+}
 },
 "8e62a80e": {
 "image": false,
@@ -13506,6 +13792,14 @@
 "label": "Q1",
 "lesson": "B_Vector/B03_GeoDataFrames_and_file_formats.ipynb",
 "output": "166",
+"required": [],
+"vars": {}
+},
+"90730405": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "10 3.04\n50 2.9\n200 2.82",
 "required": [],
 "vars": {}
 },
@@ -13623,27 +13917,6 @@
 }
 }
 },
-"9140a0af": {
-"image": false,
-"label": "Twelve features instead of ten",
-"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
-"output": "epoch   1  loss 1.759\nepoch  50  loss 0.915\nepoch 100  loss 0.764\nepoch 200  loss 0.702\nepoch 300  loss 0.684\n12 features: 0.727",
-"required": [],
-"vars": {
-"X12": {
-"type": "Tensor"
-},
-"X12_scaled": {
-"type": "Tensor"
-},
-"mndwi": {
-"type": "Tensor"
-},
-"ndvi": {
-"type": "Tensor"
-}
-}
-},
 "91f37c1f": {
 "image": false,
 "label": "Q2",
@@ -13670,6 +13943,14 @@
 "type": "DataFrame"
 }
 }
+},
+"92aed761": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "epoch   1  loss 1.795\nepoch  50  loss 1.216\nepoch 100  loss 1.044\nepoch 200  loss 0.922\nepoch 300  loss 0.847\n0.672",
+"required": [],
+"vars": {}
 },
 "92b0a817": {
 "image": true,
@@ -13807,26 +14088,6 @@
 "required": [],
 "vars": {}
 },
-"94856d73": {
-"image": false,
-"label": "Q3",
-"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
-"output": "no weights 0.0 0.0\nsquare root 0.05 0.06\ninverse 0.27 0.7",
-"required": [],
-"vars": {
-"p": {
-"dtype": "i",
-"nan": 0,
-"shape": [
-140,
-32,
-32
-],
-"sum": 79155.0,
-"type": "ndarray"
-}
-}
-},
 "94f20d4f": {
 "image": false,
 "label": "Review 3 · The landslides of Bagmati",
@@ -13893,11 +14154,11 @@
 }
 }
 },
-"95661433": {
+"958ed397": {
 "image": false,
-"label": "Q3",
-"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
-"output": "0 Conv2d(10, 16, kernel_size=(3, 3), stride=(1, 1)) 1456\n2 Conv2d(16, 32, kernel_size=(3, 3), stride=(1, 1)) 4640\n4 Conv2d(32, 32, kernel_size=(3, 3), stride=(1, 1)) 9248\n6 Conv2d(32, 6, kernel_size=(3, 3), stride=(1, 1)) 1734",
+"label": "Q1",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "np.float32(0.7907124)",
 "required": [],
 "vars": {}
 },
@@ -13942,33 +14203,6 @@
 "required": [],
 "vars": {}
 },
-"960052ed": {
-"image": false,
-"label": "Early stopping with patience",
-"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
-"output": "training would stop at epoch 26",
-"required": [],
-"vars": {
-"best_so_far": {
-"len": 400,
-"name": "val_loss",
-"sum": 442.591,
-"type": "Series"
-},
-"last_improved": {
-"len": 400,
-"name": "epoch",
-"sum": 6271.0,
-"type": "Series"
-},
-"waited": {
-"len": 400,
-"name": "epoch",
-"sum": 73929.0,
-"type": "Series"
-}
-}
-},
 "962e2317": {
 "image": false,
 "label": "Q3",
@@ -14006,6 +14240,14 @@
 }
 }
 },
+"971d0626": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "np.int64(8739)",
+"required": [],
+"vars": {}
+},
 "973963a9": {
 "image": false,
 "label": "Q1",
@@ -14013,6 +14255,18 @@
 "output": "np.float64(3.09)",
 "required": [],
 "vars": {}
+},
+"9785da23": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "tensor([825, 696, 760, 804, 414, 842])",
+"required": [],
+"vars": {
+"right": {
+"type": "Tensor"
+}
+}
 },
 "978a23cc": {
 "image": false,
@@ -14157,14 +14411,6 @@
 "required": [],
 "vars": {}
 },
-"99ec8ad7": {
-"image": false,
-"label": "Q1",
-"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
-"output": "9 90",
-"required": [],
-"vars": {}
-},
 "9a096770": {
 "image": false,
 "label": "Q1",
@@ -14270,24 +14516,6 @@
 "required": [],
 "vars": {}
 },
-"9a383148": {
-"image": false,
-"label": "Precision and recall on the test blocks",
-"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
-"output": "single cells\n  precision [0.98 0.39 0.38 0.22 0.35 0.37]\n  recall    [0.75 0.67 0.65 0.81 0.38 0.73]\nCNN\n  precision [0.97 0.5  0.37 0.18 0.27 0.29]\n  recall    [0.82 0.62 0.62 0.82 0.32 0.84]",
-"required": [],
-"vars": {
-"predicted": {
-"dtype": "i",
-"nan": 0,
-"shape": [
-101748
-],
-"sum": 67905.0,
-"type": "ndarray"
-}
-}
-},
 "9a3a8953": {
 "image": false,
 "label": "Q2",
@@ -14366,66 +14594,6 @@
 102
 ],
 "sum": 2029.453,
-"type": "ndarray"
-}
-}
-},
-"9a63dbdc": {
-"image": false,
-"label": "The same network, a year earlier",
-"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
-"output": "tree cover -> bare / sparse: 1845 cells",
-"required": [],
-"vars": {
-"both_valid": {
-"dtype": "b",
-"nan": 0,
-"shape": [
-706212
-],
-"sum": 706067.0,
-"type": "ndarray"
-},
-"class_2020": {
-"dtype": "i",
-"nan": 0,
-"shape": [
-706067
-],
-"sum": 406217.0,
-"type": "ndarray"
-},
-"class_2021": {
-"dtype": "i",
-"nan": 0,
-"shape": [
-706067
-],
-"sum": 412279.0,
-"type": "ndarray"
-},
-"image_2020": {
-"dtype": "f",
-"nan": 0,
-"shape": [
-10,
-1006,
-702
-],
-"sum": 11476946776.0,
-"type": "ndarray"
-},
-"src": {
-"type": "DatasetReader"
-},
-"table_2020": {
-"dtype": "f",
-"nan": 0,
-"shape": [
-706212,
-10
-],
-"sum": 1147694.649,
 "type": "ndarray"
 }
 }
@@ -14821,11 +14989,11 @@
 }
 }
 },
-"9de73462": {
+"9deda9d5": {
 "image": false,
 "label": "Q1",
-"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
-"output": "900890",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "75",
 "required": [],
 "vars": {}
 },
@@ -15141,6 +15309,14 @@
 }
 }
 },
+"9f6ed448": {
+"image": false,
+"label": "IoU against scikit-learn",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "[0.8751 0.4398 0.3248 0.2244 0.3492 0.0369]\n[0.8751 0.4398 0.3248 0.2244 0.3492 0.0369]",
+"required": [],
+"vars": {}
+},
 "9f85799c": {
 "image": false,
 "label": "Q2",
@@ -15302,6 +15478,33 @@
 "vars": {
 "highest_m": 8849,
 "lowest_m": 8091
+}
+},
+"a2759475": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "0.828 0.219",
+"required": [],
+"vars": {
+"both_same": {
+"dtype": "b",
+"nan": 0,
+"shape": [
+1800
+],
+"sum": 1491.0,
+"type": "ndarray"
+},
+"forest_pred": {
+"dtype": "i",
+"nan": 0,
+"shape": [
+1800
+],
+"sum": 4396.0,
+"type": "ndarray"
+}
 }
 },
 "a2d7afd6": {
@@ -15531,20 +15734,6 @@
 "required": [],
 "vars": {}
 },
-"a372ca57": {
-"image": false,
-"label": "Q2",
-"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
-"output": "tensor(8650.3330)",
-"required": [
-"heights_m"
-],
-"vars": {
-"heights_m": {
-"type": "Tensor"
-}
-}
-},
 "a387a57e": {
 "image": false,
 "label": "Review 3 · A SWIR map for a report",
@@ -15579,14 +15768,6 @@
 }
 }
 },
-"a3b5b484": {
-"image": false,
-"label": "Q1",
-"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
-"output": "(2, 10, 4, 4)",
-"required": [],
-"vars": {}
-},
 "a3cb3331": {
 "image": false,
 "label": "Q2",
@@ -15603,13 +15784,15 @@
 }
 }
 },
-"a47096eb": {
+"a4be8011": {
 "image": false,
-"label": "Q1",
-"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
-"output": "np.int64(8)",
+"label": "Q3",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "np.float64(0.71)",
 "required": [],
-"vars": {}
+"vars": {
+"share_sure": 0.7082
+}
 },
 "a5133557": {
 "image": false,
@@ -15663,17 +15846,13 @@
 "required": [],
 "vars": {}
 },
-"a5757c5d": {
+"a5d6dacc": {
 "image": false,
-"label": "Q2",
-"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
-"output": "{'B02': 0.029, 'B03': 0.047, 'B04': 0.04, 'B05': 0.082, 'B06': 0.195, 'B07': 0.232, 'B08': 0.247, 'B8A': 0.256, 'B11': 0.162, 'B12': 0.091}",
+"label": "Q1",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "4640",
 "required": [],
-"vars": {
-"band_means": {
-"type": "Tensor"
-}
-}
+"vars": {}
 },
 "a601ec0c": {
 "image": false,
@@ -15683,6 +15862,18 @@
 "required": [],
 "vars": {
 "elevation_text": "822 m"
+}
+},
+"a60fbd6c": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "[0.7889 0.1501 0.0308 0.0098 0.0181 0.0022]",
+"required": [],
+"vars": {
+"counts": {
+"type": "Tensor"
+}
 }
 },
 "a62be5af": {
@@ -15967,149 +16158,6 @@
 }
 }
 },
-"a72cce11": {
-"image": false,
-"label": "Save the chosen U-Net",
-"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
-"output": "e4_unet.pt 126 KB | identical: True",
-"required": [],
-"vars": {
-"again_map": {
-"dtype": "i",
-"nan": 0,
-"shape": [
-1006,
-702
-],
-"sum": 290619.0,
-"type": "ndarray"
-},
-"saved": {
-"items": {
-"bands": {
-"items": [
-"B02",
-"B03",
-"B04",
-"B05",
-"B06",
-"B07",
-"B08",
-"B8A",
-"B11",
-"B12"
-],
-"type": "list"
-},
-"codes": {
-"items": [
-10,
-30,
-40,
-50,
-60,
-80
-],
-"type": "list"
-},
-"mean": {
-"type": "Tensor"
-},
-"std": {
-"type": "Tensor"
-},
-"weights": {
-"items": {
-"bottom.0.bias": {
-"type": "Tensor"
-},
-"bottom.0.weight": {
-"type": "Tensor"
-},
-"bottom.2.bias": {
-"type": "Tensor"
-},
-"bottom.2.weight": {
-"type": "Tensor"
-},
-"dec1.0.bias": {
-"type": "Tensor"
-},
-"dec1.0.weight": {
-"type": "Tensor"
-},
-"dec1.2.bias": {
-"type": "Tensor"
-},
-"dec1.2.weight": {
-"type": "Tensor"
-},
-"dec2.0.bias": {
-"type": "Tensor"
-},
-"dec2.0.weight": {
-"type": "Tensor"
-},
-"dec2.2.bias": {
-"type": "Tensor"
-},
-"dec2.2.weight": {
-"type": "Tensor"
-},
-"down1.0.bias": {
-"type": "Tensor"
-},
-"down1.0.weight": {
-"type": "Tensor"
-},
-"down1.2.bias": {
-"type": "Tensor"
-},
-"down1.2.weight": {
-"type": "Tensor"
-},
-"down2.0.bias": {
-"type": "Tensor"
-},
-"down2.0.weight": {
-"type": "Tensor"
-},
-"down2.2.bias": {
-"type": "Tensor"
-},
-"down2.2.weight": {
-"type": "Tensor"
-},
-"out.bias": {
-"type": "Tensor"
-},
-"out.weight": {
-"type": "Tensor"
-},
-"up1.bias": {
-"type": "Tensor"
-},
-"up1.weight": {
-"type": "Tensor"
-},
-"up2.bias": {
-"type": "Tensor"
-},
-"up2.weight": {
-"type": "Tensor"
-}
-},
-"type": "dict"
-},
-"width": 8
-},
-"type": "dict"
-},
-"unet_file": {
-"type": "PosixPath"
-}
-}
-},
 "a736cdc8": {
 "image": false,
 "label": "Q2",
@@ -16361,6 +16409,17 @@
 "required": [],
 "vars": {}
 },
+"aa78ff0e": {
+"image": false,
+"label": "Smaller and bigger networks",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "epoch   1  loss 1.936\nepoch  50  loss 1.301\nepoch 100  loss 1.118\nepoch 200  loss 1.015\nepoch 300  loss 0.877\n4 neurons: 74 parameters, 0.660 of training cells right\nepoch   1  loss 1.763\nepoch  50  loss 0.781\nepoch 100  loss 0.701\nepoch 200  loss 0.661\nepoch 300  loss 0.641\n128 neurons: 2182 parameters, 0.744 of training cells right",
+"required": [],
+"vars": {
+"n_params": 2182,
+"right": 0.7442
+}
+},
 "aa819feb": {
 "image": false,
 "label": "Q2",
@@ -16397,19 +16456,19 @@
 }
 }
 },
-"aac296f0": {
-"image": false,
-"label": "Q1",
-"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
-"output": "torch.int64",
-"required": [],
-"vars": {}
-},
 "aaeb5bdf": {
 "image": false,
 "label": "Q1",
 "lesson": "A_Python/A05_Functions.ipynb",
 "output": "7.143",
+"required": [],
+"vars": {}
+},
+"ab0c3a24": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "[0.74046889 0.13696125 0.07423883 0.00782589 0.03964017 0.00086497]\n[0.76002537 0.15509259 0.05176618 0.0088968  0.01883155 0.0053875 ]",
 "required": [],
 "vars": {}
 },
@@ -16494,6 +16553,37 @@
 "geometry"
 ],
 "type": "list"
+}
+}
+},
+"acb470e1": {
+"image": false,
+"label": "A change map as a GeoTIFF",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "e6_flood_confidence.tif cells with a value: 7256 | change cells: 7256",
+"required": [],
+"vars": {
+"check": {
+"type": "DatasetReader"
+},
+"conf_file": {
+"type": "PosixPath"
+},
+"conf_profile": {
+"type": "Profile"
+},
+"dst": {
+"type": "DatasetWriter"
+},
+"values": {
+"dtype": "f",
+"nan": 698956,
+"shape": [
+1006,
+702
+],
+"sum": 5538.832,
+"type": "ndarray"
 }
 }
 },
@@ -16619,24 +16709,6 @@
 }
 }
 },
-"ae6e8507": {
-"image": false,
-"label": "Q3",
-"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
-"output": "tree cover 0.82\ngrassland 0.69\ncropland 0.73\nbuilt-up 0.79\nbare / sparse 0.39\nwater 0.85",
-"required": [],
-"vars": {
-"in_class": {
-"dtype": "b",
-"nan": 0,
-"shape": [
-706212
-],
-"sum": 862.0,
-"type": "ndarray"
-}
-}
-},
 "ae7f3aeb": {
 "image": false,
 "label": "Q3",
@@ -16682,57 +16754,6 @@
 }
 }
 },
-"aefb512a": {
-"image": false,
-"label": "Where do the maps disagree?",
-"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
-"output": "disagreement in tree cover: 0.136",
-"required": [],
-"vars": {
-"ax": {
-"type": "Axes"
-},
-"differ": {
-"dtype": "f",
-"nan": 145,
-"shape": [
-1006,
-702
-],
-"sum": 120056.0,
-"type": "ndarray"
-},
-"fig": {
-"type": "Figure"
-},
-"in_forest": {
-"dtype": "b",
-"nan": 0,
-"shape": [
-1006,
-702
-],
-"sum": 551110.0,
-"type": "ndarray"
-}
-}
-},
-"af9b50b5": {
-"image": false,
-"label": "Q2",
-"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
-"output": "-0.21410096\n-0.53774625",
-"required": [],
-"vars": {}
-},
-"b069425a": {
-"image": false,
-"label": "Q2",
-"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
-"output": "118134",
-"required": [],
-"vars": {}
-},
 "b08a4635": {
 "image": false,
 "label": "Q2",
@@ -16740,24 +16761,6 @@
 "output": "A01_Python_as_your_calculator.ipynb\nA02_Numbers_and_text.ipynb\nA03_Lists_and_loops.ipynb\nA04_Dictionaries_and_decisions.ipynb\nA05_Functions.ipynb\nA06_Errors_are_friends.ipynb\nA07_Files_folders_and_paths.ipynb\nA08_NumPy_arrays.ipynb\nA09_Pandas_tables.ipynb\nA10_Plotting_with_Matplotlib.ipynb\nA11_Dates_and_time_series.ipynb\nA12_Scripts_modules_and_good_habits.ipynb",
 "required": [],
 "vars": {}
-},
-"b09ff52e": {
-"image": false,
-"label": "Q3",
-"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
-"output": "tree cover       0.96\ngrassland        0.42\ncropland         1.52\nbuilt-up         0.00\nbare / sparse    0.00\nwater            0.00\ndtype: float64",
-"required": [],
-"vars": {
-"came_from": {
-"dtype": "f",
-"nan": 0,
-"shape": [
-6
-],
-"sum": 2.902,
-"type": "ndarray"
-}
-}
 },
 "b0b808a3": {
 "image": false,
@@ -16806,40 +16809,14 @@
 }
 }
 },
-"b145a8dd": {
+"b12dbaf9": {
 "image": false,
-"label": "Where is the network unsure?",
-"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
-"output": "cells with top probability below 0.5: 0.071",
+"label": "Q2",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "np.float64(0.841)",
 "required": [],
 "vars": {
-"ax": {
-"type": "Axes"
-},
-"fig": {
-"type": "Figure"
-},
-"im": {
-"type": "AxesImage"
-},
-"sure_map": {
-"dtype": "f",
-"nan": 145,
-"shape": [
-706212
-],
-"sum": 588967.738,
-"type": "ndarray"
-},
-"top_probability": {
-"dtype": "f",
-"nan": 0,
-"shape": [
-706067
-],
-"sum": 588967.738,
-"type": "ndarray"
-}
+"kept": 0.8408
 }
 },
 "b195f5a4": {
@@ -16877,17 +16854,13 @@
 }
 }
 },
-"b1d28684": {
+"b21eb2c9": {
 "image": false,
-"label": "Q3",
-"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
-"output": "built-up 432 of 880\nwater 91 of 880",
+"label": "Q1",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "np.float64(56.568542494923804)",
 "required": [],
-"vars": {
-"has": {
-"type": "Tensor"
-}
-}
+"vars": {}
 },
 "b2615682": {
 "image": false,
@@ -16908,19 +16881,13 @@
 "zone": "high mountain"
 }
 },
-"b2827ec0": {
+"b287e22b": {
 "image": false,
 "label": "Q3",
-"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
-"output": "[np.int64(863), np.int64(312), np.int64(83)]\n63 12",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "tensor([[ 4.1494, -0.0900, -0.0798, -4.6117, -2.8975, -2.9645]])\ntensor([[ 6.9192, -0.3318,  0.9419, -8.1664, -4.7557, -5.1842]])\ntensor([[ 6.9073, -1.1298, -0.1886, -5.9860, -4.7592, -4.5398]])\ntensor([[ 6.9073, -1.1298, -0.1886, -5.9860, -4.7592, -4.5398]])",
 "required": [],
-"vars": {
-"first": {
-"len": 5,
-"name": "605997",
-"type": "Series"
-}
-}
+"vars": {}
 },
 "b2ba7adf": {
 "image": false,
@@ -17557,14 +17524,6 @@
 "near_km2": 122.5935
 }
 },
-"b5090d87": {
-"image": false,
-"label": "Q1",
-"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
-"output": "np.float64(56.568542494923804)",
-"required": [],
-"vars": {}
-},
 "b54cea6e": {
 "image": false,
 "label": "Q1",
@@ -17803,58 +17762,28 @@
 }
 }
 },
-"b67b65b2": {
-"image": false,
-"label": "Where in the valley?",
-"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
-"output": "north: 1.41 km² | south: 1.49 km²",
-"required": [],
-"vars": {
-"ax": {
-"type": "Axes"
-},
-"fig": {
-"type": "Figure"
-},
-"half": 503,
-"north": {
-"dtype": "b",
-"nan": 0,
-"shape": [
-503,
-702
-],
-"sum": 3535.0,
-"type": "ndarray"
-},
-"south": {
-"dtype": "b",
-"nan": 0,
-"shape": [
-503,
-702
-],
-"sum": 3721.0,
-"type": "ndarray"
-},
-"south_extent": {
-"items": [
-350.26,
-364.3,
-3075.8,
-3085.86
-],
-"type": "list"
-}
-}
-},
-"b69fbb0a": {
+"b6b207df": {
 "image": false,
 "label": "Q2",
-"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
-"output": "tensor([0., 0., 0., 0., 0.])",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "np.float64(0.6844444274902344)",
 "required": [],
-"vars": {}
+"vars": {
+"history_256": {
+"columns": [
+"epoch",
+"train_loss",
+"val_loss",
+"val_acc"
+],
+"shape": [
+40,
+4
+],
+"sum": 917.233,
+"type": "DataFrame"
+}
+}
 },
 "b6d39517": {
 "image": false,
@@ -17965,18 +17894,6 @@
 }
 }
 },
-"b7ec9a98": {
-"image": false,
-"label": "Q3",
-"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
-"output": "tensor([-0.0847]) tensor([-0.0847])",
-"required": [],
-"vars": {
-"first": {
-"type": "Tensor"
-}
-}
-},
 "b814bb1f": {
 "image": false,
 "label": "Review 2 · The seven provinces",
@@ -18019,6 +17936,25 @@
 },
 "spot": {
 "type": "Point"
+}
+}
+},
+"b86e2745": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "['tree cover', 'tree cover', 'grassland', 'tree cover', 'tree cover'] ['tree cover', 'tree cover', 'tree cover', 'tree cover', 'tree cover']",
+"required": [],
+"vars": {
+"first5": {
+"items": [
+0,
+0,
+1,
+0,
+0
+],
+"type": "list"
 }
 }
 },
@@ -18259,14 +18195,6 @@
 }
 }
 },
-"b9e8f698": {
-"image": false,
-"label": "Q1",
-"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
-"output": "np.int64(8739)",
-"required": [],
-"vars": {}
-},
 "b9f73ddb": {
 "image": false,
 "label": "Q3",
@@ -18483,6 +18411,14 @@
 }
 }
 },
+"bf4fb501": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "['weights', 'width', 'mean', 'std', 'bands', 'codes', 'note']",
+"required": [],
+"vars": {}
+},
 "bfed24cd": {
 "image": false,
 "label": "Q2",
@@ -18578,14 +18514,6 @@
 "label": "Q1",
 "lesson": "C_Raster/C07_Vector_and_raster_together.ipynb",
 "output": "np.float32(73.441315)",
-"required": [],
-"vars": {}
-},
-"c1bd02d1": {
-"image": false,
-"label": "Q1",
-"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
-"output": "np.float64(0.732)",
 "required": [],
 "vars": {}
 },
@@ -18872,6 +18800,14 @@
 }
 }
 },
+"c577ecbd": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "['weights', 'mean', 'std', 'hidden', 'bands', 'codes']",
+"required": [],
+"vars": {}
+},
 "c5ca56f1": {
 "image": false,
 "label": "Q3",
@@ -18904,6 +18840,66 @@
 "output": "district\nSindhupalchok     17\nKaski             10\nParbat            10\nTanahun            9\nGorkha             8\nGulmi              6\nKalikot            6\nSyangja            6\nPalpa              5\nRasuwa             5\nDolakha            5\nBaglung            5\nBhojpur            4\nRolpa              4\nPyuthan            4\nNuwakot            3\nKavrepalanchok     3\nMyagdi             3\nDhading            3\nTaplejung          3\nRupandehi          3\nDoti               3\nMugu               3\nRukum West         3\nIlam               2\nChitwan            2\nBhaktapur          2\nJajarkot           2\nSolukhumbu         2\nKathmandu          2\nUdayapur           2\nAchham             2\nSindhuli           2\nLamjung            2\nBaitadi            2\nPanchthar          1\nRukum East         1\nOkhaldhunga        1\nRamechhap          1\nSalyan             1\nKhotang            1\nBajhang            1\nLalitpur           1\nDailekh            1\nTehrathum          1\nDadeldhura         1\nDarchula           1\nMakwanpur          1\nName: count, dtype: int64",
 "required": [],
 "vars": {}
+},
+"c60688cc": {
+"image": false,
+"label": "The same network, a year earlier",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "tree cover -> bare / sparse: 1845 cells",
+"required": [],
+"vars": {
+"both_valid": {
+"dtype": "b",
+"nan": 0,
+"shape": [
+706212
+],
+"sum": 706067.0,
+"type": "ndarray"
+},
+"class_2020": {
+"dtype": "i",
+"nan": 0,
+"shape": [
+706067
+],
+"sum": 406217.0,
+"type": "ndarray"
+},
+"class_2021": {
+"dtype": "i",
+"nan": 0,
+"shape": [
+706067
+],
+"sum": 412279.0,
+"type": "ndarray"
+},
+"image_2020": {
+"dtype": "f",
+"nan": 0,
+"shape": [
+10,
+1006,
+702
+],
+"sum": 11476946776.0,
+"type": "ndarray"
+},
+"src": {
+"type": "DatasetReader"
+},
+"table_2020": {
+"dtype": "f",
+"nan": 0,
+"shape": [
+706212,
+10
+],
+"sum": 1147694.649,
+"type": "ndarray"
+}
+}
 },
 "c6293554": {
 "image": false,
@@ -19156,14 +19152,6 @@
 "type": "Figure"
 }
 }
-},
-"c897d2a4": {
-"image": false,
-"label": "Q1",
-"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
-"output": "4640",
-"required": [],
-"vars": {}
 },
 "c8aab8f0": {
 "image": false,
@@ -19550,6 +19538,14 @@
 }
 }
 },
+"ca4046a5": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "",
+"required": [],
+"vars": {}
+},
 "ca621ad4": {
 "image": false,
 "label": "Q2",
@@ -19821,23 +19817,21 @@
 }
 }
 },
-"cd0f14ba": {
+"ccfd0a93": {
 "image": false,
-"label": "Q2",
-"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
-"output": "0.7591521681824173 0.365033848142069",
+"label": "Q3",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "0.18572247 0.18572252988815308",
 "required": [],
 "vars": {
-"other_map": {
-"dtype": "i",
+"by_hand": {
+"dtype": "f",
 "nan": 0,
-"shape": [
-1006,
-702
-],
-"sum": 413310.0,
+"shape": [],
+"sum": 0.186,
 "type": "ndarray"
-}
+},
+"by_torch": 0.1857
 }
 },
 "cd13dcb4": {
@@ -20118,15 +20112,13 @@
 }
 }
 },
-"d0d18415": {
+"d0cc60d6": {
 "image": false,
-"label": "Q3",
+"label": "Q1",
 "lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
-"output": "np.float64(0.71)",
+"output": "np.float64(0.8635186179215286)",
 "required": [],
-"vars": {
-"share_sure": 0.7082
-}
+"vars": {}
 },
 "d10b3833": {
 "image": false,
@@ -20460,29 +20452,6 @@
 }
 }
 },
-"d34b1101": {
-"image": false,
-"label": "A smaller window",
-"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
-"output": "lowest validation loss  5 x 5: 0.696 | 9 x 9: 0.756",
-"required": [],
-"vars": {
-"history_5": {
-"columns": [
-"epoch",
-"train_loss",
-"val_loss",
-"val_acc"
-],
-"shape": [
-30,
-4
-],
-"sum": 528.606,
-"type": "DataFrame"
-}
-}
-},
 "d35b1666": {
 "image": false,
 "label": "Q3",
@@ -20612,14 +20581,6 @@
 "type": "list"
 }
 }
-},
-"d44f91ef": {
-"image": false,
-"label": "Q1",
-"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
-"output": "np.int64(18)",
-"required": [],
-"vars": {}
 },
 "d4926297": {
 "image": false,
@@ -20840,6 +20801,18 @@
 }
 }
 },
+"d616c19c": {
+"image": false,
+"label": "Area by confidence class",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "low       0.43\nmedium    1.09\nhigh      1.38\nName: count, dtype: float64",
+"required": [],
+"vars": {
+"levels": {
+"type": "Categorical"
+}
+}
+},
 "d63dd100": {
 "image": false,
 "label": "Q1",
@@ -20877,7 +20850,7 @@
 }
 }
 },
-"d74a334d": {
+"d7529429": {
 "image": false,
 "label": "Q2",
 "lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
@@ -20914,6 +20887,14 @@
 "type": "Figure"
 }
 }
+},
+"d7738832": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "[0.95 0.65 0.42 0.39 0.38 0.26]\n[0.92 0.58 0.6  0.34 0.8  0.04]",
+"required": [],
+"vars": {}
 },
 "d77455a2": {
 "image": false,
@@ -20995,6 +20976,14 @@
 "required": [],
 "vars": {}
 },
+"d90cfda4": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "tensor([0., 0., 0., 0., 0.])",
+"required": [],
+"vars": {}
+},
 "d919c8d3": {
 "image": false,
 "label": "Q2",
@@ -21055,14 +21044,6 @@
 "type": "GeoDataFrame"
 }
 }
-},
-"d940338e": {
-"image": false,
-"label": "Q2",
-"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
-"output": "tensor([[2.7500, 1.7500],\n        [2.2500, 3.7500]])",
-"required": [],
-"vars": {}
 },
 "d98c03ac": {
 "image": false,
@@ -21260,21 +21241,6 @@
 "total_mm": 2672
 }
 },
-"dbbee953": {
-"image": false,
-"label": "Q3",
-"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
-"output": "5",
-"required": [],
-"vars": {
-"empty_cells": {
-"type": "Tensor"
-},
-"touches": {
-"type": "Tensor"
-}
-}
-},
 "dbe7507c": {
 "image": false,
 "label": "Q1",
@@ -21436,21 +21402,6 @@
 4
 ],
 "type": "GeoDataFrame"
-}
-}
-},
-"de9c4439": {
-"image": false,
-"label": "Q3",
-"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
-"output": "1e-05 1.682 0.218\n0.003 0.778 0.686\n0.5 1.357 0.343",
-"required": [],
-"vars": {
-"last": {
-"len": 4,
-"name": "19",
-"sum": 23.014,
-"type": "Series"
 }
 }
 },
@@ -21742,14 +21693,6 @@
 }
 }
 },
-"e33fe704": {
-"image": false,
-"label": "Q1",
-"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
-"output": "np.float64(0.8635186179215286)",
-"required": [],
-"vars": {}
-},
 "e395dac7": {
 "image": false,
 "label": "Q1",
@@ -21791,6 +21734,33 @@
 },
 "fig": {
 "type": "Figure"
+}
+}
+},
+"e466f5d8": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "[10 10 10] ['tree cover', 'tree cover', 'tree cover']",
+"required": [],
+"vars": {
+"first_classes": {
+"dtype": "i",
+"nan": 0,
+"shape": [
+3
+],
+"sum": 0.0,
+"type": "ndarray"
+},
+"first_codes": {
+"dtype": "i",
+"nan": 0,
+"shape": [
+3
+],
+"sum": 30.0,
+"type": "ndarray"
 }
 }
 },
@@ -21988,21 +21958,6 @@
 "ymin": 2914250.4676
 }
 },
-"e6984b4e": {
-"image": false,
-"label": "Q3",
-"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
-"output": "",
-"required": [],
-"vars": {
-"ax": {
-"type": "Axes"
-},
-"fig": {
-"type": "Figure"
-}
-}
-},
 "e6abdd04": {
 "image": false,
 "label": "Q1",
@@ -22042,24 +21997,6 @@
 "height_text": "8586"
 }
 },
-"e74a7f11": {
-"image": false,
-"label": "Q3",
-"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
-"output": "",
-"required": [],
-"vars": {
-"part_map": {
-"dtype": "f",
-"nan": 145,
-"shape": [
-706212
-],
-"sum": 384573.0,
-"type": "ndarray"
-}
-}
-},
 "e7562ebf": {
 "image": false,
 "label": "Review 1 · Classify slopes",
@@ -22068,26 +22005,6 @@
 "required": [],
 "vars": {
 "slope_deg": 56.3099
-}
-},
-"e77fb844": {
-"image": false,
-"label": "Q3",
-"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
-"output": "WorldCover: 319\nnetwork: 0",
-"required": [],
-"vars": {
-"t": {
-"dtype": "i",
-"nan": 0,
-"shape": [
-140,
-32,
-32
-],
-"sum": 45467.0,
-"type": "ndarray"
-}
 }
 },
 "e7ad52ca": {
@@ -22165,14 +22082,6 @@
 "required": [],
 "vars": {}
 },
-"e85d66f0": {
-"image": false,
-"label": "Q2",
-"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
-"output": "10 3.04\n50 2.9\n200 2.82",
-"required": [],
-"vars": {}
-},
 "e88c0660": {
 "image": false,
 "label": "Q3",
@@ -22219,6 +22128,24 @@
 "output": "1956",
 "required": [],
 "vars": {}
+},
+"e899e3f4": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "tensor([1.0000, 1.0000, 1.0000])\n['grassland', 'grassland', 'grassland']",
+"required": [],
+"vars": {
+"chosen": {
+"dtype": "i",
+"nan": 0,
+"shape": [
+3
+],
+"sum": 3.0,
+"type": "ndarray"
+}
+}
 },
 "e8ab2315": {
 "image": false,
@@ -22283,18 +22210,6 @@
 }
 }
 },
-"e910a295": {
-"image": false,
-"label": "Q2",
-"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
-"output": "tensor([825, 696, 760, 804, 414, 842])",
-"required": [],
-"vars": {
-"right": {
-"type": "Tensor"
-}
-}
-},
 "e92da657": {
 "image": false,
 "label": "Q3",
@@ -22302,6 +22217,18 @@
 "output": "True\nTrue\nTrue",
 "required": [],
 "vars": {}
+},
+"e9dc2b45": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "(1, 1, 1006, 702)",
+"required": [],
+"vars": {
+"mean_5": {
+"type": "Tensor"
+}
+}
 },
 "ea4b7f58": {
 "image": false,
@@ -22363,6 +22290,24 @@
 }
 }
 },
+"eaee734d": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "[0.029 0.046 0.039 0.081 0.193 0.229 0.245 0.253 0.159 0.089]",
+"required": [],
+"vars": {
+"means": {
+"dtype": "f",
+"nan": 0,
+"shape": [
+10
+],
+"sum": 1.362,
+"type": "ndarray"
+}
+}
+},
 "eb166a5a": {
 "image": false,
 "label": "Q2",
@@ -22406,11 +22351,40 @@
 "k_pieces_km2": 524.0629
 }
 },
+"eba3c21a": {
+"image": false,
+"label": "Twelve features instead of ten",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "epoch   1  loss 1.759\nepoch  50  loss 0.915\nepoch 100  loss 0.764\nepoch 200  loss 0.702\nepoch 300  loss 0.684\n12 features: 0.727",
+"required": [],
+"vars": {
+"X12": {
+"type": "Tensor"
+},
+"X12_scaled": {
+"type": "Tensor"
+},
+"mndwi": {
+"type": "Tensor"
+},
+"ndvi": {
+"type": "Tensor"
+}
+}
+},
 "eba54193": {
 "image": false,
 "label": "Q2",
 "lesson": "A_Python/A05_Functions.ipynb",
 "output": "8188 26864\n8167 26795\n8163 26781",
+"required": [],
+"vars": {}
+},
+"ebab09d9": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "(4, 16, 16, 16)",
 "required": [],
 "vars": {}
 },
@@ -22433,6 +22407,21 @@
 "output": "(86.7139, 27.8047)",
 "required": [],
 "vars": {}
+},
+"ebf719bb": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "part\ntrain    0.63\nval      0.20\ntest     0.17\nName: proportion, dtype: float64",
+"required": [],
+"vars": {
+"shares": {
+"len": 3,
+"name": "proportion",
+"sum": 1.0,
+"type": "Series"
+}
+}
 },
 "ec7741b2": {
 "image": false,
@@ -22558,6 +22547,25 @@
 }
 }
 },
+"ed10a874": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "0.095 0.33",
+"required": [],
+"vars": {
+"far": {
+"dtype": "b",
+"nan": 0,
+"shape": [
+1006,
+702
+],
+"sum": 826.0,
+"type": "ndarray"
+}
+}
+},
 "ed1e6a66": {
 "image": false,
 "label": "Q1",
@@ -22612,6 +22620,26 @@
 "type": "ndarray"
 }
 }
+},
+"ee15f09e": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "{'B02': 0.029, 'B03': 0.047, 'B04': 0.04, 'B05': 0.082, 'B06': 0.195, 'B07': 0.232, 'B08': 0.247, 'B8A': 0.256, 'B11': 0.162, 'B12': 0.091}",
+"required": [],
+"vars": {
+"band_means": {
+"type": "Tensor"
+}
+}
+},
+"ee3f37ae": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "9 90",
+"required": [],
+"vars": {}
 },
 "ee882386": {
 "image": false,
@@ -22693,6 +22721,22 @@
 "required": [],
 "vars": {}
 },
+"eed8d9f3": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "-0.21410096\n-0.53774625",
+"required": [],
+"vars": {}
+},
+"eee2e025": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "118134",
+"required": [],
+"vars": {}
+},
 "eee387ac": {
 "image": false,
 "label": "Q1",
@@ -22769,6 +22813,14 @@
 "shapefile_bytes": 51645,
 "size_kb": 0.204
 }
+},
+"ef30ce8b": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "106",
+"required": [],
+"vars": {}
 },
 "ef47bf15": {
 "image": false,
@@ -23044,6 +23096,18 @@
 }
 }
 },
+"f0f2fa04": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "tensor([-0.0847]) tensor([-0.0847])",
+"required": [],
+"vars": {
+"first": {
+"type": "Tensor"
+}
+}
+},
 "f114ca03": {
 "image": false,
 "label": "Q1",
@@ -23071,29 +23135,11 @@
 }
 }
 },
-"f15a6f35": {
-"image": false,
-"label": "Q2",
-"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
-"output": "(8, 16, 9, 9)",
-"required": [
-"conv_same"
-],
-"vars": {}
-},
 "f1663dd4": {
 "image": false,
 "label": "Q1",
 "lesson": "B_Vector/B04_Coordinate_reference_systems.ipynb",
 "output": "POINT (473366.5935105275 3062515.4051981685)",
-"required": [],
-"vars": {}
-},
-"f1700e8f": {
-"image": false,
-"label": "Q3",
-"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
-"output": "264",
 "required": [],
 "vars": {}
 },
@@ -23173,6 +23219,24 @@
 },
 "writer": {
 "type": "writer"
+}
+}
+},
+"f3f7227b": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "tree cover       0.96\ngrassland        0.42\ncropland         1.52\nbuilt-up         0.00\nbare / sparse    0.00\nwater            0.00\ndtype: float64",
+"required": [],
+"vars": {
+"came_from": {
+"dtype": "f",
+"nan": 0,
+"shape": [
+6
+],
+"sum": 2.902,
+"type": "ndarray"
 }
 }
 },
@@ -23292,24 +23356,21 @@
 "required": [],
 "vars": {}
 },
-"f54a3346": {
+"f545218d": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "0.6416666507720947",
+"required": [],
+"vars": {}
+},
+"f577c704": {
 "image": false,
 "label": "Q3",
-"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
-"output": "",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "264",
 "required": [],
-"vars": {
-"axes": {
-"dtype": "O",
-"shape": [
-2
-],
-"type": "ndarray"
-},
-"fig": {
-"type": "Figure"
-}
-}
+"vars": {}
 },
 "f5d7a01f": {
 "image": false,
@@ -23436,25 +23497,6 @@
 "required": [],
 "vars": {}
 },
-"f76fda81": {
-"image": false,
-"label": "Q2",
-"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
-"output": "0.095 0.33",
-"required": [],
-"vars": {
-"far": {
-"dtype": "b",
-"nan": 0,
-"shape": [
-1006,
-702
-],
-"sum": 826.0,
-"type": "ndarray"
-}
-}
-},
 "f81bd79d": {
 "image": false,
 "label": "Q1",
@@ -23530,6 +23572,14 @@
 "required": [],
 "vars": {}
 },
+"f8526681": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "354.65618896484375 18.832317352294922",
+"required": [],
+"vars": {}
+},
 "f8696876": {
 "image": false,
 "label": "Q2",
@@ -23552,33 +23602,6 @@
 "required": [],
 "vars": {
 "height_m": 8091
-}
-},
-"f8c21130": {
-"image": false,
-"label": "Q3",
-"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
-"output": "[10 10 10] ['tree cover', 'tree cover', 'tree cover']",
-"required": [],
-"vars": {
-"first_classes": {
-"dtype": "i",
-"nan": 0,
-"shape": [
-3
-],
-"sum": 0.0,
-"type": "ndarray"
-},
-"first_codes": {
-"dtype": "i",
-"nan": 0,
-"shape": [
-3
-],
-"sum": 30.0,
-"type": "ndarray"
-}
 }
 },
 "f8d867f8": {
@@ -23611,6 +23634,14 @@
 "type": "Figure"
 }
 }
+},
+"f9286754": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "np.int64(18)",
+"required": [],
+"vars": {}
 },
 "f928fbba": {
 "image": false,
@@ -24049,18 +24080,6 @@
 "required": [],
 "vars": {}
 },
-"fb1e6a11": {
-"image": false,
-"label": "Q3",
-"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
-"output": "torch.Size([3, 4])\ntensor([12, 15, 18, 21])",
-"required": [],
-"vars": {
-"numbers": {
-"type": "Tensor"
-}
-}
-},
 "fb68f6c5": {
 "image": false,
 "label": "Q3",
@@ -24144,29 +24163,6 @@
 ],
 "sum": 66.0,
 "type": "ndarray"
-}
-}
-},
-"fcd8a7e8": {
-"image": false,
-"label": "Q2",
-"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
-"output": "np.float64(0.6844444274902344)",
-"required": [],
-"vars": {
-"history_256": {
-"columns": [
-"epoch",
-"train_loss",
-"val_loss",
-"val_acc"
-],
-"shape": [
-40,
-4
-],
-"sum": 917.233,
-"type": "DataFrame"
 }
 }
 },
@@ -24262,14 +24258,6 @@
 }
 }
 },
-"fdecb15d": {
-"image": false,
-"label": "Q1",
-"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
-"output": "0.99 0.47",
-"required": [],
-"vars": {}
-},
 "fe735a01": {
 "image": false,
 "label": "Q3",
@@ -24311,6 +24299,26 @@
 "required": [],
 "vars": {}
 },
+"fe9d4ad4": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "no weights 0.0 0.0\nsquare root 0.05 0.06\ninverse 0.27 0.7",
+"required": [],
+"vars": {
+"p": {
+"dtype": "i",
+"nan": 0,
+"shape": [
+140,
+32,
+32
+],
+"sum": 79155.0,
+"type": "ndarray"
+}
+}
+},
 "fed50f41": {
 "image": false,
 "label": "Review 4 · Reading a map scale",
@@ -24343,14 +24351,6 @@
 "label": "Q1",
 "lesson": "B_Vector/B11_Making_a_beautiful_map.ipynb",
 "output": "WGS 84 / UTM zone 45N",
-"required": [],
-"vars": {}
-},
-"ffc5a2fc": {
-"image": false,
-"label": "Q1",
-"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
-"output": "np.float64(1.791759469228055)",
 "required": [],
 "vars": {}
 },
