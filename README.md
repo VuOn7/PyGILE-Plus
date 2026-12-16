@@ -49,7 +49,7 @@ PyGILE-Plus consists of three parts that build on each other:
 | **3. Core curriculum** | The PyGILE course: Python and GIS from zero, in 45 lessons | [`PyGILE_course`](PyGILE_course/README.md) |
 | **4. Thematic modules** | Geospatial analysis applied to one field, built on the core curriculum | [`thematic_modules`](thematic_modules/README.md) |
 
-All three run in the same Docker image, so the environment a learner sets up for the first lesson serves every thematic module. **New in version 2.0:** the core curriculum, and the first thematic module, Landslide Susceptibility Mapping. Since then: Part E of the course (deep learning with satellite imagery) and two more thematic modules, Landslide Detection with Deep Learning and A Geoprocessing Web Service with ZOO-Project.
+All three run in the same Docker image, so the environment a learner sets up for the first lesson serves every thematic module. **New in version 2.0:** the core curriculum, and the first thematic module, Landslide Susceptibility Mapping. Since then: Part E of the course (deep learning with satellite imagery) and three more thematic modules: Landslide Detection with Deep Learning, A Geoprocessing Web Service with ZOO-Project, and Water Resources: Floods and Lakes.
 
 ## Core curriculum: the PyGILE course
 

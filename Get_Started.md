@@ -199,6 +199,18 @@ See:
 thematic_modules/landslide_detection/
 ```
 
+### Water Resources: Floods and Lakes
+
+Six notebooks map the Koshi flood of September 2024 from Sentinel-1 radar (speckle filtering, thresholds, change detection, height above drainage), check the map against Sentinel-2 and count the flooded land by land cover and district, repeat the steps for the West Rapti flood of 2017, and follow the water quality, open water area and floating plants of Phewa Lake from 2019 to 2024 with Sentinel-2. The data are in the module's `data/` folder; each notebook runs in seconds.
+
+Prerequisite: Complete Parts A–D of the core curriculum.
+
+See:
+
+```text
+thematic_modules/water_resources/
+```
+
 ### A Geoprocessing Web Service with ZOO-Project
 
 Five notebooks publish a DEM-to-COG and a slope service with OGC API – Processes, from a ZOO-Project container running next to PyGILE-Plus, and call them from Python. This module needs a second container, started from the `PyGILE-Plus` folder (Windows PowerShell):
