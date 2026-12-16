@@ -10,3 +10,6 @@ Thumbs.db
 # Raw downloads for the course data build scripts
 PyGILE_course/data/_raw/
 PyGILE_course/data/_raw_observed/
+
+# Shared folder of the ZOO-Project module (services and data mounted into the ZOO container)
+thematic_modules/zoo_web_service/shared/

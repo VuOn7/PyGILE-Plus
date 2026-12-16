@@ -16,8 +16,9 @@ SERVICES_SOURCE = MODULE / "services"
 # Where ZOO answers, seen from the PyGILE-Plus container. On Docker Desktop (Windows, macOS),
 # host.docker.internal is the computer itself; port 8090 is the one given to "docker run -p".
 ZOO_URL = os.environ.get("ZOO_URL", "http://host.docker.internal:8090/ogc-api")
-# The shared folder as the PyGILE-Plus container sees it: D:\SATURN\zoo is /workspace/zoo.
-LOCAL_SHARED = Path(os.environ.get("ZOO_LOCAL_SHARED", "/workspace/zoo"))
+# The shared folder as the PyGILE-Plus container sees it: this module's shared/ folder, which
+# "docker run -v" also mounts into the ZOO container (notebook 2). It is not stored in git.
+LOCAL_SHARED = Path(os.environ.get("ZOO_LOCAL_SHARED", MODULE / "shared"))
 # The data part of the shared folder as the ZOO container sees it ("docker run -v ...:/data").
 ZOO_DATA = "/data"
 

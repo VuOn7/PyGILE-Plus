@@ -14,14 +14,14 @@ The service converts a DEM into a **Cloud Optimized GeoTIFF** (COG); a second se
 | [4 · Calling the service](04_Calling_the_service.ipynb) | A request, the result checked with `rio cogeo validate`, overviews, ZOO's error messages |
 | [5 · A second service and good practice](05_A_second_service_and_good_practice.ipynb) | A slope service, a chain of three requests, input checks, logs, and what a shared server needs |
 
-**Setup in one line** (PowerShell, after `docker pull zooproject/zoo-project:latest`):
+**Setup** (after `docker pull zooproject/zoo-project:latest`), in Windows PowerShell from the `PyGILE-Plus` folder:
 
 ```
-docker run -d --name zoo-pygile -p 8090:80 -v "D:\SATURN\zoo\services:/usr/lib/cgi-bin/PyGILE" -v "D:\SATURN\zoo\data:/data" zooproject/zoo-project:latest
+docker run -d --name zoo-pygile -p 8090:80 -v "${PWD}\thematic_modules\zoo_web_service\shared\services:/usr/lib/cgi-bin/PyGILE" -v "${PWD}\thematic_modules\zoo_web_service\shared\data:/data" zooproject/zoo-project:latest
 docker exec zoo-pygile chmod 777 /data
 ```
 
-Change `D:\SATURN` to the folder that your PyGILE-Plus container mounts as `/workspace`. Notebook 2 explains each part, and what to change on Linux or a shared server.
+On macOS and Linux, use `$(pwd)/thematic_modules/zoo_web_service/shared/...` in place of `${PWD}\...`. The `shared/` folder is created by notebook 2 and is not stored in the repository. Notebook 2 explains each part, and what to change on Linux or a shared server.
 
 **Tested** on 16 December 2026 with `zooproject/zoo-project:latest` (digest `sha256:a7278f5eb57ad2414a7414061c1af803eb8282c1fa888cb568fa7e5a57b5bc44`), on Docker Desktop for Windows. That image contains GDAL 3.0.4 and Python 3.6.9, so the services avoid newer Python features and build the COG without GDAL's COG driver (added in GDAL 3.1). In that image the full process list (`GET /processes`) is not valid JSON, because of a built-in demo process; asynchronous jobs need RabbitMQ and PostgreSQL, which this single-container setup does not start. Both points are explained in notebooks 2 and 4.
 

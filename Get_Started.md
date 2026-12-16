@@ -110,6 +110,8 @@
 
    Run the first notebook cell.
 
+   Part E (deep learning) uses the same container and data. Its models train on a CPU; with an NVIDIA GPU, start the container with `--gpus all` (see [Run (GPU)](#run-gpu)) and they train faster.
+
 5. **Future sessions**
 
    Restart the existing container:
@@ -183,6 +185,41 @@ See:
 
 ```text
 thematic_modules/landslide_susceptibility/
+```
+
+### Landslide Detection with Deep Learning
+
+Six notebooks train a U-Net with PyTorch Lightning to map landslide scars in a Sentinel-2 image taken after the 2015 Gorkha Earthquake, compare it with NDVI thresholds and a random forest, check it against the mapped inventory, and apply it to a new district. The data are in the module's `data/` folder. Training takes about 3 minutes on a CPU, and seconds with a GPU (see [Run (GPU)](#run-gpu)).
+
+Prerequisite: Complete Parts A–E of the core curriculum.
+
+See:
+
+```text
+thematic_modules/landslide_detection/
+```
+
+### A Geoprocessing Web Service with ZOO-Project
+
+Five notebooks publish a DEM-to-COG and a slope service with OGC API – Processes, from a ZOO-Project container running next to PyGILE-Plus, and call them from Python. This module needs a second container, started from the `PyGILE-Plus` folder (Windows PowerShell):
+
+```powershell
+docker pull zooproject/zoo-project:latest
+docker run -d --name zoo-pygile -p 8090:80 `
+  -v "${PWD}\thematic_modules\zoo_web_service\shared\services:/usr/lib/cgi-bin/PyGILE" `
+  -v "${PWD}\thematic_modules\zoo_web_service\shared\data:/data" `
+  zooproject/zoo-project:latest
+docker exec zoo-pygile chmod 777 /data
+```
+
+On macOS and Linux, use `$(pwd)/thematic_modules/zoo_web_service/shared/...` and `\` at the ends of the lines. Notebook 2 of the module explains each part.
+
+Prerequisite: Complete Parts A–C of the core curriculum.
+
+See:
+
+```text
+thematic_modules/zoo_web_service/
 ```
 
 ---
