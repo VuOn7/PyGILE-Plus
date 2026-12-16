@@ -6,5 +6,6 @@ A thematic module applies geospatial analysis to one field, from data to a finis
 | --- | --- | --- |
 | [Landslide Susceptibility Mapping](landslide_susceptibility/README.md) | A landslide susceptibility map of a real area, from a DEM and a landslide inventory | Core curriculum, Parts A to C |
 | [Landslide Detection with Deep Learning](landslide_detection/README.md) | Landslide scars mapped with a U-Net from a Sentinel-2 image after the 2015 Gorkha earthquake, checked against an inventory and applied to a new district | Core curriculum, Parts A to E |
+| [A Geoprocessing Web Service with ZOO-Project](zoo_web_service/README.md) | A DEM-to-COG and a slope service, published with OGC API – Processes from a ZOO-Project container and called from Python | Core curriculum, Parts A to C; Docker |
 
 Further thematic modules can be added here. Each module has its own folder and a README that states its outcome and prerequisites, uses real data with full citations, and runs in the PyGILE-Plus Docker image. If a module needs a package that the image lacks, add it to `docker/Dockerfile` with a pinned version.
