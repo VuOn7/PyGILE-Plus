@@ -5,5 +5,6 @@ A thematic module applies geospatial analysis to one field, from data to a finis
 | Thematic module | Outcome | Prerequisites |
 | --- | --- | --- |
 | [Landslide Susceptibility Mapping](landslide_susceptibility/README.md) | A landslide susceptibility map of a real area, from a DEM and a landslide inventory | Core curriculum, Parts A to C |
+| [Landslide Detection with Deep Learning](landslide_detection/README.md) | Landslide scars mapped with a U-Net from a Sentinel-2 image after the 2015 Gorkha earthquake, checked against an inventory and applied to a new district | Core curriculum, Parts A to E |
 
 Further thematic modules can be added here. Each module has its own folder and a README that states its outcome and prerequisites, uses real data with full citations, and runs in the PyGILE-Plus Docker image. If a module needs a package that the image lacks, add it to `docker/Dockerfile` with a pinned version.

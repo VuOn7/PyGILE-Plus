@@ -4,7 +4,9 @@ The Gorkha earthquake of 25 April 2015 triggered thousands of landslides in
 Sindhupalchok. This script saves, for two boxes in Sindhupalchok:
 
     helambu     upper Melamchi and Indrawati valleys: training, validation and test
-    bhotekoshi  Bhote Koshi valley, about 35 km east: the "new area" of notebook 6
+    rasuwa      Trishuli valley around Dhunche, Rasuwa, about 35 km west: the "new
+                area" of notebook 6. (The only clear Sentinel-2 day of late 2015,
+                28 December, ends at about 85.87 E: the Bhote Koshi valley is outside it.)
 
 and for each box:
 
@@ -25,6 +27,8 @@ It uses Microsoft Planetary Computer, which needs no account. Run it once, insid
 the PyGILE-Plus container, from this folder:
 
     python get_landslide_detection_data.py
+
+To redo one box only:  python get_landslide_detection_data.py rasuwa
 
 Expect about 30 to 40 MB in total, and 5 to 15 minutes.
 
@@ -62,7 +66,7 @@ except NameError:
     HERE = Path.cwd()                          # pasted into a notebook: the notebook's folder
 
 BOXES = {"helambu": (85.525, 27.965, 85.645, 28.085),       # west, south, east, north (degrees)
-         "bhotekoshi": (85.875, 27.805, 85.995, 27.925)}
+         "rasuwa": (85.175, 28.015, 85.295, 28.135)}
 CRS = "EPSG:32645"                                          # UTM 45N, as in the PyGILE course
 
 S2_DATES = "2015-10-01/2015-12-31"       # after the earthquake and the 2015 monsoon, before deep snow
@@ -71,11 +75,14 @@ S2_BAD_SCL = [0, 1, 3, 8, 9, 10, 11]     # no data, saturated, cloud shadow, clo
 
 LS_DATES = "2014-10-01/2015-03-31"       # before the earthquake of 25 April 2015
 LS_BANDS = ["blue", "green", "red", "nir08", "swir16", "swir22"]
-LS_BAD_BITS = (1 << 1) | (1 << 3) | (1 << 4) | (1 << 5)    # dilated cloud, cloud, cloud shadow, snow
+LS_BAD_BITS = 1 | (1 << 1) | (1 << 3) | (1 << 4) | (1 << 5)    # fill, dilated cloud, cloud, cloud shadow, snow
 
 catalog = pystac_client.Client.open("https://planetarycomputer.microsoft.com/api/stac/v1",
                                     modifier=planetary_computer.sign_inplace)
 rows = []
+ONLY = sys.argv[1:]                      # box names given on the command line, if any
+if ONLY and not set(ONLY) <= set(BOXES):
+    sys.exit(f"Unknown box. Choose from: {', '.join(BOXES)}")
 
 
 def clearest_day(items, mask_band, is_bad, bbox, label):
@@ -99,6 +106,8 @@ def save(img, path, nodata):
 
 
 for name, bbox in BOXES.items():
+    if ONLY and name not in ONLY:
+        continue
     print(f"\n=== {name} {bbox}")
 
     # Sentinel-2 after the earthquake
@@ -113,6 +122,10 @@ for name, bbox in BOXES.items():
               resampling="bilinear", chunks={})
     img = ds.to_array("band").isel(time=0).compute()
     img = img.where(img > 0, 0).astype("uint16")
+    covered = float((img > 0).all(dim="band").mean())
+    print(f"    {covered * 100:.1f}% of the box has all bands")
+    if covered < 0.9:
+        print("    WARNING: much of the box is empty. Please send me this output.")
     img.attrs.update(long_name=tuple(S2_BANDS), scale_factor=0.0001,
                      credit="Contains modified Copernicus Sentinel data 2015, processed by ESA")
     save(img, HERE / f"s2_2015_{name}.tif", 0)
@@ -126,11 +139,15 @@ for name, bbox in BOXES.items():
                                 query={"platform": {"in": ["landsat-8"]}, "eo:cloud_cover": {"lt": 50}}).items())
     print(f"  Landsat 8: {len(items)} candidate scenes")
     if items:
-        day, bad = clearest_day(items, "qa_pixel", lambda q: (q & LS_BAD_BITS) > 0, bbox, name + " landsat")
+        day, bad = clearest_day(items, "qa_pixel", lambda q: (q == 0) | ((q & LS_BAD_BITS) > 0), bbox, name + " landsat")
         day_items = [it for it in items if it.datetime.strftime("%Y-%m-%d") == f"{day:%Y-%m-%d}"]
         ds = load(day_items, bands=LS_BANDS, bbox=bbox, crs=CRS, resolution=30, groupby="solar_day",
                   resampling="nearest", chunks={})
         img = ds.to_array("band").isel(time=0).compute().astype("uint16")
+        covered = float((img > 0).all(dim="band").mean())
+        print(f"    {covered * 100:.1f}% of the box has all bands")
+        if covered < 0.9:
+            print("    WARNING: much of the box is empty. Please send me this output.")
         img.attrs.update(long_name=tuple(LS_BANDS), scale_factor=0.0000275, add_offset=-0.2,
                          credit="Landsat 8 courtesy of the U.S. Geological Survey")
         save(img, HERE / f"landsat_2014_{name}.tif", 0)
@@ -146,5 +163,6 @@ for name, bbox in BOXES.items():
     dem.attrs.update(long_name=("elevation_m",), credit="Copernicus DEM GLO-30, DLR e.V. and Airbus, via ESA")
     save(dem, HERE / f"dem_{name}.tif", -9999.0)
 
-pd.DataFrame(rows).to_csv(HERE / "scenes_landslide_detection.csv", index=False)
+csv_name = "scenes_landslide_detection.csv" if not ONLY else f"scenes_landslide_detection_{'_'.join(ONLY)}.csv"
+pd.DataFrame(rows).to_csv(HERE / csv_name, index=False)
 print("\nDone. Please send me the files that start with s2_2015, landsat_2014, dem_ and scenes_.")
