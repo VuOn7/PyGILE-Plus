@@ -211,6 +211,18 @@ See:
 thematic_modules/water_resources/
 ```
 
+### Forest Monitoring: Change, Fire and Machine Learning
+
+Six notebooks on the forests around Hetauda, Makwanpur, and the fire seasons of Nepal: compare two land cover maps, train a random forest classifier and test it on unseen 2 km blocks, measure forest change from Landsat 1988/89 to 2023/24, map the fire seasons of 2001–2024 with MODIS and the burn scars of 2024 with Sentinel-2, and follow 20 years of greenness with MODIS NDVI. The data are in the module's `data/` folder; each notebook runs in under a minute.
+
+Prerequisite: Complete Parts A–D of the core curriculum.
+
+See:
+
+```text
+thematic_modules/forest_monitoring/
+```
+
 ### A Geoprocessing Web Service with ZOO-Project
 
 Five notebooks publish a DEM-to-COG and a slope service with OGC API – Processes, from a ZOO-Project container running next to PyGILE-Plus, and call them from Python. This module needs a second container, started from the `PyGILE-Plus` folder (Windows PowerShell):
